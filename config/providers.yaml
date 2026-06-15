@@ -1,0 +1,35 @@
+llm:
+  openrouter:
+    base_url: "https://openrouter.ai/api/v1"
+    env_key: "OPENROUTER_API_KEY"
+    model_env: "OPENROUTER_MODEL"
+    default_model: "anthropic/claude-sonnet-4-5"
+  stub:
+    description: "Returns hardcoded mock responses for testing"
+
+image:
+  flux_stub:
+    description: "Returns placeholder image paths"
+  fal_flux:
+    base_url: "https://fal.run"
+    env_key: "FAL_KEY"
+    model: "fal-ai/flux/dev"
+  replicate_flux:
+    base_url: "https://api.replicate.com/v1"
+    env_key: "REPLICATE_API_TOKEN"
+    model: "black-forest-labs/flux-dev"
+
+video:
+  video_stub:
+    description: "Returns placeholder clip paths"
+  runway:
+    env_key: "RUNWAY_API_KEY"
+  kling:
+    env_key: "KLING_API_KEY"
+
+voice:
+  voice_stub:
+    description: "Returns placeholder audio paths"
+  elevenlabs:
+    base_url: "https://api.elevenlabs.io/v1"
+    env_key: "ELEVENLABS_API_KEY"

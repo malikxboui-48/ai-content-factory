@@ -1,0 +1,32 @@
+style_packs:
+  meme_green_screen:
+    name: "Meme Green Screen"
+    format: "9:16"
+    duration_range: [20, 30]
+    visual_style: "bright cinematic 3D, green screen studio, exaggerated expressions, simple props, fast comedic cuts"
+    color_palette: "vivid primaries, neon accents, high contrast"
+    caption_style: "short, all-caps punch captions"
+    transition_style: "fast cut, smash cut"
+    audio_style: "punchy sound effects, comedic timing"
+    character_defaults:
+      - archetype: "angry gym monster"
+        description: "massive green muscle-bound character, tank top, exaggerated furious expression"
+      - archetype: "clean-cut flying hero"
+        description: "sleek blue suit, cape, polished look, confident posture"
+    ip_safe: true
+    rights_mode: false
+
+  cinematic_drama:
+    name: "Cinematic Drama"
+    format: "9:16"
+    duration_range: [30, 45]
+    visual_style: "dark cinematic, moody lighting, dramatic close-ups, film grain"
+    color_palette: "desaturated with warm highlights"
+    caption_style: "subtitle-style lowercase"
+    transition_style: "slow dissolve, match cut"
+    audio_style: "orchestral swells, ambient tension"
+    character_defaults:
+      - archetype: "brooding detective"
+        description: "trench coat, shadows across face, cigarette optional"
+    ip_safe: true
+    rights_mode: false

@@ -1,0 +1,21 @@
+voices:
+  narrator:
+    provider: elevenlabs
+    voice_id: "pNInz6obpgDQGcFmaJgB"
+    name: "Narrator (Adam)"
+    style: "authoritative, clear"
+  hero:
+    provider: elevenlabs
+    voice_id: "EXAVITQu4vr4xnSDxMaL"
+    name: "Hero (Bella)"
+    style: "energetic, confident"
+  villain:
+    provider: elevenlabs
+    voice_id: "VR6AewLTigWG4xSOukaG"
+    name: "Villain (Arnold)"
+    style: "gruff, aggressive"
+  default:
+    provider: voice_stub
+    voice_id: "stub_default"
+    name: "Default Stub Voice"
+    style: "neutral"
