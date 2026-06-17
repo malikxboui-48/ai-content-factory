@@ -69,7 +69,7 @@ class Shot(BaseModel):
     required_image_prompt_summary: str
     required_video_prompt_summary: str
     audio_notes: str
-    caption_text: str
+    caption_text: str | None = None
 
 
 class ShotsOutput(BaseModel):

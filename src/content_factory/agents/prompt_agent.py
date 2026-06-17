@@ -1,4 +1,4 @@
-"""Prompt Agent — generates image and video prompts from shot list."""
+﻿"""Prompt Agent — generates image and video prompts from shot list."""
 
 from __future__ import annotations
 
@@ -21,14 +21,31 @@ def _load_prompt(project_root: Path, filename: str, fallback: str) -> str:
     return fallback
 
 
+def _strip_fences(raw: str) -> str:
+    raw = raw.strip()
+    if raw.startswith("```"):
+        raw = re.sub(r"^```(?:json)?\s*", "", raw)
+        raw = re.sub(r"\s*```\s*$", "", raw)
+    return raw
+
+
 def _parse(raw: str) -> dict:
+    raw = _strip_fences(raw)
     try:
         return json.loads(raw)
     except json.JSONDecodeError:
-        m = re.search(r"\{.*\}", raw, re.DOTALL)
-        if m:
-            return json.loads(m.group())
-        raise ValueError(f"Could not parse JSON: {raw[:200]}")
+        pass
+    m = re.search(r"\{.*\}", raw, re.DOTALL)
+    candidate = m.group() if m else raw
+    try:
+        return json.loads(candidate)
+    except json.JSONDecodeError:
+        pass
+    try:
+        from json_repair import repair_json
+        return json.loads(repair_json(candidate))
+    except Exception as e:
+        raise ValueError(f"Could not parse JSON after repair: {candidate[:300]}") from e
 
 
 def run_image_prompts(llm: LLMProvider, shots: ShotsOutput, project_path: Path, project_root: Path) -> ImagePromptsOutput:

@@ -17,9 +17,8 @@ from .utils.logging import get_logger
 
 logger = get_logger(__name__)
 
-# Resolve project root (the ai-content-factory/ directory)
-_SRC = Path(__file__).resolve().parent  # content_factory/
-PROJECT_ROOT = _SRC.parent.parent       # src/ -> ai-content-factory/
+_SRC = Path(__file__).resolve().parent
+PROJECT_ROOT = _SRC.parent.parent
 
 
 def _load_style_pack(name: str, config_dir: Path) -> dict:
@@ -49,8 +48,33 @@ def _resolve_providers(dry_run: bool):
         llm_name = "openrouter"
         logger.info(f"LLM: OpenRouter ({llm.model})")
 
-    image_prov = ImageStub()
-    video_prov = VideoStub()
+    image_name = os.environ.get("IMAGE_PROVIDER", "flux_stub").strip()
+    if not dry_run and image_name == "openrouter" and os.environ.get("OPENROUTER_API_KEY"):
+        from .providers.openrouter_image import OpenRouterImage
+        image_prov = OpenRouterImage()
+        logger.info(f"Image: OpenRouter ({image_prov.model})")
+    elif not dry_run and image_name == "fal_flux" and os.environ.get("FAL_KEY"):
+        from .providers.fal_image import FalFluxImage
+        image_prov = FalFluxImage()
+        logger.info(f"Image: Fal ({image_prov.model})")
+    else:
+        image_prov = ImageStub()
+        if image_name not in ("flux_stub", ""):
+            logger.warning(f"Image provider {image_name!r} unavailable - using stub")
+
+    video_name = os.environ.get("VIDEO_PROVIDER", "video_stub").strip()
+    if not dry_run and video_name == "openrouter" and os.environ.get("OPENROUTER_API_KEY"):
+        from .providers.openrouter_video import OpenRouterVideo
+        video_prov = OpenRouterVideo()
+        logger.info(f"Video: OpenRouter ({video_prov.model})")
+    elif not dry_run and video_name == "fal_kling" and os.environ.get("FAL_KEY"):
+        from .providers.fal_kling_video import FalKlingVideo
+        video_prov = FalKlingVideo()
+        logger.info(f"Video: Fal Kling ({video_prov.model})")
+    else:
+        video_prov = VideoStub()
+        if video_name not in ("video_stub", ""):
+            logger.warning(f"Video provider {video_name!r} unavailable - using stub")
 
     if not dry_run and os.environ.get("ELEVENLABS_API_KEY"):
         voice_prov = ElevenLabsVoice()
@@ -66,10 +90,18 @@ def _parse_json(raw: str) -> dict:
     try:
         return json.loads(raw)
     except json.JSONDecodeError:
-        m = re.search(r"\{.*\}", raw, re.DOTALL)
-        if m:
-            return json.loads(m.group())
-        raise ValueError(f"Could not parse JSON from LLM response: {raw[:200]}")
+        pass
+    m = re.search(r"\{.*\}", raw, re.DOTALL)
+    candidate = m.group() if m else raw
+    try:
+        return json.loads(candidate)
+    except json.JSONDecodeError:
+        pass
+    try:
+        from json_repair import repair_json
+        return json.loads(repair_json(candidate))
+    except Exception as e:
+        raise ValueError(f"Could not parse JSON: {candidate[:200]}") from e
 
 
 def run_pipeline(
@@ -104,22 +136,12 @@ def run_pipeline(
     )
     write_json(project_path / "manifest.json", manifest)
 
-    # Step 1: Idea
     idea_out = idea_agent.run(llm, theme, style_pack, project_path, PROJECT_ROOT)
-
-    # Step 2: Script
     script_out = script_agent.run(llm, idea_out, project_path, PROJECT_ROOT)
-
-    # Step 3: Shots
     shots_out = shot_agent.run(llm, script_out, project_path, PROJECT_ROOT)
-
-    # Step 4: Image prompts
     image_prompts_out = prompt_agent.run_image_prompts(llm, shots_out, project_path, PROJECT_ROOT)
-
-    # Step 5: Video prompts
     video_prompts_out = prompt_agent.run_video_prompts(llm, shots_out, image_prompts_out, project_path, PROJECT_ROOT)
 
-    # Step 6: Voice lines via LLM
     voice_prompt_file = PROJECT_ROOT / "prompts" / "voice_agent.md"
     voice_sys = voice_prompt_file.read_text() if voice_prompt_file.exists() else "You are the Voice Agent. Return valid JSON only."
     voice_user = (
@@ -130,12 +152,10 @@ def run_pipeline(
     voice_out = VoiceLinesOutput.model_validate(voice_data)
     write_json(project_path / "voice_lines.json", voice_out)
 
-    # Step 7: Metadata
     idea_data = read_json(project_path / "idea.json")
     script_data = read_json(project_path / "script.json")
     metadata_agent.run(llm, idea_data, script_data, style_pack, project_path, PROJECT_ROOT)
 
-    # Optional asset generation
     if generate_assets:
         for line in voice_out.voice_lines:
             voice_prov.synthesize(line.text, line.voice_assignment, line.line_id, project_path / "audio")
@@ -143,9 +163,11 @@ def run_pipeline(
             image_prov.generate(ip.positive_prompt, ip.negative_prompt, ip.shot_id, project_path / "images")
         for vp in video_prompts_out.video_prompts:
             image_prov_path = str(project_path / "images" / f"{vp.shot_id}.png")
-            video_prov.generate(image_prov_path, vp.full_prompt, vp.shot_id, project_path / "clips")
+            try:
+                video_prov.generate(image_prov_path, vp.full_prompt, vp.shot_id, project_path / "clips")
+            except Exception as e:
+                logger.error(f"Video shot {vp.shot_id} failed, continuing: {e}")
 
-    # Step 8: QA
     artifacts = {
         "idea": read_json(project_path / "idea.json"),
         "script": read_json(project_path / "script.json"),
@@ -157,7 +179,6 @@ def run_pipeline(
     }
     qa_out = qa_agent.run(llm, project_path, artifacts, PROJECT_ROOT)
 
-    # Step 9: Render if assets + QA pass
     final_path = ""
     if generate_assets and qa_out.status == "pass":
         final_path = editor.assemble(project_path, manifest)
