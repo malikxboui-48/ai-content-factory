@@ -1,7 +1,8 @@
-"""FFmpeg editor provider for final video assembly with voice muxing."""
+﻿"""FFmpeg editor: trim clips per scripted shot duration, concat, mux voice with apad."""
 
 from __future__ import annotations
 
+import json
 import os
 import subprocess
 from pathlib import Path
@@ -23,6 +24,32 @@ class FFmpegEditor(EditorProvider):
         except (FileNotFoundError, subprocess.TimeoutExpired):
             return False
 
+    def _read_shot_durations(self, project_path: Path) -> dict:
+        shots_path = project_path / "shots.json"
+        if not shots_path.exists():
+            return {}
+        try:
+            data = json.loads(shots_path.read_text(encoding="utf-8"))
+        except Exception as e:
+            logger.warning(f"Could not read shots.json: {e}")
+            return {}
+        return {s.get("shot_id"): float(s.get("duration_seconds", 5.0)) for s in data.get("shots", [])}
+
+    def _trim_clip(self, src: Path, dst: Path, duration: float) -> bool:
+        cmd = [
+            self.ffmpeg_path, "-y",
+            "-i", str(src),
+            "-t", f"{duration:.3f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+            "-c:a", "aac", "-b:a", "128k",
+            str(dst),
+        ]
+        result = subprocess.run(cmd, capture_output=True, text=True)
+        if result.returncode != 0:
+            logger.warning(f"Trim failed for {src.name}: {result.stderr[-200:]}")
+            return False
+        return dst.exists() and dst.stat().st_size > 1024
+
     def assemble(self, project_path: Path, manifest) -> str:
         if not self._is_available():
             logger.warning("FFmpeg not available - skipping render")
@@ -31,13 +58,28 @@ class FFmpegEditor(EditorProvider):
         clips_dir = project_path / "clips"
         audio_dir = project_path / "audio"
         final_dir = project_path / "final"
+        trimmed_dir = final_dir / "trimmed"
         final_dir.mkdir(parents=True, exist_ok=True)
+        trimmed_dir.mkdir(parents=True, exist_ok=True)
         output_path = final_dir / "final.mp4"
 
-        clip_files = sorted(f for f in clips_dir.glob("*.mp4") if f.stat().st_size > 1024)
-        if not clip_files:
+        all_clips = sorted(f for f in clips_dir.glob("*.mp4") if f.stat().st_size > 1024)
+        if not all_clips:
             logger.warning("No real clip files found - cannot render final video")
             return ""
+
+        shot_durations = self._read_shot_durations(project_path)
+        clip_files = []
+        for clip in all_clips:
+            shot_id = clip.stem
+            target_dur = shot_durations.get(shot_id)
+            if target_dur is not None and target_dur < 4.9:
+                trimmed = trimmed_dir / f"{shot_id}_trim.mp4"
+                if self._trim_clip(clip, trimmed, target_dur):
+                    clip_files.append(trimmed)
+                    logger.info(f"Trimmed {shot_id} to {target_dur:.2f}s")
+                    continue
+            clip_files.append(clip)
 
         video_list = final_dir / "video_list.txt"
         video_list.write_text(
@@ -59,16 +101,25 @@ class FFmpegEditor(EditorProvider):
                 encoding="utf-8",
             )
             cmd += ["-f", "concat", "-safe", "0", "-i", str(audio_list)]
-            cmd += ["-map", "0:v:0", "-map", "1:a:0", "-shortest"]
+            cmd += [
+                "-filter_complex",
+                "[0:v]scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2[v];[1:a]apad[a]",
+                "-map", "[v]", "-map", "[a]", "-shortest",
+            ]
+        else:
+            cmd += [
+                "-vf",
+                "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2",
+            ]
 
         cmd += [
-            "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2",
-            "-c:v", "libx264", "-crf", "23",
+            "-c:v", "libx264", "-crf", "21", "-preset", "medium",
             "-c:a", "aac", "-b:a", "128k",
             "-movflags", "+faststart",
             str(output_path),
         ]
-        logger.info(f"Running FFmpeg assembly ({len(clip_files)} clips, {len(audio_files)} audio tracks)...")
+
+        logger.info(f"Running FFmpeg assembly ({len(clip_files)} clips, {len(audio_files)} audio tracks)")
         result = subprocess.run(cmd, capture_output=True, text=True)
         if result.returncode != 0:
             logger.error(f"FFmpeg error: {result.stderr[-500:]}")

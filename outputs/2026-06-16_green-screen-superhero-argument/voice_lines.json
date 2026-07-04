@@ -1,0 +1,177 @@
+{
+  "voice_lines": [
+    {
+      "line_id": "line_01",
+      "shot_id": "shot_01",
+      "character": "Cape Hero",
+      "text": "Another day, another city saved!",
+      "tone_notes": "confident, triumphant, heroic",
+      "estimated_duration_seconds": 2.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_02",
+      "shot_id": "shot_02",
+      "character": "Green Muscle Monster",
+      "text": "SAVED?!",
+      "tone_notes": "furious, shouting, disbelief",
+      "estimated_duration_seconds": 0.8,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_03",
+      "shot_id": "shot_02",
+      "character": "Green Muscle Monster",
+      "text": "You destroyed 47 buildings!",
+      "tone_notes": "angry, accusatory, loud",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_04",
+      "shot_id": "shot_03",
+      "character": "Cape Hero",
+      "text": "Uh... saving lives is priceless, bro.",
+      "tone_notes": "nervous, uncomfortable, awkward laugh in voice",
+      "estimated_duration_seconds": 3.0,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_05",
+      "shot_id": "shot_04",
+      "character": "Green Muscle Monster",
+      "text": "This invoice says $4.7 BILLION.",
+      "tone_notes": "extremely angry, emphasizing the number, aggressive",
+      "estimated_duration_seconds": 3.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_06",
+      "shot_id": "shot_04",
+      "character": "Green Muscle Monster",
+      "text": "Who's your insurance?!",
+      "tone_notes": "shouting, demanding, furious",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_07",
+      "shot_id": "shot_05",
+      "character": "Cape Hero",
+      "text": "Gotta go, crime waits for no one!",
+      "tone_notes": "fake cheerful, rushed, escaping fast",
+      "estimated_duration_seconds": 2.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_08",
+      "shot_id": "shot_06",
+      "character": "Green Muscle Monster",
+      "text": "GET BACK HERE!",
+      "tone_notes": "furious, shouting at top of lungs, desperate",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_09",
+      "shot_id": "shot_06",
+      "character": "Green Muscle Monster",
+      "text": "I KNOW WHERE YOU LIVE!",
+      "tone_notes": "threatening, yelling, determined rage",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "villain"
+    }
+  ],
+  "sound_cues": [
+    {
+      "cue_id": "cue_01",
+      "shot_id": "shot_01",
+      "description": "Superhero landing thud - heavy impact sound",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_02",
+      "shot_id": "shot_01",
+      "description": "Dramatic whoosh - cape and wind sound",
+      "timing_seconds": 0.2
+    },
+    {
+      "cue_id": "cue_03",
+      "shot_id": "shot_02",
+      "description": "Angry stomp - heavy footstep impact",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_04",
+      "shot_id": "shot_02",
+      "description": "Paper rustling - clipboard papers shaking",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_05",
+      "shot_id": "shot_03",
+      "description": "Nervous laugh - short awkward chuckle",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_06",
+      "shot_id": "shot_03",
+      "description": "Whooshing transitions - background flash sounds",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_07",
+      "shot_id": "shot_04",
+      "description": "Paper unfurling - large invoice unrolling sound",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_08",
+      "shot_id": "shot_04",
+      "description": "Cash register ding - comedic money sound",
+      "timing_seconds": 2.5
+    },
+    {
+      "cue_id": "cue_09",
+      "shot_id": "shot_04",
+      "description": "Paper rustling aggressively - invoice shaking",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_10",
+      "shot_id": "shot_05",
+      "description": "Takeoff whoosh - powerful launch sound with energy blast",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_11",
+      "shot_id": "shot_05",
+      "description": "Spongebob running sound effect - comedic escape sound",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_12",
+      "shot_id": "shot_05",
+      "description": "Rushing wind - flight whoosh continuing",
+      "timing_seconds": 2.5
+    },
+    {
+      "cue_id": "cue_13",
+      "shot_id": "shot_06",
+      "description": "Heavy running footsteps - ground cracking impacts",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_14",
+      "shot_id": "shot_06",
+      "description": "Comedic chase music sting - Looney Tunes style",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_15",
+      "shot_id": "shot_06",
+      "description": "Paper flapping in wind - invoice waving overhead",
+      "timing_seconds": 2.0
+    }
+  ]
+}

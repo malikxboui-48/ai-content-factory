@@ -1,0 +1,96 @@
+{
+  "image_prompts": [
+    {
+      "shot_id": "shot_01",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, superhero in vibrant blue and red skintight costume with flowing red cape crashing through pristine white interior wall, body rotating mid-air in dramatic tumble, arms outstretched, intense grimacing expression with gritted teeth, cape billowing wildly behind, explosive debris cloud with white wall chunks and glass shards flying in all directions, sharp particles frozen mid-flight, green screen background showing pristine modern city skyline with glass skyscrapers, three-point studio lighting creating dramatic shadows, dynamic diagonal angle capturing impact moment, high clarity sharp focus on hero's determined face, exaggerated action pose, clean professional rendering",
+      "negative_prompt": "text, logos, watermarks, UI elements, blurry, low quality, realistic photo, flat lighting, dull colors, static pose, copyrighted characters, brand names, horizontal composition, multiple heroes, blood, gore, dark atmosphere",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic 3D",
+        "action scene",
+        "superhero",
+        "dynamic motion",
+        "dramatic lighting",
+        "debris effect",
+        "slow motion"
+      ],
+      "character_reference_notes": "Flying Hero: Athletic muscular build, vibrant royal blue bodysuit with bright red accents on chest and sides, flowing bright red cape, short dark hair, square jaw, determined heroic features"
+    },
+    {
+      "shot_id": "shot_02",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, muscular superhero in vibrant blue and red costume with flowing red cape in classic three-point landing pose, right fist on ground, left knee bent, head slightly bowed, center frame, proud confident smile, square jaw, short dark hair, athletic build, bright studio lighting, destroyed white wall with massive irregular hole behind him showing damaged office building exterior on green screen, concrete chunks and glass debris scattered on floor, slight low camera angle emphasizing heroic stature, clean professional rendering, sharp focus on hero's satisfied expression, exaggerated proud posture, dust particles in air catching light",
+      "negative_prompt": "text, logos, watermarks, UI elements, blurry, low quality, realistic photo, flat lighting, dull colors, standing pose, copyrighted characters, brand names, horizontal composition, dark atmosphere, blood, multiple characters",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic 3D",
+        "superhero landing",
+        "heroic pose",
+        "three-point lighting",
+        "confident character",
+        "destruction aftermath"
+      ],
+      "character_reference_notes": "Flying Hero: Same athletic muscular build, vibrant royal blue bodysuit with bright red chest/side accents, flowing bright red cape, short dark hair, square jaw, now with proud satisfied expression"
+    },
+    {
+      "shot_id": "shot_03",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, two-shot medium frame, LEFT: superhero in vibrant blue and red costume with red cape standing confidently, expression transitioning from proud to puzzled, athletic build, short dark hair, RIGHT: extremely muscular massive man in tight grey tank top, exaggerated bodybuilder physique with bulging muscles, thick neck, bald head, bright red angry face, prominent blue veins popping on forehead temples and neck, veins visible on massive arms, pointing aggressively with thick finger at hero, aggressive wide stance, furious expression with bared teeth, both characters center frame facing each other, green screen background rapidly cycling through multiple destroyed modern buildings, debris on floor, destroyed wall with hole visible, three-point studio lighting, sharp focus on both expressive faces, clean professional 3D rendering",
+      "negative_prompt": "text, logos, watermarks, UI elements, blurry, low quality, realistic photo, flat lighting, dull colors, calm expressions, copyrighted characters, brand names, horizontal composition, blood, gore, weapons, dark atmosphere",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic 3D",
+        "two-shot",
+        "confrontation",
+        "exaggerated expressions",
+        "comedy tension",
+        "character contrast"
+      ],
+      "character_reference_notes": "Flying Hero: Same athletic build, blue and red costume, red cape, short dark hair, square jaw. NEW CHARACTER - Muscle Monster: Massive exaggerated bodybuilder build, 2x wider than hero, bald head, bright red angry face, prominent blue veins, tight grey tank top, enormous arms and chest"
+    },
+    {
+      "shot_id": "shot_04",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, medium shot, FOREGROUND: superhero in vibrant blue and red costume with flowing red cape center frame, body turning away toward left, cape swirling around body, athletic build, short dark hair, square jaw, dismissive casual expression, one hand raised in casual wave-off gesture, unconcerned face, BACKGROUND RIGHT: massive muscular bald man in grey tank top visible over shoulder, red angry face, veins popping, clenched jaw, frustrated stance, green screen showing office building exploding with orange fire and smoke, debris scattered on floor, destroyed wall with hole, three-point studio lighting, sharp focus on hero's dismissive expression, clean professional 3D rendering, dynamic cape movement",
+      "negative_prompt": "text, logos, watermarks, UI elements, blurry, low quality, realistic photo, flat lighting, dull colors, static pose, copyrighted characters, brand names, horizontal composition, blood, weapons, dark atmosphere",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic 3D",
+        "dismissive gesture",
+        "cape dynamics",
+        "comedy timing",
+        "foreground focus",
+        "explosion background"
+      ],
+      "character_reference_notes": "Flying Hero: Same athletic build, blue and red costume, flowing red cape, short dark hair, square jaw, now casual arrogant expression. Muscle Monster: Same massive build, bald, grey tank top, red angry face, veins visible, in background"
+    },
+    {
+      "shot_id": "shot_05",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, dramatic close two-shot, tight framing on faces, CENTER-RIGHT: massive muscular bald man in grey tank top, enormous thick arm extended across frame, huge hand gripping bright red cape fabric, muscles bulging with effort, bright red furious face, blue veins popping prominently on forehead temples neck and arms, gritted teeth, intense eyes, leaning forward aggressively, CENTER-LEFT: superhero in blue and red costume being yanked backward, athletic build, short dark hair, square jaw, shocked wide-eyed expression, mouth open in surprise, body pulled off-balance, faces inches apart in confrontation, green screen background showing wide panoramic view of destroyed city with multiple damaged skyscrapers, three-point dramatic lighting, sharp focus on both exaggerated expressions, clean professional 3D rendering, high tension composition",
+      "negative_prompt": "text, logos, watermarks, UI elements, blurry, low quality, realistic photo, flat lighting, dull colors, calm expressions, copyrighted characters, brand names, horizontal composition, blood, gore, weapons, distant shot",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic 3D",
+        "close-up confrontation",
+        "dramatic tension",
+        "exaggerated anatomy",
+        "cape grab",
+        "intense expressions"
+      ],
+      "character_reference_notes": "Flying Hero: Same athletic build, blue and red costume, red cape, short dark hair, square jaw, now shocked expression. Muscle Monster: Same massive exaggerated build, bald head, grey tank top, red furious face, prominent blue veins throughout, enormous hand gripping cape"
+    },
+    {
+      "shot_id": "shot_06",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, wide shot showing full bodies, CENTER-LEFT: superhero in vibrant blue and red costume with red cape backing away toward left edge, athletic build, short dark hair, square jaw, expression transforming from confident to panicked terror, nervous forced smile, wide fearful eyes, large cartoon sweat drops on forehead, both hands raised defensively palms forward, body leaning back, CENTER-RIGHT: massive muscular bald man in grey tank top advancing forward, exaggerated bodybuilder physique, cracking knuckles deliberately, cold predatory smile, red face, blue veins visible, menacing stance stepping toward hero, green screen background displaying giant property insurance bill document with rapidly multiplying dollar amounts and numbers, destroyed wall with hole visible, debris on floor, three-point studio lighting, sharp focus on hero's panicked expression, clean professional 3D rendering, comedic timing in poses",
+      "negative_prompt": "text on characters, logos, watermarks, UI elements, blurry, low quality, realistic photo, flat lighting, dull colors, static poses, copyrighted characters, brand names, horizontal composition, blood, gore, weapons, dark atmosphere, calm expressions",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic 3D",
+        "comedy scene",
+        "power dynamic shift",
+        "exaggerated expressions",
+        "character retreat",
+        "intimidation",
+        "comic timing"
+      ],
+      "character_reference_notes": "Flying Hero: Same athletic build, blue and red costume, red cape, short dark hair, square jaw, now terrified panicked expression with sweat. Muscle Monster: Same massive exaggerated build, bald head, grey tank top, red face, blue veins, now cold menacing smile, advancing posture"
+    }
+  ]
+}

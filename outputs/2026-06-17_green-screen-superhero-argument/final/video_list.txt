@@ -1,0 +1,4 @@
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-17_green-screen-superhero-argument/clips/shot_01.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-17_green-screen-superhero-argument/clips/shot_02.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-17_green-screen-superhero-argument/clips/shot_03.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-17_green-screen-superhero-argument/clips/shot_04.mp4'

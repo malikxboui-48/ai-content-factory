@@ -1,0 +1,132 @@
+{
+  "status": "pass",
+  "score": 92,
+  "checks": [
+    {
+      "check_name": "RETENTION - Hook Speed",
+      "result": "pass",
+      "notes": "Hook executes in 5 beats across 3.0 seconds. Title card burns in immediately at 0.0s. Sensory details (door, carpet, smell, Titanic standee, candy, empty cases) fire rapidly. Viewer is oriented and hooked within 2.4 seconds.",
+      "fix": null
+    },
+    {
+      "check_name": "RETENTION - Clear Payoff",
+      "result": "pass",
+      "notes": "Payoff lands perfectly: viewer selects The Waterboy (cultural currency), gets to counter, realizes membership card is in dad's car, dad already left parking lot. Final 3.2s held shot on empty hands with employee's fading smile delivers comedic defeat. Relatable disaster creates comment bait.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Shot Describability",
+      "result": "pass",
+      "notes": "All 17 shots are precisely described with specific actions, camera angles, and environmental details. First-person POV maintained throughout. Actions are unambiguous (door opens, walk forward, scan shelves, reach for case, pat pockets, look at parking lot).",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Character Actions",
+      "result": "pass",
+      "notes": "No character ambiguity. POV is the camera/viewer. Background characters (teens, mom, employee) are visible from behind or with hands only—no faces shown. All actions are viewer-driven and clear.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Character Consistency",
+      "result": "pass",
+      "notes": "No recurring characters with faces. Background figures are environmental (teens from behind, employee hands only, mom's back). POV camera is consistent throughout. No character appearance continuity issues possible.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Props/Wardrobe",
+      "result": "pass",
+      "notes": "The Waterboy VHS case is the only tracked prop. Appears in shot_10 (selected from shelf), shot_11 (on counter being scanned), shot_16 (employee holding it), shot_17 (still on counter). Case remains consistent. Environment props (standees, candy, dropbox) are one-time appearances with no continuity risk.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - Original Archetypes",
+      "result": "pass",
+      "notes": "No named franchise characters appear. All characters are generic archetypes: viewer (POV camera), background teens, mom arguing about late fees, checkout employee (hands only). Titanic standee and movie titles are environmental references, not characters.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - Brand References",
+      "result": "warning",
+      "notes": "Script references real brands: Blockbuster (store name, carpet, logo), Titanic, The Waterboy, Austin Powers, There's Something About Mary, Dumb and Dumber, Armageddon, Deep Impact, Disney (Lion King, Aladdin, Beauty and the Beast), Sour Punch Straws, Airheads, Junior Mints. These are environmental/nostalgic references in a parody/commentary context, likely fair use, but brands are explicitly named.",
+      "fix": "Consider if client has clearance concerns. Nostalgic POV format typically enjoys fair use protection as commentary, but document brand usage for legal review if needed."
+    },
+    {
+      "check_name": "MISSING FILES - JSON Completeness",
+      "result": "pass",
+      "notes": "All expected artifacts present: idea.json (5 ideas + selection), script.json (15 beats, 28s duration), shots.json (17 shots), image_prompts.json (11 image prompts for shots 01-11), video_prompts.json (13 video prompts for shots 01-13), voice_lines.json (1 narrator line + 27 sound cues), metadata.json (title, caption, hashtags, posting notes). All files are non-empty and well-structured.",
+      "fix": null
+    },
+    {
+      "check_name": "MISSING FILES - Incomplete Coverage",
+      "result": "warning",
+      "notes": "Image prompts only cover shots 01-11 (missing shots 12-17). Video prompts only cover shots 01-13 (missing shots 14-17). Shots 12-17 are the critical payoff sequence (pocket patting, realization, parking lot check, employee waiting, final freeze). These need prompts for render readiness.",
+      "fix": "Generate image_prompts for shot_12 through shot_17. Generate video_prompts for shot_14 through shot_17. Priority: shots 15 (parking lot view) and 17 (final held comedic defeat)."
+    },
+    {
+      "check_name": "IMPOSSIBLE SHOTS - Technical Feasibility",
+      "result": "pass",
+      "notes": "All shots are technically feasible for AI generation. First-person POV with handheld camera motion is achievable. Hand-in-frame shots (shot_10: reaching for VHS, shot_12/13: patting pockets) are standard POV tropes. Background characters from behind or hands-only avoid face generation challenges. Environment-focused shots (candy rack, dropbox, shelves) are straightforward.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Line Word Count",
+      "result": "pass",
+      "notes": "Only 1 voice line: 'POV: Chain video rental store, Friday night 1998' (8 words, 2.8s estimated duration). Well under 20-word limit. No other dialogue. Sound cues are non-verbal (door whoosh, footsteps, beeps, chatter).",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Dead Air",
+      "result": "pass",
+      "notes": "No dead air. Narrator line plays during shot_01 (0.0-2.8s). Remaining 25.2 seconds are filled with environmental sound cues (27 cues total): fluorescent hum, popcorn machine, footsteps, muzak, register beeps, pocket rustling, car engine fading, awkward silence ambience. Audio is layered throughout.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Image Prompts Structure",
+      "result": "pass",
+      "notes": "Image prompts (shots 01-11) include: aspect ratio (9:16 vertical specified in all), style tags (pov_throwback, vhs_grade, real_brands, era-specific), character notes (POV camera only, no faces, backs only when needed), action context, lighting (warm tungsten, VHS color bleed, fluorescent), environment details (carpet, ceiling tiles, shelving), and comprehensive negative prompts (no faces, no modern tech, no fused geometry).",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Video Prompts Structure",
+      "result": "pass",
+      "notes": "Video prompts (shots 01-13) include: duration, subject_action (viewer's POV actions), camera_motion (handheld bob, tilts, pans with Hz frequencies), emotion_arc, physics_notes (walking gait 2Hz, breathing drift 0.3Hz, head rotation degrees), background_behavior, consistency_notes, and full_prompt summary. Technical detail is excellent (specific Hz for motion, degree measurements for head turns).",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Negative Prompts",
+      "result": "pass",
+      "notes": "Negative prompts are comprehensive and consistent across all image prompts: exclude faces/people (except when backs/hands specified), exclude modern tech (smartphone, AirPods, USB-C, OLED, LED ring light, flat-screen TV), exclude quality issues (blurry, distorted, low quality), exclude style mismatches (anime, manga), exclude geometry errors (body intersecting objects, ghost limbs, transparent body, impossible occlusion, fused geometry). Thorough IP and technical safeguards.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS - Manifest Completeness",
+      "result": "warning",
+      "notes": "Metadata includes title, caption, 15 hashtags, posting notes (best time, platform order, no content warnings), and alt titles. However, image and video prompt coverage is incomplete (missing shots 12-17 image prompts, missing shots 14-17 video prompts). Cannot render final 6 shots without prompts.",
+      "fix": "Complete image_prompts.json and video_prompts.json for remaining shots before render pipeline execution."
+    },
+    {
+      "check_name": "RENDER READINESS - Reference Validity",
+      "result": "pass",
+      "notes": "All shot_id references are valid and consistent across files. Script beats reference shots implicitly through timestamps. Voice line references shot_01. Sound cues reference shot_ids correctly (shot_01 through shot_17). The Waterboy VHS case is tracked across multiple shots (10, 11, 16, 17) with consistent description. No broken references detected.",
+      "fix": null
+    }
+  ],
+  "critical_issues": [],
+  "warnings": [
+    "Image prompts missing for shots 12-17 (final payoff sequence including pocket patting, parking lot realization, and comedic freeze)",
+    "Video prompts missing for shots 14-17 (realization moment, parking lot view, employee waiting, final held shot)",
+    "Real brand names extensively used (Blockbuster, movie titles, candy brands, Disney properties)—likely fair use as nostalgic commentary but document for legal review"
+  ],
+  "recommendations": [
+    "PRIORITY: Generate missing image_prompts for shot_12 (pocket patting POV), shot_13 (frantic left pocket check), shot_14 (realization freeze), shot_15 (parking lot through glass doors), shot_16 (employee holding case with line behind), shot_17 (empty hands hovering over counter, final comedic defeat)",
+    "PRIORITY: Generate missing video_prompts for shot_14 (sudden stillness, realization pause), shot_15 (quick head whip toward doors), shot_16 (turn back to counter), shot_17 (frozen hold on empty hands, 3.2s sustained shot, fade to black)",
+    "Consider adding subtle visual callback in shot_17 final frame: The Waterboy case still visible on counter in background as hands hover empty in foreground—reinforces the 'so close yet so far' comedy",
+    "Sound design opportunity: In shot_17 final held beat (24.8-28.0s), layer the awkward silence with very subtle callbacks—distant popcorn machine whir from shot_02, faint fluorescent hum from shot_01—creates nostalgic audio bookend",
+    "Hashtag optimization: Current 15 tags are solid, but consider adding #blockbustervideo (more specific than #blockbuster), #membershipcard (searchable pain point), #90schildhood (broader than #90skids), and #thewaterboy (movie-specific engagement)",
+    "Caption CTA is strong ('Did this happen to you or were you the kid who had their own card?') but consider adding secondary hook: 'The worst part? The line behind you watching it all happen. 💀' for additional comment bait",
+    "Platform-specific edit consideration: TikTok version could add on-screen text at shot_14 realization moment: 'It's in the car' (white text, slight shake effect) to emphasize the internal panic for viewers watching without sound",
+    "Render pipeline: Once prompts are complete, suggest rendering shots 01-11 first (already have full prompt coverage) to validate style consistency and POV camera feel before tackling final payoff sequence",
+    "Color grade consistency check: Ensure 'warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows' is maintained across all shots—this is the nostalgic visual glue",
+    "Final QA after prompt completion: Verify shot_15 (parking lot view through glass doors) can clearly show empty parking space without requiring exterior environment generation—may need to adjust framing to show 'absence' rather than detailed exterior"
+  ]
+}

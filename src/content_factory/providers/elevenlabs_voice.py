@@ -15,10 +15,10 @@ logger = get_logger(__name__)
 
 
 DEFAULT_VOICE_IDS = {
-    "narrator": "21m00Tcm4TlvDq8ikWAM",
-    "hero":     "EXAVITQu4vr4xnSDxMaL",
-    "villain":  "JBFqnCBsd6RMkjVDRZzb",
-    "default":  "21m00Tcm4TlvDq8ikWAM",
+    "narrator": "TX3LPaxmHKxFdv7VOQHJ",   # Liam — young American male
+    "hero":     "TX3LPaxmHKxFdv7VOQHJ",   # Liam
+    "villain":  "TX3LPaxmHKxFdv7VOQHJ",   # Liam
+    "default":  "TX3LPaxmHKxFdv7VOQHJ",   # Liam
 }
 
 
@@ -34,7 +34,7 @@ class ElevenLabsVoice(VoiceProvider):
     def __init__(self):
         self.api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
         self.base_url = os.environ.get("ELEVENLABS_BASE_URL", "https://api.elevenlabs.io/v1").rstrip("/")
-        self.model_id = os.environ.get("ELEVENLABS_MODEL_ID", "eleven_multilingual_v2").strip()
+        self.model_id = os.environ.get("ELEVENLABS_MODEL_ID", "eleven_turbo_v2_5").strip()
         self.output_format = os.environ.get("ELEVENLABS_OUTPUT_FORMAT", "mp3_44100_128").strip()
         if not self.api_key:
             raise EnvironmentError("ELEVENLABS_API_KEY is not set")
@@ -82,9 +82,9 @@ class ElevenLabsVoice(VoiceProvider):
             "text": text,
             "model_id": self.model_id,
             "voice_settings": {
-                "stability": 0.5,
+                "stability": 0.35,
                 "similarity_boost": 0.75,
-                "style": 0.0,
+                "style": 0.45,
                 "use_speaker_boost": True,
             },
         }
@@ -111,3 +111,4 @@ class VoiceStub(VoiceProvider):
         path.write_text(f"[STUB AUDIO]\ntext: {text}\nvoice: {voice_assignment}\n", encoding="utf-8")
         logger.info(f"[stub] Audio placeholder: {path.name}")
         return str(path)
+

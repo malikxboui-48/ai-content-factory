@@ -1,0 +1,55 @@
+{
+  "ideas": [
+    {
+      "title": "POV: Chain video rental store, Friday night 1998",
+      "hook": "Heavy glass door swings open. Blue industrial carpet. That specific smell of plastic cases and stale popcorn from the concession stand.",
+      "characters": [],
+      "conflict": "Your mom gave you exactly 5 dollars. New releases are 4.99 for one night. You have to choose between the movie you want and candy.",
+      "visual_gimmick": "First-person walk past the New Releases wall with empty slots, the rack of candy bars by the register, a life-size cardboard cutout of a summer blockbuster hero, the Comedy section with bright yellow spine labels, someone returning tapes at the drop slot.",
+      "punchline": "You grab the movie. Walk to the counter. The clerk scans it. Late fee from two weeks ago: 8 dollars. Your mom is outside in the car.",
+      "estimated_duration": 28,
+      "retention_reason": "Era-specific title triggers immediate nostalgia, sensory hook creates visceral memory, relatable financial disaster ending, no faces means pure atmospheric immersion."
+    },
+    {
+      "title": "POV: Grocery store with your dad, Sunday morning 1995",
+      "hook": "Automatic doors hiss open. Cold AC blast. Fluorescent lights humming over waxed linoleum. The bakery smell hits you first.",
+      "characters": [],
+      "conflict": "Your dad said you could pick one thing from the cereal aisle. But you also want something from the toy aisle. He is speed-walking and you are losing him.",
+      "visual_gimmick": "First-person view following dad's cart past the produce mist sprayers, the cereal aisle with 47 boxes of sugar, the in-store bakery with cookies in the case, a promotional display with stacked soda pyramids, the checkout tabloids.",
+      "punchline": "You run back for the cereal. When you return to the checkout he is already loading bags into the trunk. You are holding nothing.",
+      "estimated_duration": 27,
+      "retention_reason": "Universal childhood experience, sensory details trigger deep memory, pacing mirrors the actual panic of losing your parent in a store, frustrating but relatable ending."
+    },
+    {
+      "title": "POV: Arcade at the mall, Saturday afternoon 2001",
+      "hook": "Dark entrance. Carpet that smells like spilled Icee. Electronic beeps and ticket machines going crazy. Someone just won the jackpot on the claw machine.",
+      "characters": [],
+      "conflict": "You have 10 dollars in quarters. Your friends want to play racing games that cost 2 dollars per round. You want to maximize time.",
+      "visual_gimmick": "First-person walk past the change machine, the racing game cockpits with steering wheels, the claw machine full of knockoff stuffed animals, the skeeball lanes, the ticket counter display with prizes, the Dance Dance Revolution platform with a crowd watching.",
+      "punchline": "You pick the basketball game. 25 cents. You play for 90 seconds. Your friends are already three races deep and asking when you will join them.",
+      "estimated_duration": 28,
+      "retention_reason": "Arcade nostalgia is universal for millennials, economic strategy creates tension, social pressure ending is instantly relatable, sensory atmosphere is immersive."
+    },
+    {
+      "title": "POV: Bookstore cafe on a rainy Tuesday, 2003",
+      "hook": "Glass doors streaked with rain. Warm air. Coffee brewing. That specific paper and binding glue smell. Indie rock playing quietly overhead.",
+      "characters": [],
+      "conflict": "You are supposed to be studying for midterms. You have 2 hours before you have to leave. The magazine section is calling you.",
+      "visual_gimmick": "First-person walk past the New Releases table, the cafe counter with pastries under glass, the magazine racks with music and gaming titles, the overstuffed chairs in the reading area where someone is asleep with a book, the bargain bins.",
+      "punchline": "You sit down with a stack of magazines you are not buying. 90 minutes pass. You have read zero pages of your textbook. You are buying a 7 dollar latte to justify the chair time.",
+      "estimated_duration": 27,
+      "retention_reason": "Bookstore cafe era is peak nostalgia for current 30-40 demographic, procrastination is universally relatable, sensory details create cozy atmosphere, guilty ending lands perfectly."
+    },
+    {
+      "title": "POV: Toy store birthday trip, December 1997",
+      "hook": "Automatic doors slide open. Wall of sound. Kids screaming. Parents negotiating. That new plastic smell mixed with cinnamon from the mall outside.",
+      "characters": [],
+      "conflict": "Your grandma said you could pick one toy for your birthday. Anything under 20 dollars. You have been planning this for weeks but now you are paralyzed by options.",
+      "visual_gimmick": "First-person walk past the action figure wall, the video game display cases behind glass, the board game aisle with boxes stacked to the ceiling, the remote control car display, the LEGO section that smells like new plastic, the checkout with gumball machines.",
+      "punchline": "You are holding three different toys. Your grandma is at the register. She is looking at you. You have to choose now. You freeze. She picks for you.",
+      "estimated_duration": 28,
+      "retention_reason": "Peak toy store era for millennials, decision paralysis is deeply relatable, sensory overload mirrors the actual experience, grandma-picks-for-you ending is a shared trauma."
+    }
+  ],
+  "selected_idea_index": 4
+}

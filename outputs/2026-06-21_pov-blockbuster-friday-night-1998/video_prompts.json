@@ -1,0 +1,125 @@
+{
+  "video_prompts": [
+    {
+      "shot_id": "shot_01",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer steps forward through automatic sliding doors into Toys R Us, eyes adjusting from mall lighting to bright fluorescent store lighting",
+      "camera_motion": "slow walk forward, handheld with slight head bob from footsteps, micro tilt-down to see white tile floor briefly, then back to eye level",
+      "emotion_arc": "anticipation, sensory overload, excitement",
+      "physics_notes": "natural human walking gait, slight 2 Hz vertical bob from footfalls, automatic door sliding motion at frame edges",
+      "background_behavior": "fluorescent lights subtly flicker, shopping carts rattle slightly, ambient store chaos at edges",
+      "consistency_notes": "maintain white speckled tile floor and red Toys R Us shopping carts from input image, preserve yellow and red Geoffrey signage",
+      "full_prompt": "First-person POV walking forward through automatic sliding doors into a Toys R Us store, December 1997, handheld with slight head bob from footsteps, micro tilt down to see white speckled tile floor then back to eye level. The viewer is the camera. No characters in frame. Red shopping carts visible at right edge. Bright fluorescent overhead lights. Yellow and red Geoffrey the Giraffe signage. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer's eyes glance quickly down and right toward shopping carts and floor",
+      "camera_motion": "quick head turn right, sharp tilt down toward floor and cart corral, subtle handheld shake, peripheral blur on left side",
+      "emotion_arc": "scanning, observing environment",
+      "physics_notes": "rapid head rotation with natural momentum, slight overshoot then settle",
+      "background_behavior": "mom's hands pulling cart in motion, kid's legs swinging slightly, cart wheels rattle",
+      "consistency_notes": "maintain white speckled tile with black speckles from input image, red Toys R Us cart logo visible",
+      "full_prompt": "First-person POV quick glance down and right at Toys R Us cart corral, December 1997, handheld with quick head turn and tilt down motion. The viewer is the camera. No characters in frame. Red shopping carts with logo, woman's hands pulling cart from waist down only, child's legs in seat, white speckled tile floor. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer inhales deeply, head tilts up slightly to take in the view ahead",
+      "camera_motion": "subtle upward head tilt, camera pause with breathing rhythm visible through micro-movements, handheld stillness with nostril flare implied",
+      "emotion_arc": "sensory memory trigger, nostalgia, anticipation",
+      "physics_notes": "chest expansion from deep breath creates subtle camera rise, natural human breathing micro-movements",
+      "background_behavior": "fluorescent lights hum at 60 Hz, slight lens flare from overhead panels, ambient A/C whoosh",
+      "consistency_notes": "maintain colorful toy packaging on shelves and yellow price signs from input image, Geoffrey signage on back wall visible",
+      "full_prompt": "First-person POV looking into main Toys R Us aisle, December 1997, subtle upward head tilt with breathing pause, handheld stillness with micro-movements from inhale. The viewer is the camera. No characters in frame. Colorful toy packaging on shelves stretching into distance. Yellow price signs. Bright fluorescent overhead lighting with slight lens flare. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer feels a hand land on shoulder, glances down and right to see grandmother's hand and purse",
+      "camera_motion": "head turns right and down, hand enters frame from above and rests on shoulder area, slight bob from weight of touch, peripheral vision blur on left",
+      "emotion_arc": "surprise, grounding, anticipation",
+      "physics_notes": "natural head rotation with slight delay as weight lands on shoulder, keys jingle from purse motion",
+      "background_behavior": "purse strap creaks, keys jingle and settle, grandmother leaning motion implied",
+      "consistency_notes": "maintain brown leather purse with metal keychain from input image, white speckled tile floor visible at bottom",
+      "full_prompt": "First-person POV head turning right and down at Toys R Us entrance, December 1997, handheld with head turn motion as elderly woman's hand enters frame and rests on shoulder. The viewer is the camera. No characters in frame, no faces visible. Brown leather purse with keys visible at frame edge. White speckled tile floor. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer nods down in agreement then snaps head back up to face the aisles ahead",
+      "camera_motion": "camera nods down sharply then tilts back up with slight overshoot, forward momentum resumes, handheld shake increases with excitement",
+      "emotion_arc": "acknowledgment, determination, excitement building",
+      "physics_notes": "head nod with natural inertia, slight pause at bottom of nod, snap back up with overshoot then settle",
+      "background_behavior": "footsteps begin at end of shot, ambient store noise increases as head comes back up",
+      "consistency_notes": "maintain colorful toy shelves on both sides and yellow sale signs from input image, depth of field with aisles stretching into distance",
+      "full_prompt": "First-person POV camera nodding down sharply then tilting back up facing Toys R Us aisles, December 1997, handheld with head nod motion and slight overshoot, forward momentum resumes. The viewer is the camera. No characters in frame. Colorful toy shelves on both sides. Yellow sale signs. Bright fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_seconds": 2.8,
+      "subject_action": "the viewer walks slowly forward past action figure wall, head panning left to scan toys",
+      "camera_motion": "slow forward walk with 2 Hz footfall bounce, head pans left smoothly across toy wall, slight deceleration mid-shot to take it all in, handheld with natural gait",
+      "emotion_arc": "scanning, evaluating, wonder, indecision building",
+      "physics_notes": "natural walking gait with vertical bob, head pan with smooth vestibular motion, slight deceleration creates momentum shift",
+      "background_behavior": "blister pack toys hang on pegs with slight sway, kid yelling nearby creates head micro-reaction, boxes being touched by others in peripheral vision",
+      "consistency_notes": "maintain Star Wars Power of the Force green cardbacks and Power Rangers Zeo figures from input image, yellow price tags visible",
+      "full_prompt": "First-person POV slow walk forward past Toys R Us action figure aisle, December 1997, handheld with footfall bounce and head panning left smoothly across wall of toys, slight deceleration mid-shot. The viewer is the camera. No characters in frame. Star Wars and Power Rangers blister packs hanging on pegs. Colorful cardboard backing. Yellow price tags. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_07",
+      "duration_seconds": 2.5,
+      "subject_action": "the viewer stops walking and leans slightly forward toward video game display case, breathing visible through micro-movements",
+      "camera_motion": "camera stops forward motion, slight lean forward toward glass, handheld stillness with breathing rhythm visible through subtle 0.3 Hz bob, faint reflection in glass shifts slightly",
+      "emotion_arc": "longing, desire, evaluation, restraint",
+      "physics_notes": "breathing creates subtle vertical camera movement at 0.3 Hz, lean forward shifts perspective slightly, reflection in glass moves with head position",
+      "background_behavior": "demo kiosk at right edge shows Crash Bandicoot gameplay with button mashing sounds, glass tap from kid nearby creates micro-flinch",
+      "consistency_notes": "maintain Nintendo 64 and PlayStation game boxes behind glass from input image, faint reflection visible, slight lens glare on glass surface",
+      "full_prompt": "First-person POV stopped and leaning slightly forward at Toys R Us video game display case, December 1997, handheld stillness with breathing rhythm visible through subtle bob. The viewer is the camera. No characters in frame. Nintendo 64 GoldenEye 007 and PlayStation Crash Bandicoot boxes behind glass. Demo kiosk at right edge. Faint reflection in glass. Slight lens glare. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_08",
+      "duration_seconds": 2.7,
+      "subject_action": "the viewer walks slowly forward, head tilts up to see stacked board game boxes, right hand reaches toward shelf then hesitates and pulls back",
+      "camera_motion": "slow walk forward with footfall bounce, head tilts up to see ceiling-high stacks, right hand enters frame from bottom right and reaches toward middle shelf, fingers touch box, hesitate, then pull back, handheld shake throughout",
+      "emotion_arc": "curiosity, temptation, consideration, restraint, indecision",
+      "physics_notes": "upward head tilt shifts horizon line, hand reach creates slight body lean forward, hesitation creates micro-pause in hand motion, pullback has natural momentum",
+      "background_behavior": "cardboard boxes shift slightly on shelves, ambient aisle echo, distant intercom announcement creates brief head micro-turn",
+      "consistency_notes": "maintain Monopoly and Battleship boxes stacked high from input image, colorful game packaging, slight upward camera angle",
+      "full_prompt": "First-person POV slow walk forward in Toys R Us board game aisle, December 1997, handheld with footfall bounce, head tilting up to see stacked boxes, right hand entering frame reaching toward shelf then hesitating and pulling back. The viewer is the camera. No characters in frame. Monopoly, Sorry, Battleship boxes stacked high. Colorful game packaging. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_09",
+      "duration_seconds": 2.6,
+      "subject_action": "the viewer stands still watching RC car demo, head tracking left to right following car motion",
+      "camera_motion": "handheld stillness with slight sway, head tracks left to right following RC car movement with smooth pursuit eye motion, other kids shifting in peripheral vision creates frame edge motion",
+      "emotion_arc": "fascination, entertainment, vicarious excitement",
+      "physics_notes": "smooth pursuit head tracking with natural lag behind fast-moving car, slight anticipatory head movement before car crashes, micro-flinch at crash impact",
+      "background_behavior": "RC car races forward with motion blur, crashes into foam wall, motor whines as wheels spin, backs up and goes again, kids' heads bob in peripheral vision",
+      "consistency_notes": "maintain red Tyco RC car on platform with foam barriers from input image, motion blur on car, children's heads visible from behind at frame edges",
+      "full_prompt": "First-person POV standing still watching Toys R Us RC car demo display, December 1997, handheld with slight sway, head tracking left to right following car movement with smooth motion. The viewer is the camera. No characters in frame, only backs of kids' heads at edges. Red RC car on platform with motion blur. Foam barriers. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_10",
+      "duration_seconds": 2.9,
+      "subject_action": "the viewer walks slowly forward, head panning across LEGO sets, right hand reaches out and touches a box, lingers on price tag, breathing becomes heavier",
+      "camera_motion": "slow forward walk with footfall bounce, head pans right across LEGO sets, right hand enters frame from bottom right and touches box in foreground, fingers linger on $19.99 price tag, breathing rhythm intensifies creating more pronounced camera bob, handheld shake increases",
+      "emotion_arc": "scanning, discovery, desire, calculation, anxiety building",
+      "physics_notes": "hand touch creates slight forward body lean, fingers linger with micro-tremor, heavier breathing creates 0.4 Hz vertical bob with increased amplitude, slight sweat makes hand stick briefly to box",
+      "background_behavior": "plastic LEGO bricks rattle inside touched box, kid nearby flipping instruction booklet creates page flutter sound, boxes shift on shelf from touch",
+      "consistency_notes": "maintain LEGO Castle and Space sets from input image, yellow price tag showing $19.99, instruction booklet visible through clear window",
+      "full_prompt": "First-person POV slow walk forward in Toys R Us LEGO aisle, December 1997, handheld with footfall bounce, head panning across sets, right hand entering frame touching box and lingering on $19.99 price tag, breathing becoming heavier. The viewer is the camera. No characters in frame. LEGO Castle Royal Knights and Space Insectoids sets. Colorful packaging. Yellow price tags. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_11",
+      "duration_seconds": 2.4,
+      "subject_action": "the viewer looks down at own hands juggling three toy boxes, feeling their weight",
+      "camera_motion": "head tilts down sharply to look at hands, both hands visible in frame juggling boxes, slight shake from weight of items, boxes clack together creating micro-impacts, handheld instability increases",
+      "emotion_arc": "overwhelm, indecision paralysis, anxiety, calculation",
+      "physics_notes": "sharp downward head tilt creates momentum, weight of boxes causes arm tremor visible in frame, boxes clacking together creates micro-impacts that shake camera, breathing rhythm visible at 0.4 Hz",
+      "background_behavior": "plastic packaging crinkles, cardboard boxes clack together, ambient store noise muffled by internal focus, slight hand sweat visible on packaging",
+      "consistency_notes": "maintain Star Wars action figure blister pack, Tyco RC car box, and LEGO Castle set from input image, hands slightly sweaty, Toys R Us aisle blurred in background",
+      "full_prompt": "First-person POV looking down sharply at own hands holding three toy boxes, December 1997, handheld with head tilt down motion, both hands juggling Star Wars figure, RC car box, and LEGO set, slight shake from weight, boxes clacking together. The viewer is the camera. No characters in frame, only viewer's own hands and arms visible. Toys R Us aisle background blurred. Fluorescent overhead lighting. VHS color bleed, warm color grade with slight magenta push, mild film grain, 9:16 vertical."
+    }
+  ]
+}

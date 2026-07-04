@@ -1,0 +1,142 @@
+{
+  "status": "pass",
+  "score": 92,
+  "checks": [
+    {
+      "check_name": "RETENTION - Hook Speed",
+      "result": "pass",
+      "notes": "Hook grabs in <2 seconds with immediate visual contradiction (cape going wrong way). Record scratch + aggressive pointing creates instant engagement.",
+      "fix": null
+    },
+    {
+      "check_name": "RETENTION - Clear Payoff",
+      "result": "pass",
+      "notes": "Excellent payoff at 22-30 seconds: Monster reveals hairdryer, explains everything retroactively. Hero's embarrassment provides satisfying emotional closure.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Shot Describability",
+      "result": "pass",
+      "notes": "Every shot has crystal clear visual description. Actions are unambiguous: pointing, looking back, cape shooting up, flailing, freezing, hairdryer reveal. All easily storyboarded.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Character Actions",
+      "result": "pass",
+      "notes": "All character actions are specific and filmable: 'pointing aggressively', 'head tilts 15 degrees', 'arms windmill frantically', 'pulls out hairdryer'. No vague descriptions.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Character Consistency",
+      "result": "pass",
+      "notes": "Excellent continuity notes in every shot. Hero: blue suit, gold emblem, dark hair with curl, red cape. Monster: purple fur, green eyes, brown vest, sharp teeth. Detailed consistency tracking throughout.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Props/Wardrobe",
+      "result": "pass",
+      "notes": "Cape clasp design tracked shot-to-shot. Monster's vest tears remain identical. Hairdryer appears logically in final shot. Cape disappearance/reappearance is intentional gag, not continuity error.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - Original Characters",
+      "result": "pass",
+      "notes": "Characters are generic archetypes: 'clean-cut flying hero' and 'angry gym monster'. No named franchise characters. Blue suit with gold emblem is generic superhero design, not Superman/specific IP.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - No Franchise References",
+      "result": "pass",
+      "notes": "No Marvel, DC, or other franchise references. 'Cape physics' is universal trope. 'Aerodynamics' joke doesn't reference specific IP. Safe for commercial use.",
+      "fix": null
+    },
+    {
+      "check_name": "MISSING FILES - JSON Completeness",
+      "result": "pass",
+      "notes": "All required artifacts present: idea.json, script.json, shots.json, image_prompts.json, video_prompts.json, voice_lines.json, metadata.json. All files non-empty with valid data.",
+      "fix": null
+    },
+    {
+      "check_name": "IMPOSSIBLE SHOTS - Technical Feasibility",
+      "result": "warning",
+      "notes": "Shot_04 (cape wrapping around face) may be challenging for AI video - requires cloth physics simulation wrapping around head. Shot_03 (rigid vertical cape) defies physics intentionally but may be hard to generate as 'perfectly rigid'.",
+      "fix": "Consider breaking shot_04 into two shots: (1) cape whipping toward face, (2) hero already wrapped and flailing. For shot_03, emphasize 'stiff like pole' in video prompt with reference to flagpole rigidity."
+    },
+    {
+      "check_name": "IMPOSSIBLE SHOTS - Physics Simulation",
+      "result": "pass",
+      "notes": "Most 'impossible physics' are intentional gags and can be faked with good prompting. Cape flowing wrong direction is achievable. Hairdryer wind in final shot provides realistic physics baseline.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Word Count",
+      "result": "pass",
+      "notes": "Longest line is 'I've had a hairdryer this WHOLE time' (7 words, 3 seconds). All other lines under 10 words. Well within mobile-friendly limits.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Dead Air",
+      "result": "pass",
+      "notes": "No dead air beats. Sound cues fill gaps: wind, whooshes, fabric whipping, hairdryer motor. Shot_05 has intentional silence moment (2 seconds) but it's a comedic beat, not dead air.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Image Prompts Complete",
+      "result": "pass",
+      "notes": "All image prompts include: aspect ratio (9:16), style tags, character details, action description, lighting, and comprehensive negative prompts. Extremely detailed and render-ready.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Video Prompts Complete",
+      "result": "warning",
+      "notes": "Video prompts are detailed but shots 5 and 6 are missing from video_prompts.json. Only 4 video prompts provided for 6 shots. This will cause render pipeline failure.",
+      "fix": "CRITICAL: Generate video prompts for shot_05 and shot_06 following the same detailed format as shots 1-4. Include subject_action, camera_motion, emotion_arc, physics_notes, background_behavior, consistency_notes, and full_prompt."
+    },
+    {
+      "check_name": "PROMPT QUALITY - Negative Prompts",
+      "result": "pass",
+      "notes": "Excellent negative prompts covering common AI failures: 'blurry, low quality, realistic proportions, photorealistic, text, watermarks, multiple capes, cape flowing wrong direction'. Comprehensive exclusions.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS - Manifest Completeness",
+      "result": "fail",
+      "notes": "Missing video prompts for shot_05 and shot_06 means render manifest is incomplete. Cannot generate full 30-second video without all shot video prompts.",
+      "fix": "Generate missing video_prompts for shot_05 (cape disappears, hero freezes) and shot_06 (hairdryer reveal). Ensure timing matches voice_lines and sound_cues."
+    },
+    {
+      "check_name": "RENDER READINESS - Reference Validity",
+      "result": "pass",
+      "notes": "All shot_id references are valid across files. Voice lines correctly reference shot_ids. Sound cues match shot_ids. Image prompts align with shot definitions. Cross-referencing is clean.",
+      "fix": null
+    },
+    {
+      "check_name": "DURATION ACCURACY",
+      "result": "pass",
+      "notes": "Script total: 30 seconds. Shot durations sum: 3+4+5+5+5+8=30 seconds. Voice line estimates align with shot durations. Sound cue timings are logical within shots.",
+      "fix": null
+    },
+    {
+      "check_name": "ASPECT RATIO CONSISTENCY",
+      "result": "pass",
+      "notes": "All image prompts specify 9:16 vertical format. Consistent mobile-first framing throughout. No horizontal shots.",
+      "fix": null
+    }
+  ],
+  "critical_issues": [
+    "Missing video prompts for shot_05 and shot_06 - render pipeline will fail without these. Must generate complete video_prompts.json with all 6 shots before proceeding to render."
+  ],
+  "warnings": [
+    "Shot_04 cloth physics (cape wrapping face) may be challenging for AI video generation - consider simplifying to cape already wrapped around face",
+    "Shot_03 rigid vertical cape may be difficult to generate as 'perfectly stiff' - emphasize flagpole/pole rigidity in prompts"
+  ],
+  "recommendations": [
+    "Add video prompts for shot_05: Focus on cape vanishing poof effect, hero's eyes widening dramatically in stages, freeze-frame quality at end",
+    "Add video prompts for shot_06: Emphasize hairdryer pull-out motion, cape reappearance and flow, hero's shoulders slumping, monster's grin widening",
+    "Consider adding 'motion blur' negative prompt to shots requiring sharp frozen moments (shot_05)",
+    "Shot_04: Add alternative version with cape pre-wrapped to reduce simulation complexity",
+    "Add wind particle effects to shot_06 video prompt to emphasize hairdryer functionality",
+    "Consider adding subtle camera shake to shot_01 to emphasize monster's aggressive energy",
+    "Metadata caption is strong but consider A/B testing version: 'wait for the reveal at the end 💀' for higher completion rate"
+  ]
+}

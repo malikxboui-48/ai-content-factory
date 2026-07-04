@@ -1,0 +1,195 @@
+{
+  "voice_lines": [
+    {
+      "line_id": "line_01",
+      "shot_id": "shot_01",
+      "character": "Monster",
+      "text": "BRO.",
+      "tone_notes": "angry, accusatory, loud",
+      "estimated_duration_seconds": 0.5,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_02",
+      "shot_id": "shot_01",
+      "character": "Monster",
+      "text": "Your cape is literally going the WRONG WAY.",
+      "tone_notes": "frustrated, emphasizing 'wrong way', aggressive",
+      "estimated_duration_seconds": 2.5,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_03",
+      "shot_id": "shot_02",
+      "character": "Hero",
+      "text": "It's... aerodynamics!",
+      "tone_notes": "nervous, defensive, voice cracking slightly",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_04",
+      "shot_id": "shot_02",
+      "character": "Hero",
+      "text": "You wouldn't understand!",
+      "tone_notes": "defensive, trying to sound confident but failing, slightly higher pitch",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_05",
+      "shot_id": "shot_03",
+      "character": "Monster",
+      "text": "Oh yeah?",
+      "tone_notes": "smug, sarcastic, triumphant",
+      "estimated_duration_seconds": 1.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_06",
+      "shot_id": "shot_03",
+      "character": "Monster",
+      "text": "Explain THAT aerodynamics!",
+      "tone_notes": "triumphant, mocking, emphasizing 'that'",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_07",
+      "shot_id": "shot_04",
+      "character": "Hero",
+      "text": "IT'S A SMART FABRIC—",
+      "tone_notes": "panicked, shouting, desperate",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_08",
+      "shot_id": "shot_04",
+      "character": "Hero",
+      "text": "MMPH!",
+      "tone_notes": "muffled, cut off abruptly, struggling",
+      "estimated_duration_seconds": 0.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_09",
+      "shot_id": "shot_05",
+      "character": "Hero",
+      "text": "WHERE DID IT—",
+      "tone_notes": "shocked, voice rising in panic, cut off mid-sentence",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_10",
+      "shot_id": "shot_06",
+      "character": "Monster",
+      "text": "Dude.",
+      "tone_notes": "casual, smug, dramatic pause after",
+      "estimated_duration_seconds": 1.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_11",
+      "shot_id": "shot_06",
+      "character": "Monster",
+      "text": "I've had a hairdryer this WHOLE time.",
+      "tone_notes": "triumphant reveal, emphasizing 'whole time', grinning while speaking",
+      "estimated_duration_seconds": 3.0,
+      "voice_assignment": "villain"
+    }
+  ],
+  "sound_cues": [
+    {
+      "cue_id": "cue_01",
+      "shot_id": "shot_01",
+      "description": "Record scratch sound effect",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_02",
+      "shot_id": "shot_01",
+      "description": "Strong wind whoosh continuous",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_03",
+      "shot_id": "shot_02",
+      "description": "Nervous laugh from hero",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_04",
+      "shot_id": "shot_02",
+      "description": "Wind continuing in background",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_05",
+      "shot_id": "shot_03",
+      "description": "Dramatic whoosh up sound as cape shoots vertical",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_06",
+      "shot_id": "shot_03",
+      "description": "Dramatic sting music",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_07",
+      "shot_id": "shot_04",
+      "description": "Fabric whipping sound",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_08",
+      "shot_id": "shot_04",
+      "description": "Muffled yelling and struggling sounds",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_09",
+      "shot_id": "shot_04",
+      "description": "Stumbling footsteps",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_10",
+      "shot_id": "shot_04",
+      "description": "Monster laughing in background",
+      "timing_seconds": 3.0
+    },
+    {
+      "cue_id": "cue_11",
+      "shot_id": "shot_05",
+      "description": "Poof disappearing sound effect",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_12",
+      "shot_id": "shot_05",
+      "description": "Moment of silence with faint wind",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_13",
+      "shot_id": "shot_06",
+      "description": "Hairdryer motor sound loud and clear",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_14",
+      "shot_id": "shot_06",
+      "description": "Sad trombone defeat music",
+      "timing_seconds": 4.0
+    },
+    {
+      "cue_id": "cue_15",
+      "shot_id": "shot_06",
+      "description": "Hero's quiet groan of defeat",
+      "timing_seconds": 6.0
+    }
+  ]
+}

@@ -1,32 +1,62 @@
-style_packs:
+﻿style_packs:
   meme_green_screen:
-    name: "Meme Green Screen"
-    format: "9:16"
-    duration_range: [20, 30]
-    visual_style: "bright cinematic 3D, green screen studio, exaggerated expressions, simple props, fast comedic cuts"
-    color_palette: "vivid primaries, neon accents, high contrast"
-    caption_style: "short, all-caps punch captions"
-    transition_style: "fast cut, smash cut"
-    audio_style: "punchy sound effects, comedic timing"
-    character_defaults:
-      - archetype: "angry gym monster"
-        description: "massive green muscle-bound character, tank top, exaggerated furious expression"
-      - archetype: "clean-cut flying hero"
-        description: "sleek blue suit, cape, polished look, confident posture"
+    name: meme_green_screen
+    visual_style: bright cinematic 3D
     ip_safe: true
-    rights_mode: false
+    duration_range: [25, 30]
 
-  cinematic_drama:
-    name: "Cinematic Drama"
-    format: "9:16"
-    duration_range: [30, 45]
-    visual_style: "dark cinematic, moody lighting, dramatic close-ups, film grain"
-    color_palette: "desaturated with warm highlights"
-    caption_style: "subtitle-style lowercase"
-    transition_style: "slow dissolve, match cut"
-    audio_style: "orchestral swells, ambient tension"
-    character_defaults:
-      - archetype: "brooding detective"
-        description: "trench coat, shadows across face, cigarette optional"
-    ip_safe: true
-    rights_mode: false
+  throwback_pov:
+    name: throwback_pov
+    visual_style: first-person POV handheld VHS-grade footage
+    ip_safe: false
+    duration_range: [22, 30]
+    target_bpm: 105
+    era_options:
+      - 1992-1995
+      - 1996-1999
+      - 2000-2003
+      - 2004-2008
+    location_options:
+      - suburban indoor mall
+      - chain grocery store
+      - video rental store
+      - arcade
+      - food court
+      - big-box toy store
+      - chain bookstore
+      - drive-thru fast food
+      - bowling alley
+      - movie theater lobby
+    color_grade: warm tungsten, slight VHS color bleed, mild film grain, soft contrast, slight cyan in shadows
+    cut_pattern: hook_burst_then_medium_then_accel
+    burn_in_captions: true
+    voice_strategy: title_card_only
+    brand_examples:
+      "1992-1995":
+        - Toys R Us, KB Toys, Discovery Zone, Chuck E. Cheese, Showbiz Pizza
+        - Blockbuster, Hollywood Video
+        - Sam Goody, Camelot Music, Tower Records, Wherehouse
+        - Sears, JCPenney, Kmart, Caldor, Service Merchandise, Montgomery Ward
+        - Kroger, Winn-Dixie, A&P, Piggly Wiggly
+        - Pizza Hut dine-in, Long John Silvers, Roy Rogers, Howard Johnson
+      "1996-1999":
+        - Spencers Gifts, Hot Topic, Wet Seal, Limited Too
+        - Borders, Waldenbooks, B Dalton
+        - FYE, Suncoast Motion Picture Company, Sam Goody, Tower Records
+        - Babbages, Software Etc, Egghead Software, CompUSA, Circuit City
+        - McDonalds PlayPlace, Burger King, Wendys, Taco Bell, KFC
+        - The Gap, Old Navy, American Eagle, Abercrombie
+      "2000-2003":
+        - Hollister, Aeropostale, dELiAs, Bath and Body Works, Victorias Secret Pink
+        - Build-A-Bear, GameStop, FuncoLand, EB Games
+        - Best Buy, RadioShack, CompUSA, Circuit City
+        - Borders, Barnes and Noble
+        - Krispy Kreme, Cinnabon, Auntie Annes, Mrs Fields
+        - Walmart Supercenter, Target
+      "2004-2008":
+        - Hot Topic, Pacsun, Aeropostale, American Apparel
+        - Blockbuster declining, Movie Gallery
+        - Barnes and Noble, Borders
+        - Apple Store early, Best Buy, RadioShack, CompUSA closing
+        - Starbucks dominance, Caribou Coffee, Cosi
+        - IKEA, World Market, Cost Plus

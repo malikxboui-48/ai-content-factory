@@ -1,0 +1,3 @@
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/audio/line_01.mp3'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/audio/line_02.mp3'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/audio/line_03.mp3'

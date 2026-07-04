@@ -1,0 +1,8 @@
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_04_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_05_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_06_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_07_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_08_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_09_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_10_trim.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-22_pov-blockbuster-friday-night-1998/final/trimmed/shot_11_trim.mp4'

@@ -1,0 +1,183 @@
+{
+  "voice_lines": [
+    {
+      "line_id": "line_01",
+      "shot_id": "shot_01",
+      "character": "narrator",
+      "text": "POV: Toy store birthday trip, December 1997",
+      "tone_notes": "calm matter-of-fact, slight nostalgic warmth, no theatrics",
+      "estimated_duration_seconds": 2.6,
+      "voice_assignment": "narrator"
+    }
+  ],
+  "sound_cues": [
+    {
+      "cue_id": "sfx_01",
+      "shot_id": "shot_01",
+      "description": "automatic door whoosh open",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "sfx_02",
+      "shot_id": "shot_01",
+      "description": "kids screaming and mall chatter burst",
+      "timing_seconds": 0.2
+    },
+    {
+      "cue_id": "sfx_03",
+      "shot_id": "shot_02",
+      "description": "shopping cart wheels rattling",
+      "timing_seconds": 0.6
+    },
+    {
+      "cue_id": "sfx_04",
+      "shot_id": "shot_02",
+      "description": "kid whining, mom saying no",
+      "timing_seconds": 0.8
+    },
+    {
+      "cue_id": "sfx_05",
+      "shot_id": "shot_03",
+      "description": "fluorescent overhead hum",
+      "timing_seconds": 1.2
+    },
+    {
+      "cue_id": "sfx_06",
+      "shot_id": "shot_03",
+      "description": "cash register ding",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "sfx_07",
+      "shot_id": "shot_04",
+      "description": "keys jingling",
+      "timing_seconds": 1.8
+    },
+    {
+      "cue_id": "sfx_08",
+      "shot_id": "shot_04",
+      "description": "grandma voice murmur",
+      "timing_seconds": 1.9
+    },
+    {
+      "cue_id": "sfx_09",
+      "shot_id": "shot_06",
+      "description": "footsteps on tile floor",
+      "timing_seconds": 3.0
+    },
+    {
+      "cue_id": "sfx_10",
+      "shot_id": "shot_06",
+      "description": "kid yelling I WANT THAT ONE",
+      "timing_seconds": 4.2
+    },
+    {
+      "cue_id": "sfx_11",
+      "shot_id": "shot_06",
+      "description": "plastic packaging rustling",
+      "timing_seconds": 5.0
+    },
+    {
+      "cue_id": "sfx_12",
+      "shot_id": "shot_07",
+      "description": "Crash Bandicoot game demo audio",
+      "timing_seconds": 5.8
+    },
+    {
+      "cue_id": "sfx_13",
+      "shot_id": "shot_07",
+      "description": "button mashing, kid saying MY TURN",
+      "timing_seconds": 7.0
+    },
+    {
+      "cue_id": "sfx_14",
+      "shot_id": "shot_08",
+      "description": "cardboard box sliding on shelf",
+      "timing_seconds": 8.3
+    },
+    {
+      "cue_id": "sfx_15",
+      "shot_id": "shot_08",
+      "description": "distant intercom announcement",
+      "timing_seconds": 9.5
+    },
+    {
+      "cue_id": "sfx_16",
+      "shot_id": "shot_09",
+      "description": "RC car motor whine",
+      "timing_seconds": 11.0
+    },
+    {
+      "cue_id": "sfx_17",
+      "shot_id": "shot_09",
+      "description": "plastic crash into foam wall",
+      "timing_seconds": 12.2
+    },
+    {
+      "cue_id": "sfx_18",
+      "shot_id": "shot_09",
+      "description": "motor revving, kids laughing",
+      "timing_seconds": 13.0
+    },
+    {
+      "cue_id": "sfx_19",
+      "shot_id": "shot_10",
+      "description": "plastic LEGO bricks rattling in box",
+      "timing_seconds": 13.6
+    },
+    {
+      "cue_id": "sfx_20",
+      "shot_id": "shot_10",
+      "description": "breathing heavier",
+      "timing_seconds": 15.2
+    },
+    {
+      "cue_id": "sfx_21",
+      "shot_id": "shot_11",
+      "description": "boxes clacking together",
+      "timing_seconds": 16.5
+    },
+    {
+      "cue_id": "sfx_22",
+      "shot_id": "shot_11",
+      "description": "uncertain hum",
+      "timing_seconds": 17.8
+    },
+    {
+      "cue_id": "sfx_23",
+      "shot_id": "shot_12",
+      "description": "register beep",
+      "timing_seconds": 18.9
+    },
+    {
+      "cue_id": "sfx_24",
+      "shot_id": "shot_12",
+      "description": "cashier sigh, grandma saying honey",
+      "timing_seconds": 20.2
+    },
+    {
+      "cue_id": "sfx_25",
+      "shot_id": "shot_13",
+      "description": "fast footsteps, heartbeat thump",
+      "timing_seconds": 22.0
+    },
+    {
+      "cue_id": "sfx_26",
+      "shot_id": "shot_13",
+      "description": "boxes rattling",
+      "timing_seconds": 22.4
+    },
+    {
+      "cue_id": "sfx_27",
+      "shot_id": "shot_14",
+      "description": "boxes thud on counter",
+      "timing_seconds": 22.7
+    },
+    {
+      "cue_id": "sfx_28",
+      "shot_id": "shot_14",
+      "description": "cashier tapping pen, your gulp",
+      "timing_seconds": 23.2
+    }
+  ]
+}

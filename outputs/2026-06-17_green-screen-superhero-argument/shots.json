@@ -1,0 +1,142 @@
+{
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "duration_seconds": 3.0,
+      "location": "Urban rooftop at sunset with city skyline in background, strong wind blowing from right to left",
+      "characters": [
+        {
+          "name": "Monster",
+          "action": "Pointing aggressively with clawed finger at hero's cape",
+          "expression": "Angry and accusatory with furrowed brow",
+          "position": "Left side of frame, facing right toward hero"
+        },
+        {
+          "name": "Hero",
+          "action": "Standing confidently in superhero pose",
+          "expression": "Confused and caught off-guard",
+          "position": "Right side of frame, red cape flowing LEFT while wind blows RIGHT"
+        }
+      ],
+      "camera": "Medium split-screen shot with wind direction arrows overlaid - blue arrows showing wind going right, red arrows showing cape going left",
+      "action_description": "Monster aggressively points at hero's cape which is dramatically flowing in the opposite direction of visible wind effects (debris, clouds moving right, cape flowing left)",
+      "dialogue": "BRO. Your cape is literally going the WRONG WAY.",
+      "required_image_prompt_summary": "Split screen showing angry monster character pointing at superhero with red cape flowing left while wind arrows and environmental effects show wind blowing right, urban rooftop setting, sunset lighting, comedic contradiction",
+      "required_video_prompt_summary": "Monster's pointing gesture becomes more emphatic, cape billows left while debris and clouds blow right, wind direction arrows pulse for emphasis",
+      "audio_notes": "Record scratch sound effect, strong wind whoosh, monster's frustrated voice",
+      "caption_text": "Your cape is going the WRONG WAY 💨"
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_seconds": 4.0,
+      "location": "Same urban rooftop, sunset lighting, wind still blowing from right",
+      "characters": [
+        {
+          "name": "Hero",
+          "action": "Looking back over shoulder at own cape, then turning head to face monster with defensive hand gestures",
+          "expression": "Nervous smile with visible sweat drops, defensive and embarrassed",
+          "position": "Center frame, body turned to show cape still defying physics"
+        }
+      ],
+      "camera": "Medium close-up focusing on hero's face and upper body, slight Dutch angle to emphasize awkwardness",
+      "action_description": "Hero cranes neck to look at own cape, realizes the problem, turns back to monster with both hands raised in defensive 'hear me out' gesture, nervous laugh, sweat drops visible on forehead, cape continues flowing wrong direction",
+      "dialogue": "It's... aerodynamics! You wouldn't understand!",
+      "required_image_prompt_summary": "Nervous superhero in red cape looking back over shoulder with defensive hand gestures, sweat drops on face, embarrassed smile, cape flowing in wrong direction, rooftop background",
+      "required_video_prompt_summary": "Hero's head turns from looking at cape to facing forward, hands gesture defensively, nervous smile twitches, sweat drop rolls down face, cape continues defying physics by flowing left",
+      "audio_notes": "Nervous laugh, voice cracking slightly on 'aerodynamics', wind continuing in background",
+      "caption_text": "It's... aerodynamics! 😅💦"
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_seconds": 5.0,
+      "location": "Same urban rooftop at sunset, wind has stopped",
+      "characters": [
+        {
+          "name": "Hero",
+          "action": "Standing frozen, head tilted back looking straight up",
+          "expression": "Eyes wide with horror and disbelief",
+          "position": "Center frame, cape now rigid and pointing straight up vertically like a flagpole"
+        },
+        {
+          "name": "Monster",
+          "action": "Standing with arms crossed, smug expression",
+          "expression": "Smirking with raised eyebrow, triumphant",
+          "position": "Left side of frame, looking at hero's cape situation"
+        }
+      ],
+      "camera": "Wide shot showing full body of both characters with emphasis on cape shooting straight up, low angle to emphasize vertical cape",
+      "action_description": "Cape suddenly defies gravity completely and shoots straight up into the sky like a rigid pole, hero's head snaps back to look up at it in horror, monster crosses arms with smug 'I told you so' expression",
+      "dialogue": "Oh yeah? Explain THAT aerodynamics!",
+      "required_image_prompt_summary": "Superhero with red cape pointing straight up vertically like a rigid flagpole, hero looking up in horror, smug monster with crossed arms on left, rooftop setting, dramatic lighting",
+      "required_video_prompt_summary": "Cape rapidly shoots from horizontal to perfectly vertical position, hero's head tilts back following cape movement, monster crosses arms smugly, cape remains rigid and unmoving pointing at sky",
+      "audio_notes": "Dramatic whoosh up sound effect, dramatic sting music, monster's triumphant voice",
+      "caption_text": "Explain THAT aerodynamics! ⬆️"
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_seconds": 5.0,
+      "location": "Same urban rooftop, sunset turning to dusk",
+      "characters": [
+        {
+          "name": "Hero",
+          "action": "Flailing arms wildly, stumbling around blindly, body tilted off-balance",
+          "expression": "Face completely covered by cape wrapped around head, panic visible in body language",
+          "position": "Center frame, moving erratically across space"
+        }
+      ],
+      "camera": "Medium shot following hero's chaotic movement, slight handheld shake to emphasize panic",
+      "action_description": "Cape suddenly comes alive and wraps around hero's entire face like a constricting snake, hero stumbles blindly with arms windmilling trying to remove cape, body lurches side to side, nearly falling",
+      "dialogue": "IT'S A SMART FABRIC—MMPH!",
+      "required_image_prompt_summary": "Superhero with red cape completely wrapped around face and head like a blindfold, arms flailing wildly in panic, body off-balance mid-stumble, rooftop background, comedic physical comedy pose",
+      "required_video_prompt_summary": "Cape whips around and constricts hero's face, hero's arms windmill frantically, body stumbles left then right, nearly falls, muffled struggling visible through body language, cape tightens",
+      "audio_notes": "Fabric whipping sound effect, muffled yelling 'MMPH', stumbling footsteps, monster laughing in background",
+      "caption_text": "IT'S SMART FABRIC—MMPH! 🫣"
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_seconds": 5.0,
+      "location": "Same urban rooftop, dusk lighting with purple sky",
+      "characters": [
+        {
+          "name": "Hero",
+          "action": "Standing completely frozen mid-gesture, body stiff",
+          "expression": "Eyes enormously wide, mouth open in shock, face pale",
+          "position": "Center frame, shoulders visible showing empty cape clasp"
+        }
+      ],
+      "camera": "Close-up on hero's shoulders and face, emphasis on empty metal clasp where cape was attached",
+      "action_description": "Cape completely vanishes in an instant with poof effect, hero freezes mid-sentence with eyes going huge, empty metal cape clasp clearly visible on shoulders with no cape attached, complete silence moment",
+      "dialogue": "WHERE DID IT—",
+      "required_image_prompt_summary": "Shocked superhero with enormous wide eyes and open mouth, empty metal cape clasp on shoulders with no cape, hands frozen mid-gesture, rooftop background, cartoonish shock expression, slight poof smoke effect behind shoulders",
+      "required_video_prompt_summary": "Cape disappears in instant poof of smoke, hero's eyes widen dramatically, mouth drops open, body freezes completely, camera slowly pushes in on empty cape clasp, hero's pupils dilate",
+      "audio_notes": "Poof/disappearing sound effect, dialogue cuts off abruptly, moment of silence, faint wind",
+      "caption_text": "WHERE DID IT— 👻"
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_seconds": 8.0,
+      "location": "Same urban rooftop, dusk with city lights beginning to glow",
+      "characters": [
+        {
+          "name": "Monster",
+          "action": "Pulling out massive industrial hairdryer from behind back, aiming it at hero",
+          "expression": "Huge mischievous grin, smug satisfaction, one eyebrow raised",
+          "position": "Left side of frame, holding oversized salon-style hairdryer pointed right"
+        },
+        {
+          "name": "Hero",
+          "action": "Standing defeated, shoulders slumped, cape now reappeared and blowing 'correctly' from hairdryer wind",
+          "expression": "Pure embarrassment, red-faced, eyes closed in shame, grimacing",
+          "position": "Right side of frame, red cape now flowing naturally from left to right with hairdryer wind"
+        }
+      ],
+      "camera": "Wide two-shot showing both characters, slight low angle on monster to emphasize dominance of the reveal",
+      "action_description": "Monster triumphantly pulls out comically oversized professional hairdryer from behind back, turns it on with dramatic flourish, hero's cape suddenly reappears and flows perfectly with hairdryer wind direction, hero's face shows complete defeat and embarrassment",
+      "dialogue": "Dude. I've had a hairdryer this WHOLE time.",
+      "required_image_prompt_summary": "Grinning monster holding huge industrial hairdryer pointed at embarrassed red-faced superhero whose red cape now flows naturally with hairdryer wind, rooftop at dusk with city lights, comedic reveal moment, monster triumphant, hero defeated",
+      "required_video_prompt_summary": "Monster pulls hairdryer from behind back with flourish, turns it on, cape materializes and begins flowing with hairdryer wind direction, hero's shoulders slump in defeat, face turns red with embarrassment, monster's grin widens, cape flows naturally",
+      "audio_notes": "Hairdryer motor sound loud and clear, sad trombone/defeat music, monster's triumphant voice with slight echo, hero's quiet groan of defeat",
+      "caption_text": "I've had a hairdryer this WHOLE time 💨😂"
+    }
+  ]
+}

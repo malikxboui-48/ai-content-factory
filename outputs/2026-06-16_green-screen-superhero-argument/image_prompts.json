@@ -1,0 +1,88 @@
+{
+  "image_prompts": [
+    {
+      "shot_id": "shot_01",
+      "positive_prompt": "Muscular superhero in bright blue bodysuit with large red flowing cape, three-point landing pose with one knee down and fist on cracked pavement, confident triumphant smile, chiseled jaw, short dark hair, destroyed city street with collapsed buildings and rubble in background, thick smoke clouds, dramatic golden sun rays piercing through smoke from above, dust particles floating in air, debris scattered around impact point, cinematic 3D rendering, bright studio lighting, vertical 9:16 composition, sharp focus on hero's face and upper body, exaggerated heroic proportions, clean professional rendering",
+      "negative_prompt": "text, logos, watermarks, UI elements, real brand names, copyrighted characters, blurry, low quality, distorted anatomy, multiple heads, deformed hands, dark lighting, horizontal composition, realistic photography style, flat lighting",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic",
+        "3D rendering",
+        "superhero",
+        "dramatic lighting",
+        "action pose"
+      ],
+      "character_reference_notes": "Cape Hero: Muscular build, bright blue bodysuit, large flowing red cape, short dark hair, chiseled features, confident expression. This is the first appearance - establish his look for continuity."
+    },
+    {
+      "shot_id": "shot_02",
+      "positive_prompt": "Angry massive green muscular monster with bulging muscles and veins, wearing torn purple pants, furious expression with wide eyes and gritted teeth showing, holding clipboard with white papers, pointing accusatory finger forward, standing next to superhero in bright blue bodysuit and red cape (same hero from shot_01 with confident proud expression), destroyed city street background with rubble, floating insurance document papers with large red DENIED stamps overlaying scene, vertical 9:16 composition, bright cinematic 3D rendering, three-point studio lighting, exaggerated cartoon proportions, sharp focus on both characters",
+      "negative_prompt": "text, logos, watermarks, UI elements, real brand names, copyrighted characters, blurry, low quality, distorted anatomy, multiple heads, deformed hands, dark moody lighting, horizontal composition, realistic style, flat lighting, small characters",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic",
+        "3D rendering",
+        "comedy",
+        "dramatic contrast",
+        "dual character"
+      ],
+      "character_reference_notes": "Cape Hero: Same as shot_01 - bright blue bodysuit, red cape, muscular, short dark hair, now with proud oblivious expression. Green Muscle Monster: First appearance - massive hulking build (larger than hero), bright green skin, bulging muscles with visible veins, torn purple pants, furious facial expression, holding clipboard. Establish monster for continuity."
+    },
+    {
+      "shot_id": "shot_03",
+      "positive_prompt": "Nervous superhero in bright blue bodysuit and red cape (same hero from previous shots) waving one hand dismissively, uncomfortable forced smile with nervous wide eyes, large cartoon sweat drops on forehead, backing away pose, standing next to large green muscular monster with crossed arms and stern unamused expression wearing torn purple pants (same monster from shot_02), destroyed city buildings in background alternating with floating large golden dollar signs ($), comedic style, vertical 9:16 composition, bright cinematic 3D rendering, exaggerated facial expressions, clean studio lighting, sharp focus",
+      "negative_prompt": "text, logos, watermarks, UI elements, real brand names, copyrighted characters, blurry, low quality, distorted anatomy, dark lighting, horizontal composition, realistic photography, flat lighting, serious tone",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic",
+        "3D rendering",
+        "comedy",
+        "exaggerated expressions",
+        "comedic timing"
+      ],
+      "character_reference_notes": "Cape Hero: Same blue bodysuit and red cape from shots 01-02, now with nervous uncomfortable expression and cartoon sweat drops. Green Muscle Monster: Same massive green build, torn purple pants, crossed arms, stern expression from shot_02."
+    },
+    {
+      "shot_id": "shot_04",
+      "positive_prompt": "Extreme close-up of giant detailed invoice paper being held up by large green muscular hands with bulging veins, invoice shows clear line items 'Building Destruction x47', 'Cars Crushed x892', 'Emotional Distress', large red total '$4.7 BILLION' at bottom, angry green monster face behind paper with extremely wide bulging eyes and popping forehead veins, mouth open yelling (same monster from shots 02-03), small shocked superhero in bright blue suit and red cape visible at right edge with wide eyes and open mouth (same hero from previous shots), destroyed city blurred in background, vertical 9:16 composition, bright cinematic 3D rendering, sharp focus on invoice details and monster face",
+      "negative_prompt": "text logos, watermarks, UI overlays, copyrighted brands, blurry text, illegible writing, low quality, distorted hands, multiple heads, dark lighting, horizontal composition, realistic style, subtle expressions",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic",
+        "3D rendering",
+        "extreme close-up",
+        "comedy",
+        "exaggerated reaction"
+      ],
+      "character_reference_notes": "Green Muscle Monster: Same massive green hands and furious face from shots 02-03, now with extremely exaggerated anger (bulging eyes, popping veins). Cape Hero: Same blue bodysuit and red cape, visible at edge with shocked expression."
+    },
+    {
+      "shot_id": "shot_05",
+      "positive_prompt": "Superhero in bright blue bodysuit and red cape (same hero from all previous shots) blasting off vertically into sky, crouched launching pose with bright blue energy trail and motion blur streaking upward, red cape streaming dramatically behind and above, white dust cloud shaped like hero's body outline left on cracked ground below, angry green muscular monster in torn purple pants (same from shots 02-04) reaching upward with one arm from ground level in foreground, frustrated expression, destroyed city buildings in background, vertical 9:16 composition, dynamic speed lines, bright cinematic 3D rendering, sharp focus on energy effects and characters",
+      "negative_prompt": "text, logos, watermarks, UI elements, copyrighted characters, blurry, static pose, low quality, distorted anatomy, dark lighting, horizontal composition, realistic photography, flat composition, subtle effects",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic",
+        "3D rendering",
+        "action",
+        "dynamic motion",
+        "energy effects"
+      ],
+      "character_reference_notes": "Cape Hero: Same blue bodysuit and red cape from all previous shots, now in determined escape expression with panic in eyes. Green Muscle Monster: Same massive green build and torn purple pants, now with frustrated reaching pose and shocked/angry expression."
+    },
+    {
+      "shot_id": "shot_06",
+      "positive_prompt": "Large angry green muscular monster in torn purple pants (same from all previous shots) frozen mid-jump action pose, one muscular arm pointing upward dramatically, other hand gripping large flapping invoice paper, mouth wide open yelling with furious determined expression, bulging muscles and veins visible, viewed from low angle looking up at monster, destroyed city buildings visible in background behind, dynamic motion lines around figure, comedic action style, vertical 9:16 composition, bright cinematic 3D rendering, three-point studio lighting, exaggerated proportions and expression, sharp focus on monster's face and gesture",
+      "negative_prompt": "text, logos, watermarks, UI elements, copyrighted characters, blurry, static pose, low quality, distorted anatomy, multiple heads, dark moody lighting, horizontal composition, realistic photography, flat lighting, subtle expression, ground level view",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "cinematic",
+        "3D rendering",
+        "low angle",
+        "action freeze",
+        "comedy chase"
+      ],
+      "character_reference_notes": "Green Muscle Monster: Same massive green muscular build, torn purple pants, and furious expressions from all previous shots (02-05). Final shot establishes his determined chase energy with exaggerated mid-jump pose and yelling expression."
+    }
+  ]
+}

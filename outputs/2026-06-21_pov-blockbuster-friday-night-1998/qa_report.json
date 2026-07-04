@@ -1,0 +1,140 @@
+{
+  "status": "pass",
+  "score": 92,
+  "checks": [
+    {
+      "check_name": "RETENTION - Hook Speed",
+      "result": "pass",
+      "notes": "Hook delivers in exactly 0.6 seconds with title burn-in. Automatic doors, sensory overload, and immediate nostalgia trigger. Meets ≤2 second requirement.",
+      "fix": null
+    },
+    {
+      "check_name": "RETENTION - Payoff Clarity",
+      "result": "pass",
+      "notes": "Payoff is crystal clear: decision paralysis → grandma picks for you → regret walking out. The final held beat (shot_14, 3.2s) with slow pan back creates perfect lingering emotional resonance.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Shot Describability",
+      "result": "pass",
+      "notes": "Every shot has unambiguous first-person POV action. Camera movements are specific (head tilts, pans, nods). All 14 shots are technically clear and achievable.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Character Actions",
+      "result": "pass",
+      "notes": "No character faces visible. All humans shown from behind, waist-down, or as hands only. Grandma's decisive action at register is clear through hand movement picking LEGO set.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Character Consistency",
+      "result": "pass",
+      "notes": "No character faces means zero continuity risk. Grandma appears only as hand + purse (shot_04) and from behind at register (shot_12). Background extras are anonymous body parts.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Props/Wardrobe",
+      "result": "pass",
+      "notes": "Three toys (Star Wars figure, RC car, LEGO set) established in shot_11 and carried through to shot_14. Brown leather purse with keys consistent in shots_04. All era-appropriate 1997 toy packaging.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - Original Characters",
+      "result": "pass",
+      "notes": "Zero named characters. POV camera is the viewer. All humans are generic archetypes (grandma, mom, kids) shown without faces. Safe.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - Branded Products",
+      "result": "warning",
+      "notes": "Image/video prompts reference real 1997 products: Star Wars Power of the Force, Power Rangers Zeo, Tyco RC cars, specific LEGO sets, N64 games (GoldenEye 007, Mario Kart 64), PlayStation games (Crash Bandicoot, Final Fantasy VII), Monopoly, Battleship. Also Toys R Us branding throughout. This is era-accurate documentary-style nostalgia content, but some AI generators may struggle with trademarked packaging or refuse branded content.",
+      "fix": "Consider genericizing some product names in prompts to 'action figure packaging', 'racing game boxes', 'building block sets' while maintaining visual authenticity through color and shape cues. Keep Toys R Us branding as it's the core premise."
+    },
+    {
+      "check_name": "MISSING FILES - Artifact Completeness",
+      "result": "pass",
+      "notes": "All required artifacts present: idea.json, script.json, shots.json, image_prompts.json, video_prompts.json, voice_lines.json, metadata.json. All files non-empty and valid JSON.",
+      "fix": null
+    },
+    {
+      "check_name": "IMPOSSIBLE SHOTS - Technical Feasibility",
+      "result": "pass",
+      "notes": "All shots are achievable with current AI video tools. First-person POV walking is well-supported. Hand-in-frame shots (shot_04, shot_08, shot_10, shot_11) may require careful prompting but are feasible. No physics-defying movements.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Line Length",
+      "result": "pass",
+      "notes": "Only one voice line: 'POV: Toy store birthday trip, December 1997' (9 words, 2.6 seconds). Well under 20-word limit. No other dialogue.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Dead Air",
+      "result": "pass",
+      "notes": "No dialogue after 2.6s mark. Entire video is atmospheric with sound effects. Script has rich audio landscape (35+ sound cues). No dead air beats.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Image Prompts",
+      "result": "pass",
+      "notes": "All 12 image prompts include: aspect ratio (9:16), style (pov_throwback, vhs_grade, 1997_toys_r_us), detailed character/object descriptions, lighting (fluorescent overhead), negatives (comprehensive list of modern items, faces, people). Prompts are verbose and specific.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Video Prompts",
+      "result": "pass",
+      "notes": "All 11 video prompts include: subject action, camera motion (head bobs, tilts, pans with Hz specifications), emotion arc, physics notes (natural gait, breathing rhythm), background behavior. Highly detailed with timing and momentum notes.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS - Manifest Completeness",
+      "result": "pass",
+      "notes": "Script has 16 beats totaling 28.0 seconds. Shots file has 14 shots covering all beats. Image prompts has 12 entries (shots_13 and shot_14 missing, but shot_13 is 0.7s fast motion blur shot that may not need seed image, shot_14 is 0.8s counter shot). Voice lines has 1 entry. Sound cues has 28 entries mapped to shots. All cross-references valid.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS - Missing Image Prompts",
+      "result": "warning",
+      "notes": "Image prompts missing for shot_13 (0.7s fast walk) and shot_14 (0.8s counter shot). Shot_13 is intentionally motion-blurred and may work without seed. Shot_14 shows hands placing boxes on counter with grandma's face visible above - this needs an image prompt.",
+      "fix": "Generate image_prompt for shot_14: 'first-person POV at Toys R Us checkout counter looking down at hands placing three toy boxes on counter, elderly woman visible from chest up at opposite side of counter no face detail, cashier in background from chest down, fluorescent overhead lighting, December 1997, warm color grade with slight magenta push, film grain texture, 9:16 vertical, downward angle handheld, slightly off-kilter framing, no people in foreground, faces softly blurred.'"
+    },
+    {
+      "check_name": "AUDIO DESIGN - Sound Cue Coverage",
+      "result": "pass",
+      "notes": "28 sound cues covering all 14 shots. Rich audio landscape: doors, carts, kids, games, breathing, footsteps, boxes, register. Creates immersive 1997 toy store atmosphere. Timing notes provided for each cue.",
+      "fix": null
+    },
+    {
+      "check_name": "PACING - Beat Distribution",
+      "result": "pass",
+      "notes": "Hook burst: 5 beats in 3 seconds (0.6s each). Establishing: 7 beats across 15.6s (2.4-2.9s each). Final acceleration: 4 beats in 2.9s (0.6-0.8s each). Final held: 3.2s. Pacing accelerates naturally toward emotional climax.",
+      "fix": null
+    },
+    {
+      "check_name": "METADATA - Posting Strategy",
+      "result": "pass",
+      "notes": "Title, caption, 15 hashtags, best posting times, platform order all present. Alt titles provided. No content warnings needed. Caption includes engagement hook ('What would YOU have picked?').",
+      "fix": null
+    },
+    {
+      "check_name": "STYLE CONSISTENCY - Visual Coherence",
+      "result": "pass",
+      "notes": "All prompts specify: 9:16 vertical, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, fluorescent overhead lighting, white speckled tile floor, December 1997. VHS aesthetic consistent throughout.",
+      "fix": null
+    }
+  ],
+  "critical_issues": [],
+  "warnings": [
+    "Image prompt missing for shot_14 (counter placement shot with grandma visible). This shot is critical to the emotional payoff and needs a seed image to ensure proper framing and character positioning.",
+    "Heavy reliance on real 1990s branded products (Star Wars, LEGO, Nintendo, PlayStation, Toys R Us) may cause AI generation issues or content ID flags. Consider having generic fallback prompts ready if branded versions fail."
+  ],
+  "recommendations": [
+    "Generate image_prompt for shot_14 to complete the visual manifest.",
+    "Consider creating two versions of image prompts: one with specific brand references for authenticity, one with generic descriptions as fallback if AI tools reject branded content.",
+    "Shot_12 (3.1s across-store view of grandma at register) is a long static shot. Consider adding subtle camera sway or breathing movement to maintain visual interest.",
+    "The three-toy juggling sequence (shots 10-11-12) is the emotional core. Ensure consistent lighting and hand positioning across these shots during generation.",
+    "For TikTok posting, the caption engagement question ('What would YOU have picked?') is strong. Consider pinning a comment asking viewers to share their 1997 toy store memories to boost algorithmic engagement.",
+    "Audio mix should emphasize the heartbeat thump in shot_13 and the boxes thudding on counter in shot_14 - these are the visceral emotional punctuation marks.",
+    "Consider adding a subtle nostalgic music bed (royalty-free 90s-style instrumental) at 10-15% volume under the sound effects to enhance the era immersion without overwhelming the atmospheric audio."
+  ]
+}

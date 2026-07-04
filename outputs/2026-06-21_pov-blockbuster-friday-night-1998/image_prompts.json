@@ -1,0 +1,160 @@
+{
+  "image_prompts": [
+    {
+      "shot_id": "shot_01",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us entrance through automatic sliding doors, afternoon, bright fluorescent overhead lighting with slight warm bleed, white speckled tile floor, red shopping carts with Toys R Us logo stacked on right, yellow and red Geoffrey the Giraffe signage on walls, crowded entrance with people visible from chest down only, colorful toy packaging visible in background aisles, dropped ceiling tiles with fluorescent panels, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_02",
+      "positive_prompt": "first-person POV, immersive, handheld, looking down at angle, 1997 Toys R Us entrance cart corral, afternoon, bright fluorescent overhead lighting, white tile floor with black speckles, red Toys R Us shopping carts with logo visible, woman's hands pulling cart from waist down only, child's legs in cart seat, no faces visible, yellow and red store branding in background, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, downward angle handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Only body parts from neck down visible."
+    },
+    {
+      "shot_id": "shot_03",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us main aisle entrance, afternoon, bright fluorescent overhead lighting with slight lens flare, colorful toy packaging on shelves stretching into distance on both sides, yellow price signs with red borders, white speckled tile floor, Geoffrey the Giraffe signage visible on back wall, dropped ceiling with fluorescent panels, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, slight lens flare from overhead lights, 9:16 vertical, eye-level handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_04",
+      "positive_prompt": "first-person POV, immersive, handheld, looking down at angle, 1997 Toys R Us entrance area, afternoon, bright fluorescent overhead lighting, elderly woman's hand on shoulder in foreground, brown leather purse with metal keychain visible at frame edge, white speckled tile floor, red shopping carts blurred in background, no face visible only hand and purse, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, downward angle handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Only hand and purse visible."
+    },
+    {
+      "shot_id": "shot_05",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us main aisles stretching forward, afternoon, bright fluorescent overhead lighting, colorful toy shelves on both sides receding into distance, yellow sale signs with red borders, Star Wars and Power Rangers packaging visible on shelves, white speckled tile floor, depth of field with background slightly soft, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_06",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us action figure aisle, afternoon, bright fluorescent overhead lighting, wall of hanging blister pack toys on pegs, Star Wars Power of the Force figures with green cardbacks, Power Rangers Zeo figures, Batman & Robin movie figures, colorful cardboard backing, yellow price tags, white speckled tile floor, shallow depth of field on toys, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld panning left, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_07",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us video game display case, afternoon, bright fluorescent overhead lighting, glass display case with Nintendo 64 game boxes GoldenEye 007 and Mario Kart 64, PlayStation game boxes Crash Bandicoot and Final Fantasy VII, demo kiosk with CRT screen at right edge, faint reflection in glass, slight lens glare on glass surface, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld leaning forward slightly, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_08",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us board game aisle, afternoon, bright fluorescent overhead lighting, colorful game boxes stacked high to ceiling, Monopoly 1997 edition, Sorry, Battleship, Guess Who visible on shelves, right hand entering frame from bottom right reaching toward middle shelf, slight upward camera angle, white speckled tile floor visible at bottom, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, upward angle handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Only hand visible."
+    },
+    {
+      "shot_id": "shot_09",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us remote control car demo display, afternoon, bright fluorescent overhead lighting, red Tyco RC car on platform with motion blur, foam barrier walls, demo track setup, children's heads visible from behind at frame edges no faces, yellow price signs, white speckled tile floor, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, motion blur on moving car, 9:16 vertical, eye-level handheld tracking motion, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Only backs of heads visible at edges."
+    },
+    {
+      "shot_id": "shot_10",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us LEGO aisle, afternoon, bright fluorescent overhead lighting, colorful LEGO set boxes on shelves, LEGO Castle Royal Knights set 6090, LEGO Space Insectoids set, LEGO Pirates Imperial Trading Post set, right hand touching box in foreground, yellow price tag showing $19.99, instruction booklet visible through clear window in box, white speckled tile floor, shallow depth of field with background soft, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Only hand visible."
+    },
+    {
+      "shot_id": "shot_11",
+      "positive_prompt": "first-person POV, immersive, handheld, looking down at steep angle, 1997 Toys R Us aisle, afternoon, bright fluorescent overhead lighting, both hands visible in frame holding three toys, Star Wars action figure blister pack in left hand, Tyco RC car box in right hand, LEGO Castle set box tucked under right arm, plastic packaging crinkling, Toys R Us aisle shelves blurred in background, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, slight camera shake from weight, 9:16 vertical, downward angle handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Only hands and arms visible."
+    },
+    {
+      "shot_id": "shot_12",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1997 Toys R Us view across store to checkout counter, afternoon, bright fluorescent overhead lighting, elderly woman at register from behind pointing at wrist watch no face visible, cashier behind counter from chest down only, customer behind from shoulders down, yellow Toys R Us signage on walls, Geoffrey the Giraffe logo visible, white speckled tile floor, depth of field with checkout area in focus, slight digital push-in effect, warm color grade with slight magenta push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld across store, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1997_toys_r_us"
+      ],
+      "character_reference_notes": "No characters. POV camera only. People visible from behind or partial body only, no faces."
+    }
+  ]
+}

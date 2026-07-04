@@ -1,0 +1,72 @@
+{
+  "title": "Cape Physics Don't Make Sense",
+  "total_duration_seconds": 30.0,
+  "beats": [
+    {
+      "timestamp_seconds": 0.0,
+      "duration_seconds": 3.0,
+      "action": "Monster points aggressively at hero's cape blowing left while wind blows right",
+      "dialogue": "BRO. Your cape is literally going the WRONG WAY.",
+      "sound_cues": [
+        "record scratch",
+        "wind whoosh"
+      ],
+      "visual_notes": "Split screen showing wind direction arrows vs cape direction - obvious contradiction"
+    },
+    {
+      "timestamp_seconds": 3.0,
+      "duration_seconds": 4.0,
+      "action": "Hero looks back at cape, then at monster, defensive hand gestures",
+      "dialogue": "It's... aerodynamics! You wouldn't understand!",
+      "sound_cues": [
+        "nervous laugh"
+      ],
+      "visual_notes": "Hero sweating, cape continues defying physics"
+    },
+    {
+      "timestamp_seconds": 7.0,
+      "duration_seconds": 5.0,
+      "action": "Cape suddenly shoots straight up like it's possessed",
+      "dialogue": "Oh yeah? Explain THAT aerodynamics!",
+      "sound_cues": [
+        "whoosh up",
+        "dramatic sting"
+      ],
+      "visual_notes": "Cape rigid and vertical, hero looking up in horror"
+    },
+    {
+      "timestamp_seconds": 12.0,
+      "duration_seconds": 5.0,
+      "action": "Cape wraps around hero's face like a snake, hero flails",
+      "dialogue": "IT'S A SMART FABRIC—MMPH!",
+      "sound_cues": [
+        "fabric whipping",
+        "muffled yelling"
+      ],
+      "visual_notes": "Hero stumbling blind, arms windmilling"
+    },
+    {
+      "timestamp_seconds": 17.0,
+      "duration_seconds": 5.0,
+      "action": "Cape completely vanishes, hero freezes",
+      "dialogue": "WHERE DID IT—",
+      "sound_cues": [
+        "poof sound"
+      ],
+      "visual_notes": "Empty cape clasp on hero's shoulders, hero's eyes wide"
+    },
+    {
+      "timestamp_seconds": 22.0,
+      "duration_seconds": 8.0,
+      "action": "Monster pulls out massive hairdryer from behind back, cape reappears blowing dramatically",
+      "dialogue": "Dude. I've had a hairdryer this WHOLE time.",
+      "sound_cues": [
+        "hairdryer motor",
+        "defeat music"
+      ],
+      "visual_notes": "Monster grinning, holding industrial hairdryer. Hero's face: pure embarrassment. Cape now behaving 'normally'"
+    }
+  ],
+  "hook_summary": "Instant visual contradiction: cape physics are hilariously wrong",
+  "payoff_summary": "Monster was trolling with a hairdryer - explains everything and leaves hero humiliated"
+}

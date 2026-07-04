@@ -1,0 +1,172 @@
+{
+  "status": "pass",
+  "score": 92,
+  "checks": [
+    {
+      "check_name": "RETENTION: Hook Effectiveness",
+      "result": "pass",
+      "notes": "Hook executes perfectly at 1-2 seconds with teeth bending backward like rubber straws. Visual is immediate, weird, and curiosity-driving. The 'Well, that's new' line at 3 seconds reinforces the absurdity. Escalation path is clear: teeth bend → body squeaks → arm droops → melts to radiator.",
+      "fix": null
+    },
+    {
+      "check_name": "RETENTION: Payoff Quality",
+      "result": "pass",
+      "notes": "Strong payoff with Dave melted spread-eagle against radiator. The 'I'm gonna be late for lunch' line is perfectly absurd given the situation. The rigid red cap contrasting with the flattened body is a memorable visual signature. Satisfying circular callback to the sandwich/lunch theme.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY: Shot Describability",
+      "result": "pass",
+      "notes": "Every shot has crystal-clear action descriptions. Shot_01: teeth bend. Shot_02: face touch. Shot_03: walking. Shot_04: arm droops. Shot_05: radiator pause. Shot_06: body melts. Shot_07: flattened face speaks. All shots are technically feasible for 3D animation.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY: Character Actions",
+      "result": "pass",
+      "notes": "All actions are unambiguous and physically clear. Biting, touching face, walking, lifting drooping arm, looking at radiator, melting against surface, speaking while flattened. No vague or interpretable movements.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY: Character Consistency",
+      "result": "pass",
+      "notes": "Dave's appearance is meticulously detailed and consistent across all shots: 45-year-old, average build with slight gut, receding hairline with brown hair on sides, brown eyes, light stubble, red baseball cap (no logo/text), grey t-shirt, dark blue jeans, white sneakers. Red cap is called out as signature element in every shot. Consistency notes are thorough.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY: Props/Wardrobe Consistency",
+      "result": "pass",
+      "notes": "Red baseball cap is the key prop and is tracked religiously. Turkey sandwich appears in shots 1-2. Office desk, radiator, and hallway are consistent. The cap staying rigid while body melts is a deliberate visual gag and is called out in multiple prompts.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY: Original Characters",
+      "result": "pass",
+      "notes": "Dave is an original archetype: suburban dad character with specific physical traits. No franchise references. No celebrity likenesses. George Costanza voice tone reference is for acting style only, not character identity. Safe for commercial use.",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY: Named Franchises",
+      "result": "pass",
+      "notes": "No Marvel, DC, Disney, or other franchise references. No copyrighted locations. Generic office setting. Original concept. Clear IP-safe design.",
+      "fix": null
+    },
+    {
+      "check_name": "MISSING FILES: Artifact Completeness",
+      "result": "pass",
+      "notes": "All required JSON files are present and populated: idea.json (5 ideas, selected index 0), script.json (8 beats), shots.json (7 shots), image_prompts.json (7 prompts), video_prompts.json (6 prompts - shot_07 is static close-up so no video prompt needed, which is correct), voice_lines.json (3 lines + 17 sound cues), metadata.json (complete).",
+      "fix": null
+    },
+    {
+      "check_name": "IMPOSSIBLE SHOTS: Technical Feasibility",
+      "result": "pass",
+      "notes": "All shots are technically feasible for 3D animation with modern tools. Plastic deformation effects (bending teeth, drooping arm, melting body) are standard rigging/simulation work. The spread-eagle melt in shot_06 may require careful modeling but is achievable. No impossible camera moves or physics.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH: Line Brevity",
+      "result": "pass",
+      "notes": "Line 1: 'Well, that's new.' (4 words, ~1.5s). Line 2: 'That's not ideal.' (4 words, ~1.5s). Line 3: 'I'm gonna be late for lunch.' (7 words, ~2.0s). All lines are under 20 words. Timing estimates are realistic. No dead air issues.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH: Dead Air",
+      "result": "pass",
+      "notes": "Beat timing shows no dead air problems. Longest silence is shot_06 (6 seconds) but it's filled with rapid melting action and sound effects (melting sounds, squelch, radiator clang). All other beats have action, dialogue, or sound cues filling the space.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Image Prompts - Aspect Ratio",
+      "result": "pass",
+      "notes": "All 7 image prompts include '9:16 vertical' aspect ratio specification. Correct for short-form vertical video.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Image Prompts - Style",
+      "result": "pass",
+      "notes": "All image prompts specify 'bright cinematic 3D animation, Pixar style' consistently. Style tags include '3d_animation' and 'pixar_style' in every prompt. Clear visual direction.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Image Prompts - Characters",
+      "result": "pass",
+      "notes": "Every image prompt includes full Dave character description: age, build, hair, eyes, stubble, clothing (red cap, grey shirt, blue jeans, white sneakers). Prompts are verbose and detailed. Red cap is emphasized in every shot.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Image Prompts - Action",
+      "result": "pass",
+      "notes": "All image prompts describe specific character actions: 'biting sandwich with teeth bending', 'lowering sandwich and touching face', 'walking through office', 'arm drooping', 'looking at radiator', 'melted spread-eagle', 'flattened face'. Actions are clear and match script beats.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Image Prompts - Negatives",
+      "result": "pass",
+      "notes": "All image prompts include comprehensive negative prompts: 'blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers'. Thorough quality control.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Video Prompts - Completeness",
+      "result": "pass",
+      "notes": "6 video prompts for 7 shots (shot_07 is static extreme close-up with minimal movement, correctly omitted). Each video prompt includes: subject_action, camera_motion, emotion_arc, physics_notes, background_behavior, consistency_notes, and full_prompt. Extremely detailed and thorough.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY: Video Prompts - Physics Details",
+      "result": "pass",
+      "notes": "Video prompts include excellent physics notes: 'teeth flex backward in unnatural rubber-like bend', 'cheek skin compresses like soft plastic', 'body flexes slightly with each footfall like semi-rigid plastic', 'left arm droops in continuous downward flow like heated plastic', 'body melts in rapid sequence from contact point outward'. Physics are clear and specific.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS: Manifest Completeness",
+      "result": "pass",
+      "notes": "Metadata includes title, caption, 15 hashtags, posting notes with best times and platform order. Alt titles provided. Script beats have timestamps and durations totaling 28 seconds. Shot IDs match across all files. Voice lines reference correct shot IDs. Sound cues mapped to shots with timing.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS: Reference Validity",
+      "result": "pass",
+      "notes": "All cross-references check out: voice_lines.shot_id references match shots.json shot_ids. sound_cues.shot_id references are valid. image_prompts.shot_id and video_prompts.shot_id all correspond to defined shots. No broken references.",
+      "fix": null
+    },
+    {
+      "check_name": "BRAND CONSISTENCY: Red Cap Signature",
+      "result": "pass",
+      "notes": "The red baseball cap is Dave's visual signature and is meticulously tracked. Mentioned in every image prompt. Explicitly noted as staying rigid during transformations. Used as key visual gag in shot_06 (rigid cap on melted body). Character reference notes emphasize cap visibility in all frames. This is excellent brand building.",
+      "fix": null
+    },
+    {
+      "check_name": "AUDIO DESIGN: Sound Cue Coverage",
+      "result": "pass",
+      "notes": "17 sound cues covering all key moments: office ambience, plastic squeaks (multiple), rubber bends, chair scrape, footsteps, stretch sounds, radiator hiss (continuous), melting sounds, squelch, metal clang. Audio landscape is fully designed. Timing notes included.",
+      "fix": null
+    },
+    {
+      "check_name": "PACING: Beat Duration Balance",
+      "result": "warning",
+      "notes": "Shot_06 is 6 seconds long (the melting sequence). While justified by the complex action, this is the longest single shot. In short-form content, 6 seconds without a cut can feel slow. However, the rapid melting action and multiple sound effects likely provide enough visual interest. Monitor this in final edit.",
+      "fix": "Consider adding a brief cutaway during shot_06 (e.g., 1-second insert of Dave's watch or a co-worker's oblivious reaction) to break up the 6-second hold, or ensure the melting animation is visually dynamic enough to sustain attention."
+    },
+    {
+      "check_name": "COMEDY TIMING: Line Delivery Windows",
+      "result": "pass",
+      "notes": "Voice line timings are well-placed: Line 1 at 3 seconds (after teeth bend), Line 2 at 10-14 seconds (during arm droop), Line 3 at 24-28 seconds (payoff). Good distribution. Lines are short and punchy. George Costanza tone reference is appropriate for dry comedy style.",
+      "fix": null
+    }
+  ],
+  "critical_issues": [],
+  "warnings": [
+    "Shot_06 (6-second melting sequence) is the longest single shot. While the action justifies it, monitor pacing in final edit. Consider a brief cutaway or ensure animation is highly dynamic."
+  ],
+  "recommendations": [
+    "The red baseball cap as Dave's signature element is excellent brand building. Consider creating a 'Dave' character series with the red cap as the through-line across multiple 'What if Dave...' scenarios.",
+    "The plastic transformation effects are the core visual hook. Invest heavily in high-quality rigging and simulation for the bending teeth (shot_01), drooping arm (shot_04), and melting sequence (shot_06). These shots will drive shares.",
+    "The 'I'm gonna be late for lunch' punchline works well as a circular callback to the opening sandwich. Consider adding a subtle visual callback (e.g., the sandwich visible in the background of shot_07) to strengthen the connection.",
+    "For platform optimization: TikTok and Reels will favor the hook (teeth bend at 1-2s). YouTube Shorts may benefit from a more explicit title card or text overlay in the first frame ('What if you were made of PLASTIC?') since Shorts viewers often scroll without sound initially.",
+    "The George Costanza voice reference is clear for casting, but ensure the voice actor understands this is a *tone* reference (weary, deadpan) not an *impression*. The character is original Dave, not a Seinfeld parody.",
+    "Sound design will make or break the comedy. The plastic squeaks, stretches, and melting sounds need to be exaggerated and satisfying (ASMR-adjacent). Reference Pixar's sound design for inanimate object transformations (Toy Story, Cars).",
+    "The metadata hashtags are solid but consider adding #DaveThePlasticGuy or similar to build a character-specific tag for series potential.",
+    "Co-workers in shot_03 background should be clearly oblivious (heads down, typing) to emphasize the 'nobody notices' absurdity. This is called out in the prompt but worth emphasizing in animation direction.",
+    "The rigid red cap on the melted body (shot_06-07) is the strongest visual gag. Ensure the contrast is extreme: cap perfectly normal and 3D while body is completely flattened. This frame is the thumbnail candidate.",
+    "For accessibility: Add captions for all three dialogue lines. The muffled 'I'm gonna be late for lunch' should have a caption with [muffled] or similar to convey the voice quality to deaf/hard-of-hearing viewers while preserving the joke."
+  ]
+}

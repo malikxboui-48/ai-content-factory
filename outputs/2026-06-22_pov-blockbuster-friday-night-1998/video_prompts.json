@@ -1,0 +1,147 @@
+{
+  "video_prompts": [
+    {
+      "shot_id": "shot_01",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer pushes through the heavy glass entrance door and steps onto the iconic blue and yellow Blockbuster carpet, eyes adjusting from outdoor evening light to warm fluorescent glow",
+      "camera_motion": "slow walk forward through doorway, handheld with slight head bob from footfall, micro tilt-down to register carpet pattern then back to eye level toward New Releases wall",
+      "emotion_arc": "anticipation, Friday night excitement, sensory arrival",
+      "physics_notes": "natural human walking gait at 2 Hz vertical bob, door resistance creates slight pause before forward motion",
+      "background_behavior": "fluorescent overhead lights cast warm bleed with subtle flicker, New Releases wall visible ahead through entrance corridor",
+      "consistency_notes": "maintain Blockbuster blue and yellow carpet pattern, warm tungsten lighting with VHS color bleed, dropped ceiling tiles with rectangular fluorescent panels",
+      "full_prompt": "First-person POV walking forward through Blockbuster Video entrance, handheld with slight head bob, micro tilt down to blue and yellow carpet then back to eye level. Heavy glass door frame at edges. New Releases wall ahead. Fluorescent overhead lighting with warm bleed. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, soft contrast, slight cyan in shadows, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer tilts head upward, taking in the full sensory experience of the store interior, overhead fluorescent track lighting, and rows of shelves stretching back",
+      "camera_motion": "gentle upward tilt from eye level to ceiling, slight lateral sway from standing position, handheld micro-movements",
+      "emotion_arc": "sensory establishment, nostalgic absorption, smell of plastic and popcorn",
+      "physics_notes": "subtle breathing motion creates 0.3 Hz vertical drift, standing body micro-corrections",
+      "background_behavior": "fluorescent track lighting visible overhead with warm glow, shelving units recede into background, ambient store atmosphere",
+      "consistency_notes": "maintain dropped ceiling tiles with rectangular light fixtures, yellow and blue carpet visible at bottom edge, warm tungsten color grade",
+      "full_prompt": "First-person POV gentle upward tilt inside Blockbuster Video, handheld with slight sway. Looking up at fluorescent track lighting and dropped ceiling. Shelving rows visible receding back. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, soft contrast, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer walks past the massive Titanic cardboard standee, head turning slightly right to take in the life-size Rose and Jack cutout dominating the aisle",
+      "camera_motion": "slow walk forward with handheld bob, slight head turn right toward standee, peripheral blur as eyes track the cardboard display",
+      "emotion_arc": "cultural recognition, 1998 movie dominance, shared reference point",
+      "physics_notes": "walking gait creates 2 Hz bob, head rotation adds smooth 30-degree pan right",
+      "background_behavior": "Titanic standee towers in right periphery, VHS shelving visible on left, fluorescent lighting creates warm atmosphere",
+      "consistency_notes": "maintain life-size Titanic cardboard standee on right, yellow and blue carpet, warm tungsten with VHS color bleed",
+      "full_prompt": "First-person POV walking past massive Titanic movie standee in Blockbuster aisle, handheld with head bob and slight turn right. Life-size cardboard cutout dominates right side. Shelving on left. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer looks down at the candy display rack by the register, scanning colorful 90s candy packaging in the impulse buy zone",
+      "camera_motion": "slight downward tilt to candy rack, minimal lateral movement, handheld hold with breathing micro-drift",
+      "emotion_arc": "temptation, impulse consideration, sensory detail focus",
+      "physics_notes": "standing position with 0.3 Hz breathing drift, eyes focus on candy detail",
+      "background_behavior": "Sour Punch Straws red packaging, Airheads wrappers, Junior Mints box visible in wire rack, cellophane catches fluorescent light",
+      "consistency_notes": "maintain 1998-era candy brands and packaging, wire impulse rack, checkout counter edge visible, warm lighting",
+      "full_prompt": "First-person POV looking down at candy display rack near Blockbuster checkout, handheld with minimal movement. Sour Punch Straws, Airheads, Junior Mints visible. Wire rack by register. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_seconds": 0.6,
+      "subject_action": "the viewer turns head left toward the New Releases wall, discovering it picked clean with only empty plastic rental cases on hooks",
+      "camera_motion": "head turn left approximately 60 degrees, handheld with slight pause at end to register disappointment, subtle head shake",
+      "emotion_arc": "Friday night disappointment, recognition of being too late, empty shelf defeat",
+      "physics_notes": "head rotation creates smooth pan left, slight involuntary head shake at end registers reaction",
+      "background_behavior": "clear plastic VHS rental clamshells on metal hooks, empty cases with white paper inserts, New Releases signage above",
+      "consistency_notes": "maintain wall of empty rental cases, metal hooks visible, yellow and blue carpet below, warm fluorescent lighting",
+      "full_prompt": "First-person POV head turn left toward Blockbuster New Releases wall, handheld with slight disappointment pause. Empty plastic VHS rental cases on hooks. White paper inserts visible. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_seconds": 2.5,
+      "subject_action": "the viewer walks slowly along the Comedy section aisle, eyes scanning VHS spines left to right, searching for available titles",
+      "camera_motion": "slow forward walk with handheld bob, head scanning motion left to right across shelves, natural browsing rhythm",
+      "emotion_arc": "searching, hopeful scanning, genre wall navigation",
+      "physics_notes": "walking creates 2 Hz vertical bob, head scan adds horizontal sweep at 0.5 Hz, eyes track VHS spines",
+      "background_behavior": "Austin Powers, There's Something About Mary, Dumb and Dumber VHS spines visible on shelves, Comedy genre labels on shelf edges",
+      "consistency_notes": "maintain rows of VHS spines, 1998 comedy titles visible, yellow and blue carpet below, warm tungsten lighting",
+      "full_prompt": "First-person POV walking slowly along Blockbuster Comedy section, handheld with head bob and left-to-right scanning motion. VHS spines visible: Austin Powers, There's Something About Mary, Dumb and Dumber. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_07",
+      "duration_seconds": 2.5,
+      "subject_action": "the viewer approaches three classmates clustered near the Action section, slight hesitation in gait as social proximity increases",
+      "camera_motion": "walking approach forward with handheld bob, slight deceleration as teens come into view, subtle head movement registers social awareness",
+      "emotion_arc": "social recognition, teenage self-consciousness, proximity hesitation",
+      "physics_notes": "walking gait slows from 2 Hz to 1.5 Hz as approach, slight head tilt registers awareness of others",
+      "background_behavior": "three teen backs visible holding VHS cases (Armageddon, Deep Impact), gesturing in debate, Action shelving units visible",
+      "consistency_notes": "teens visible from behind only (backs and shoulders, no faces), yellow and blue carpet, warm fluorescent lighting",
+      "full_prompt": "First-person POV walking approach toward three teenagers (backs only visible) in Blockbuster Action section, handheld with slight deceleration and social hesitation. Teens holding VHS cases, debating. The viewer is the camera. No faces visible. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_08",
+      "duration_seconds": 3.0,
+      "subject_action": "the viewer walks past the Kids section with stacked Disney clamshells, peripheral awareness registers mom arguing with employee at distant counter about late fees",
+      "camera_motion": "steady forward walk with handheld bob, head oriented forward but peripheral vision catches background drama, no direct turn toward argument",
+      "emotion_arc": "passing through, background drama awareness, late fee tension recognized but avoided",
+      "physics_notes": "walking creates 2 Hz bob, eyes remain forward but peripheral vision active, no direct head turn to argument",
+      "background_behavior": "Disney clamshell VHS cases stacked on shelves (Lion King, Aladdin, Beauty and the Beast), mom and employee backs visible at distant counter",
+      "consistency_notes": "maintain colorful Disney packaging, mom and employee distant background only (backs visible), yellow and blue carpet, warm lighting",
+      "full_prompt": "First-person POV walking past Blockbuster Kids section, handheld with head bob. Disney clamshell VHS cases stacked on shelves. Mom and employee visible in distant background (backs only) at counter. The viewer is the camera. No faces in foreground. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_09",
+      "duration_seconds": 2.5,
+      "subject_action": "the viewer leans forward slightly to examine the overflowing return dropbox, focusing on the chaos of jammed VHS cases and peeling Be Kind Rewind sticker",
+      "camera_motion": "slight lean forward from standing position, handheld micro-movements, focus shifts to dropbox detail, minimal lateral drift",
+      "emotion_arc": "detail observation, recognition of Friday night rental chaos, system overwhelmed",
+      "physics_notes": "lean creates 15-degree forward tilt, standing micro-corrections at 0.3 Hz, breathing drift",
+      "background_behavior": "metal return slot overflowing with VHS cases, Be Kind Rewind sticker peeling off, cases jammed and stacked inside opening",
+      "consistency_notes": "maintain overflowing dropbox with visible VHS cases, peeling sticker detail, wall-mounted unit, yellow and blue carpet below",
+      "full_prompt": "First-person POV slight lean forward examining Blockbuster return dropbox, handheld with minimal movement. Metal slot overflowing with VHS cases. Be Kind Rewind sticker peeling. Cases jammed inside. The viewer is the camera. No characters in frame. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_10",
+      "duration_seconds": 2.5,
+      "subject_action": "the viewer spots The Waterboy VHS case on the Comedy wall, own hand reaches up from bottom frame edge and pulls the case from the shelf in a decisive selection moment",
+      "camera_motion": "handheld hold on Comedy wall, hand enters bottom frame and reaches upward toward The Waterboy case, slight upward camera drift follows hand motion, case pull creates small frame shake",
+      "emotion_arc": "decision moment, cultural currency selection, Friday night choice made",
+      "physics_notes": "hand reach creates upward motion from bottom frame at natural arm extension speed, case pull creates tactile frame vibration",
+      "background_behavior": "The Waterboy VHS clamshell centered on shelf with Adam Sandler football image, other Comedy VHS spines visible surrounding",
+      "consistency_notes": "maintain The Waterboy case prominence, hand enters naturally from bottom frame (viewer's own hand), Comedy shelving context, warm lighting",
+      "full_prompt": "First-person POV of Blockbuster Comedy wall with The Waterboy VHS case prominent, handheld. Viewer's hand enters bottom frame reaching upward, pulls case from shelf. Adam Sandler football image on cover. The viewer is the camera. Own hand visible. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_11",
+      "duration_seconds": 3.0,
+      "subject_action": "the viewer looks down at the checkout counter as employee hands scan The Waterboy barcode, green CRT register screen glows during transaction processing",
+      "camera_motion": "downward angle hold on counter surface, handheld breathing micro-drift at 0.3 Hz, minimal lateral movement, eyes follow barcode scan motion",
+      "emotion_arc": "transaction anticipation, routine checkout process, green screen glow",
+      "physics_notes": "standing position creates subtle breathing drift, eyes track employee hand scanning motion",
+      "background_behavior": "employee hands visible scanning barcode with handheld scanner, The Waterboy VHS case on counter, green CRT screen glowing, counter with Blockbuster branding",
+      "consistency_notes": "maintain downward angle on counter, employee hands only (no face), green CRT glow, The Waterboy case visible, warm lighting",
+      "full_prompt": "First-person POV looking down at Blockbuster checkout counter, handheld with breathing drift. Employee hands scanning The Waterboy VHS barcode. Green CRT register screen glowing. Counter surface visible. The viewer is the camera. No faces visible. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_12",
+      "duration_seconds": 3.0,
+      "subject_action": "the viewer looks down at own torso area, right hand visible at frame edge patting right pocket searching for membership card",
+      "camera_motion": "downward shift from counter to own pocket area, handheld with hand patting motion creating frame vibration, slight side-to-side drift as hand searches",
+      "emotion_arc": "searching, rising concern, where is the card, tension building",
+      "physics_notes": "downward head tilt creates smooth vertical pan, hand patting creates rhythmic frame shake at 3 Hz",
+      "background_behavior": "checkout counter partially visible at top edge, The Waterboy case still on counter, own torso and right pocket area in frame",
+      "consistency_notes": "maintain downward POV angle, viewer's own hand and pocket visible, checkout counter context at top edge, warm lighting",
+      "full_prompt": "First-person POV looking down at own torso, handheld. Viewer's right hand visible at frame edge patting right pocket searching for card. Checkout counter partially visible above. The viewer is the camera. Own hand and pocket visible. VHS color bleed, mild grain, 9:16 vertical."
+    },
+    {
+      "shot_id": "shot_13",
+      "duration_seconds": 0.7,
+      "subject_action": "the viewer frantically checks left pocket, left hand visible at frame edge patting rapidly, panic rising as nothing is found",
+      "camera_motion": "quick shift to left pocket area, handheld with frantic hand patting creating aggressive frame shake, rapid side-to-side micro-movements",
+      "emotion_arc": "panic acceleration, frantic searching, rising dread",
+      "physics_notes": "rapid hand patting creates 5 Hz frame vibration, frantic energy translates to camera shake",
+      "background_behavior": "checkout counter visible in background, left pocket area in frame, left hand patting frantically",
+      "consistency_notes": "maintain frantic hand motion, viewer's own left hand visible, checkout counter context in background, panic energy",
+      "full_prompt": "First-person POV looking down at left pocket, handheld with frantic shake. Viewer's left hand visible frantically patting left pocket. Quick motion. Checkout counter in background. The viewer is the camera. Own hand visible. VHS color bleed, mild grain, 9:16 vertical."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "duration_seconds": 3.0,
+      "location": "Dave's office desk",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "biting into turkey sandwich, teeth bending backward",
+          "expression": "shock, eyes widening, frozen mid-chew",
+          "position": "center frame, shoulders up"
+        }
+      ],
+      "camera": "tight medium close-up, eye level, locked frame",
+      "action_description": "Dave bites sandwich. His front teeth visibly bend backward like rubber straws. He freezes completely, eyes going wide in disbelief.",
+      "dialogue": null,
+      "required_image_prompt_summary": "Dave at office desk, red baseball cap prominent, face filling frame, mid-bite with sandwich, teeth visibly flexing backward, shocked wide eyes, direct camera contact, fluorescent office lighting",
+      "required_video_prompt_summary": "Dave's teeth bend unnaturally during chewing motion, eyes widen in shock, frozen expression, slight head tilt",
+      "audio_notes": "Office ambience, keyboard typing, plastic squeak SFX, rubber bend sound",
+      "caption_text": "Just a normal lunch break."
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_seconds": 3.0,
+      "location": "Dave's office desk",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "lowering sandwich, touching his face",
+          "expression": "weary resignation, slight confusion",
+          "position": "center frame, chest up"
+        }
+      ],
+      "camera": "medium close-up, eye level, slight zoom out",
+      "action_description": "Dave slowly lowers the sandwich. He touches his cheek with one hand - it squeaks audibly and flexes unnaturally. He examines his palm.",
+      "dialogue": "Well, that's new.",
+      "required_image_prompt_summary": "Dave in office, red baseball cap visible, hand touching face, weary expression, sandwich lowering, direct eye contact, office background",
+      "required_video_prompt_summary": "Dave's hand moves to face, skin flexes like plastic when touched, hand examines itself, weary head shake",
+      "audio_notes": "Plastic squeak, stretch sound, George Costanza-style delivery",
+      "caption_text": "His teeth just bent."
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_seconds": 4.0,
+      "location": "Office floor walking to window",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "standing and walking toward window",
+          "expression": "resigned acceptance",
+          "position": "full body, center to right pan"
+        }
+      ],
+      "camera": "medium full shot, eye level, slow pan following Dave",
+      "action_description": "Dave stands from desk. Every movement produces plastic squeaks. He walks toward window where sunlight streams through. Body flexes slightly with each step.",
+      "dialogue": null,
+      "required_image_prompt_summary": "Dave walking in office, red baseball cap visible, full body shot, co-workers at desks in background, sunlight from window ahead, casual office environment",
+      "required_video_prompt_summary": "Dave stands and walks, body flexing slightly with movement, co-workers continue working obliviously, camera follows pan",
+      "audio_notes": "Multiple plastic squeaks, footsteps, chair scrape, office ambience continues",
+      "caption_text": "Every step squeaks now."
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_seconds": 4.0,
+      "location": "Near office window in sunlight",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "left arm drooping from sunlight exposure",
+          "expression": "unimpressed, deadpan",
+          "position": "medium shot, slightly right of center"
+        }
+      ],
+      "camera": "medium shot, eye level, static frame",
+      "action_description": "Sunlight hits Dave's left arm. It begins drooping like melting plastic. Dave lifts the drooping arm with his right hand, examining it with mild annoyance.",
+      "dialogue": "That's not ideal.",
+      "required_image_prompt_summary": "Dave by window, red baseball cap rigid and normal, left arm drooping unnaturally downward, right hand lifting it, sunlight streaming on arm, unimpressed facial expression",
+      "required_video_prompt_summary": "Dave's left arm slowly droops downward like melting plastic, he lifts it with other hand, head turns to look at arm",
+      "audio_notes": "Slow plastic stretch sound, plastic creak, dry delivery",
+      "caption_text": "Sunlight is a problem."
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_seconds": 4.0,
+      "location": "Office hallway near radiator",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "walking past radiator, pausing to look at it",
+          "expression": "resigned awareness, eyebrows raised",
+          "position": "medium shot, center frame"
+        }
+      ],
+      "camera": "medium shot, eye level, static",
+      "action_description": "Dave walks past hot radiator along wall. Steam rises from it. He pauses, looks at radiator, then at his watch with resigned awareness.",
+      "dialogue": null,
+      "required_image_prompt_summary": "Dave in office hallway, red baseball cap prominent, standing near wall-mounted radiator with visible steam, looking at radiator then watch, resigned expression",
+      "required_video_prompt_summary": "Dave walks into frame, stops near radiator, looks at it, looks at watch, slight head shake of resignation",
+      "audio_notes": "Radiator hiss, footsteps stop, office ambience",
+      "caption_text": "He sees the radiator."
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_seconds": 6.0,
+      "location": "Office hallway radiator wall",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "melting flat against radiator, spread-eagle",
+          "expression": "flattened face, eyes visible, resigned",
+          "position": "full body, spread across radiator"
+        }
+      ],
+      "camera": "wide shot, eye level, static frame",
+      "action_description": "Dave accidentally brushes radiator. His entire plastic body instantly melts against it - arms spread wide, face pressed flat, completely adhered like a grocery bag on metal.",
+      "dialogue": null,
+      "required_image_prompt_summary": "Dave melted flat against wall radiator, spread-eagle silhouette, arms wide, face squashed flat, red baseball cap still rigid on flattened head, office hallway background",
+      "required_video_prompt_summary": "Dave's body rapidly melts and spreads against radiator surface, arms spreading wide, face flattening, only cap remains rigid",
+      "audio_notes": "Rapid melting sound, plastic squelch, radiator clang, hiss continues",
+      "caption_text": "He touches the radiator."
+    },
+    {
+      "shot_id": "shot_07",
+      "duration_seconds": 4.0,
+      "location": "Radiator wall, extreme close-up",
+      "characters": [
+        {
+          "name": "Dave",
+          "action": "flattened face pressed to radiator, blinking",
+          "expression": "squashed but conscious, eyes blinking slowly",
+          "position": "face filling frame, cap visible at top"
+        }
+      ],
+      "camera": "extreme close-up, eye level, static hold",
+      "action_description": "Dave's completely flattened face smooshed against radiator. His eyes blink slowly. His mouth barely moves as muffled voice emerges from melted plastic mass.",
+      "dialogue": "I'm gonna be late for lunch.",
+      "required_image_prompt_summary": "Extreme close-up of Dave's face flattened against metal radiator, features squashed, red baseball cap visible at top edge of frame, eyes open and blinking, resigned expression",
+      "required_video_prompt_summary": "Dave's flattened eyes blink slowly, slight mouth movement for muffled dialogue, hold on squashed face",
+      "audio_notes": "Muffled voice delivery, radiator hiss continues, comedic timing hold",
+      "caption_text": "Late for lunch now."
+    }
+  ]
+}

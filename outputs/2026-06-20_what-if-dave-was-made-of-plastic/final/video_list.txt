@@ -1,0 +1,6 @@
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/clips/shot_01.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/clips/shot_02.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/clips/shot_03.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/clips/shot_04.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/clips/shot_05.mp4'
+file 'C:/Users/malik/class-branch/ai-content-factory/outputs/2026-06-20_what-if-dave-was-made-of-plastic/clips/shot_06.mp4'

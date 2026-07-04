@@ -1,0 +1,55 @@
+{
+  "ideas": [
+    {
+      "title": "POV: Chain video rental store, Friday night 1998",
+      "hook": "Heavy glass door swings open. Blue carpet. That specific smell of plastic cases and microwave popcorn hits you immediately.",
+      "characters": [],
+      "conflict": "Your parents gave you 15 dollars and one rental. You have 45 minutes before they want to be home. Every kid in your grade is here.",
+      "visual_gimmick": "First-person walk past the New Releases wall with cardboard standees, candy display by register, rows of VHS spines organized by genre, kids section with Disney clamshells, the dropbox slot overflowing with returns.",
+      "punchline": "You finally pick a comedy everyone's been talking about. Walk to counter. Reach for your membership card. It's in your dad's car. He just left.",
+      "estimated_duration": 28,
+      "retention_reason": "Instant nostalgia trigger from title format, hyper-specific sensory details without showing faces, relatable low-stakes disaster ending creates comment bait."
+    },
+    {
+      "title": "POV: Mall food court, Saturday afternoon 2001",
+      "hook": "Escalator hum. Fountain coins glinting under skylight. The collision of orange chicken, cinnamon rolls, and pizza grease in the air.",
+      "characters": [],
+      "conflict": "You have 8 dollars. Your friends scattered to different counters. You need to pick something before they claim the good table by the arcade.",
+      "visual_gimmick": "First-person scan across neon menu boards, plastic trays stacked by napkin dispensers, teenagers crowding the pretzel stand, a toddler throwing a tantrum by the trash station, that one table that's always sticky.",
+      "punchline": "You order. They give you your change. You pocket it and turn around. Your friends already took the table. With someone else.",
+      "estimated_duration": 27,
+      "retention_reason": "Food court is universal millennial/Gen-Z memory, no brand specifics needed so IP-safe, ending loneliness hits harder than expected from lighthearted setup."
+    },
+    {
+      "title": "POV: Grocery store with your dad, summer evening 1997",
+      "hook": "Automatic doors whoosh. Cold AC blast after parking lot heat. Squeaky cart wheel that won't stop no matter which way you push.",
+      "characters": [],
+      "conflict": "He said you could pick one thing. ONE thing. You're in the cereal aisle and there are twelve boxes you want.",
+      "visual_gimmick": "First-person view of fluorescent-lit aisles, price tags with manual stickers, cardboard displays for summer snacks, the freezer section fogging up, checkout tabloids with headlines about aliens, gumball machines by the exit.",
+      "punchline": "You pick the cereal with the toy inside. Get to checkout. Dad puts it back. Says you have that toy at home already. You don't.",
+      "estimated_duration": 28,
+      "retention_reason": "Parental grocery trips are deeply embedded memory, specific era details without needing brand names, betrayal ending creates 'I FELT THIS' comments."
+    },
+    {
+      "title": "POV: Chain bookstore, rainy Sunday 2003",
+      "hook": "Wet pavement outside. Door chime. That paper and coffee smell. Indie music playing too quietly to identify the song.",
+      "characters": [],
+      "conflict": "You have two hours to kill before your ride picks you up. You have 6 dollars. The café drinks are 4.50.",
+      "visual_gimmick": "First-person walk past staff picks table, magazine racks with glossy covers, the oversized chairs everyone wants, café counter with pastries under glass, bargain bins, music section with listening stations, bathroom that requires a code.",
+      "punchline": "You find the perfect book. Sit in a chair to read the first chapter. An employee asks if you're going to buy it. You weren't planning to.",
+      "estimated_duration": 29,
+      "retention_reason": "Bookstore café culture is specific to a dead era, rainy day enhances cozy nostalgia, employee confrontation is universally awkward memory trigger."
+    },
+    {
+      "title": "POV: Arcade birthday party, 1995",
+      "hook": "Carpet with geometric shapes in neon colors. Machine beeps layered into chaos. The birthday kid's mom handing out tokens from a plastic cup.",
+      "characters": [],
+      "conflict": "You got 20 tokens. There are 40 machines. Your crush from school just walked in with the birthday kid's older sibling.",
+      "visual_gimmick": "First-person scan of flashing screens, ski-ball lanes, claw machine stuffed with toys no one ever wins, air hockey table, ticket counter, pizza on paper plates, a kid crying because he lost at a racing game.",
+      "punchline": "You spot a two-player game. Walk over to ask your crush to play. Someone else gets there first. You spend all your tokens on ski-ball alone.",
+      "estimated_duration": 28,
+      "retention_reason": "Arcade parties are peak 90s childhood, social rejection lands harder in nostalgic context, sensory overload matches the format's strength."
+    }
+  ],
+  "selected_idea_index": 0
+}

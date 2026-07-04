@@ -1,0 +1,73 @@
+{
+  "title": "Cape Guy vs Muscle Monster: Who Pays for Damage?",
+  "total_duration_seconds": 30.0,
+  "beats": [
+    {
+      "timestamp_seconds": 0.0,
+      "duration_seconds": 3.0,
+      "action": "Flying hero crashes dramatically through green screen wall, debris flying",
+      "dialogue": null,
+      "sound_cues": [
+        "CRASH",
+        "glass shattering",
+        "dramatic whoosh"
+      ],
+      "visual_notes": "Green screen shows pristine city skyline, hero tumbles in slow-mo"
+    },
+    {
+      "timestamp_seconds": 3.0,
+      "duration_seconds": 4.0,
+      "action": "Hero strikes superhero landing pose, dusts off cape confidently",
+      "dialogue": "Another day, another life saved!",
+      "sound_cues": [
+        "heroic music sting"
+      ],
+      "visual_notes": "Green screen now shows building with huge hole in it"
+    },
+    {
+      "timestamp_seconds": 7.0,
+      "duration_seconds": 5.0,
+      "action": "Muscle monster steps into frame, veins popping, pointing aggressively at hero",
+      "dialogue": "BRO. That's the THIRD building this week!",
+      "sound_cues": [
+        "angry grunt",
+        "tension music"
+      ],
+      "visual_notes": "Green screen cycles to show multiple destroyed buildings rapidly"
+    },
+    {
+      "timestamp_seconds": 12.0,
+      "duration_seconds": 5.0,
+      "action": "Hero waves dismissively, turns to fly away",
+      "dialogue": "Not my problem, dude. I'm saving lives here!",
+      "sound_cues": [
+        "cape flap"
+      ],
+      "visual_notes": "Another building explodes on green screen behind them"
+    },
+    {
+      "timestamp_seconds": 17.0,
+      "duration_seconds": 6.0,
+      "action": "Muscle monster grabs hero's cape, yanks him back, gets in his face",
+      "dialogue": "IT IS YOUR PROBLEM. I OWN ALL THESE BUILDINGS.",
+      "sound_cues": [
+        "record scratch",
+        "dramatic bass drop"
+      ],
+      "visual_notes": "Green screen freezes on destroyed city panorama"
+    },
+    {
+      "timestamp_seconds": 23.0,
+      "duration_seconds": 7.0,
+      "action": "Hero's confident expression melts into panic, slowly backs away",
+      "dialogue": "So... about that whole 'hero's discount' thing...?",
+      "sound_cues": [
+        "nervous laugh",
+        "Curb Your Enthusiasm theme"
+      ],
+      "visual_notes": "Muscle monster cracks knuckles menacingly, green screen shows property insurance bill multiplying"
+    }
+  ],
+  "hook_summary": "Explosive crash through wall with immediate visual spectacle and property destruction",
+  "payoff_summary": "Hero's heroic confidence crumbles when he realizes the angry bystander owns everything he destroyed"
+}

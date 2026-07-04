@@ -1,0 +1,147 @@
+{
+  "image_prompts": [
+    {
+      "shot_id": "shot_01",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store entrance, Friday evening, fluorescent overhead lighting with warm bleed, yellow and blue Blockbuster carpet pattern stretching forward, glass entrance door frame visible at edges, New Releases wall with VHS clamshells straight ahead, dropped ceiling tiles with rectangular fluorescent panels, blue ticket-stub Blockbuster logo on back wall, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_blockbuster"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_02",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store interior looking upward, evening, fluorescent track lighting overhead with warm glow, dropped ceiling tiles with rectangular light fixtures, rows of shelving units receding into background, yellow and blue carpet pattern below, VHS rental shelves stretching back, New Releases signage visible on far wall, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, slight upward tilt angle, handheld, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_blockbuster"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_03",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store main aisle with massive Titanic cardboard standee, evening, fluorescent overhead lighting with warm bleed, life-size Titanic movie promotional cutout dominating right side of aisle, Rose and Jack characters on cardboard display, yellow and blue Blockbuster carpet, VHS shelving units on left, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld walking motion, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_titanic_standee"
+      ],
+      "character_reference_notes": "No characters. POV camera only. Titanic standee is environmental prop."
+    },
+    {
+      "shot_id": "shot_04",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store checkout counter area looking down at candy display, evening, fluorescent overhead lighting with warm bleed, candy rack with Sour Punch Straws red packaging, Airheads colorful wrappers, Junior Mints yellow box, Skittles red bag, Whatchamacallit wrapper visible, cellophane-wrapped candy bars, impulse buy wire rack, yellow and blue carpet below, checkout counter edge visible, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, downward angle handheld, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_candy"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_05",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store New Releases wall with empty rental cases, Friday evening, fluorescent overhead lighting with warm bleed, wall of clear plastic VHS rental clamshells on metal hooks, empty plastic cases picked clean, white paper insert cards visible in empty shells, New Releases signage above, yellow and blue carpet below, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld turning left, slightly off-kilter framing, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_blockbuster"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_06",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store Comedy section shelves, evening, fluorescent overhead lighting with warm bleed, rows of VHS spines lined up on shelving units, Austin Powers International Man of Mystery VHS spine visible, There's Something About Mary VHS case, Dumb and Dumber VHS spine, comedy genre labels on shelf edges, yellow and blue Blockbuster carpet below, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld walking scan, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_comedy_section"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_07",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store Action section with three teenagers backs visible in distance, evening, fluorescent overhead lighting with warm bleed, three teens in 1998 clothing clustered near Action shelves holding VHS cases, backs and shoulders visible only, Armageddon VHS case visible in hand, Deep Impact VHS visible, Action genre shelving units, yellow and blue Blockbuster carpet, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld approach, no faces visible, backs only",
+      "negative_prompt": "faces, frontal view of people, portrait, eye contact, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_action_section"
+      ],
+      "character_reference_notes": "Teens visible from behind only, backs and shoulders, no faces."
+    },
+    {
+      "shot_id": "shot_08",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store Kids section with Disney VHS clamshells, evening, fluorescent overhead lighting with warm bleed, stacks of Disney clamshell VHS cases on shelves, The Lion King clamshell visible, Aladdin VHS case, Beauty and the Beast clamshell, colorful Disney packaging, mom and employee visible in background at counter backs only, yellow and blue Blockbuster carpet, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld walking past, no faces visible in foreground",
+      "negative_prompt": "faces in foreground, close-up faces, portrait, eye contact, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_disney_section"
+      ],
+      "character_reference_notes": "Mom and employee distant background only, backs visible."
+    },
+    {
+      "shot_id": "shot_09",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store return dropbox area, evening, fluorescent overhead lighting with warm bleed, metal return slot overflowing with VHS cases jammed inside, Be Kind Rewind sticker peeling off metal dropbox, stacked VHS rental cases visible in slot opening, yellow and blue Blockbuster carpet below, wall-mounted dropbox unit, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, slight lean forward angle handheld, no people in foreground, no faces visible",
+      "negative_prompt": "people, faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_blockbuster"
+      ],
+      "character_reference_notes": "No characters. POV camera only."
+    },
+    {
+      "shot_id": "shot_10",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store Comedy wall with The Waterboy VHS case prominent, evening, fluorescent overhead lighting with warm bleed, The Waterboy VHS clamshell case centered on shelf with Adam Sandler football image on cover, hand entering bottom of frame reaching upward toward case, Comedy section shelving, other VHS spines visible, yellow and blue Blockbuster carpet below, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, eye-level handheld with hand reach, no faces visible",
+      "negative_prompt": "faces, person, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, blurry, distorted, low quality, anime, manga, body intersecting objects, body merging with cart, ghost limbs, transparent body, impossible occlusion, fused geometry, disembodied hand",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_waterboy"
+      ],
+      "character_reference_notes": "POV camera with own hand visible reaching from bottom frame."
+    },
+    {
+      "shot_id": "shot_11",
+      "positive_prompt": "first-person POV, immersive, handheld, low ceiling visible at top of frame, 1998 Blockbuster Video store checkout counter looking down, evening, fluorescent overhead lighting with warm bleed, The Waterboy VHS clamshell case on counter surface, employee hands visible scanning barcode with handheld scanner, green CRT register screen glowing, counter with Blockbuster blue branding, yellow and blue carpet visible at bottom edge, dropped ceiling tiles, warm tungsten with slight VHS color bleed and orange push, mild film grain, soft contrast, slight cyan in shadows, 9:16 vertical, downward angle handheld, no faces visible",
+      "negative_prompt": "faces, frontal person view, character, portrait, third-person, watermark, signature, text overlay, modern smartphone, modern car, modern clothing, AirPods, USB-C, OLED screen, LED ring light, flat-screen TV, modern POS system, blurry, distorted, low quality, anime, manga, body intersecting objects, ghost limbs, transparent body, impossible occlusion, fused geometry",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "pov_throwback",
+        "vhs_grade",
+        "real_brands",
+        "1998_checkout"
+      ],
+      "character_reference_notes": "Employee hands only visible, no face."
+    }
+  ]
+}

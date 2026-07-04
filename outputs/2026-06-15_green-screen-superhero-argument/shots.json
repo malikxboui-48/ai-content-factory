@@ -1,0 +1,148 @@
+{
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "duration_seconds": 3.0,
+      "location": "Interior room with large wall, pristine city skyline visible through green screen wall",
+      "characters": [
+        {
+          "name": "Flying Hero",
+          "action": "Crashing through wall in slow motion, body tumbling uncontrollably, cape billowing dramatically",
+          "expression": "Intense, determined, mid-action grimace",
+          "position": "Center frame, airborne, entering through wall"
+        }
+      ],
+      "camera": "Wide shot, slight slow motion effect, dynamic angle capturing impact",
+      "action_description": "Superhero in blue and red costume with flowing red cape crashes dramatically through a wall, debris and glass shards exploding outward in all directions, body rotating in slow-motion tumble",
+      "dialogue": null,
+      "required_image_prompt_summary": "Superhero in blue and red costume with red cape crashing through wall, debris and glass flying, pristine city skyline visible through green screen background, dynamic action pose mid-crash, dramatic lighting",
+      "required_video_prompt_summary": "Superhero crashes through wall in slow motion, debris exploding outward, cape billowing, body tumbling through air, glass shards flying, dramatic impact sequence",
+      "audio_notes": "Loud crash sound effect, glass shattering, dramatic whoosh, impact bass",
+      "caption_text": "CRASH! 💥"
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_seconds": 4.0,
+      "location": "Same interior room, now with massive hole in wall, damaged city building visible on green screen",
+      "characters": [
+        {
+          "name": "Flying Hero",
+          "action": "Landing in classic superhero three-point stance, then standing up and dusting off cape with confident swagger",
+          "expression": "Proud smile, confident, self-satisfied",
+          "position": "Center frame, ground level, facing camera"
+        }
+      ],
+      "camera": "Medium shot, slight low angle to emphasize heroic stature",
+      "action_description": "Hero completes superhero landing pose with fist on ground, then stands confidently, brushes dust off shoulder and adjusts red cape with satisfied expression",
+      "dialogue": "Another day, another life saved!",
+      "required_image_prompt_summary": "Muscular superhero in blue and red costume with red cape in three-point landing pose, confident expression, destroyed wall with hole behind him, city building with damage visible on green screen, debris on ground",
+      "required_video_prompt_summary": "Superhero stands up from landing pose, dusts off shoulder confidently, adjusts cape with swagger, proud smile, green screen shows damaged building behind",
+      "audio_notes": "Heroic orchestral music sting, cape flap sound",
+      "caption_text": "Another day, another life saved! 🦸"
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_seconds": 5.0,
+      "location": "Same interior room with destroyed wall, green screen rapidly cycling through multiple destroyed buildings",
+      "characters": [
+        {
+          "name": "Flying Hero",
+          "action": "Standing confidently, slightly confused by interruption",
+          "expression": "Confident fading to slightly puzzled",
+          "position": "Center-left frame"
+        },
+        {
+          "name": "Muscle Monster",
+          "action": "Steps aggressively into frame from right side, pointing accusingly at hero, veins bulging",
+          "expression": "Extremely angry, red-faced, veins popping on forehead and neck",
+          "position": "Center-right frame, confrontational stance"
+        }
+      ],
+      "camera": "Medium two-shot, capturing both characters in tense confrontation",
+      "action_description": "Massive muscular man with exaggerated physique, wearing tank top, storms into frame pointing aggressively at hero, veins visibly bulging, body language aggressive and confrontational",
+      "dialogue": "BRO. That's the THIRD building this week!",
+      "required_image_prompt_summary": "Two characters: confident superhero in blue and red with cape on left, extremely muscular angry man in tank top on right pointing accusingly, veins popping, aggressive stance, destroyed buildings rapidly appearing on green screen background, indoor setting with debris",
+      "required_video_prompt_summary": "Muscular man storms into frame from right, points aggressively at superhero, veins bulging on arms and forehead, angry body language, green screen rapidly cycles through images of destroyed buildings",
+      "audio_notes": "Angry grunt, aggressive footsteps, tension music rising, building destruction sounds rapid-fire",
+      "caption_text": "BRO. That's the THIRD building this week! 😤"
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_seconds": 5.0,
+      "location": "Same interior room, another building exploding on green screen in background",
+      "characters": [
+        {
+          "name": "Flying Hero",
+          "action": "Waves hand dismissively, begins turning body to fly away, preparing to leave",
+          "expression": "Dismissive, unconcerned, casual arrogance",
+          "position": "Center frame, body turning away from muscle monster"
+        },
+        {
+          "name": "Muscle Monster",
+          "action": "Standing in background, visible frustration building",
+          "expression": "Anger intensifying, jaw clenched",
+          "position": "Background right, watching hero attempt to leave"
+        }
+      ],
+      "camera": "Medium shot focusing on hero, muscle monster visible in background",
+      "action_description": "Hero casually waves hand in dismissive gesture, begins turning his body and cape away to fly off, completely unconcerned about the confrontation",
+      "dialogue": "Not my problem, dude. I'm saving lives here!",
+      "required_image_prompt_summary": "Superhero in blue and red costume waving dismissively, turning away with cape swirling, muscular angry man in background, building exploding on green screen behind them, debris-filled indoor setting",
+      "required_video_prompt_summary": "Superhero waves hand dismissively at camera, turns body to leave, cape swirling, preparing to fly away, another building explosion visible on green screen, muscular man fuming in background",
+      "audio_notes": "Cape flap sound, whoosh of preparation for flight, explosion sound in background, tension music continues",
+      "caption_text": "Not my problem, dude! 🤷‍♂️"
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_seconds": 6.0,
+      "location": "Same interior room, green screen frozen on wide destroyed city panorama",
+      "characters": [
+        {
+          "name": "Muscle Monster",
+          "action": "Grabs hero's cape forcefully, yanks him backward, gets inches from his face intimidatingly",
+          "expression": "Furious, intimidating, veins popping everywhere, teeth gritted",
+          "position": "Center-right, leaning into hero's personal space"
+        },
+        {
+          "name": "Flying Hero",
+          "action": "Yanked backward by cape, stumbling, caught off-guard",
+          "expression": "Surprised, startled, realization beginning",
+          "position": "Center-left, being pulled back"
+        }
+      ],
+      "camera": "Close two-shot, tight on both faces, dramatic tension",
+      "action_description": "Muscle monster's massive hand grabs hero's red cape mid-flight attempt, yanks him backward forcefully, pulls him face-to-face in aggressive confrontation, muscles bulging with effort",
+      "dialogue": "IT IS YOUR PROBLEM. I OWN ALL THESE BUILDINGS.",
+      "required_image_prompt_summary": "Extreme close-up of muscular man's hand gripping red cape, pulling superhero backward, two faces inches apart in confrontation, muscle monster furious with veins bulging, hero shocked, destroyed city panorama frozen on green screen background",
+      "required_video_prompt_summary": "Muscular man's hand grabs cape forcefully, yanks superhero backward, pulls him into close confrontation, faces inches apart, muscle monster leaning in intimidatingly, veins popping, aggressive body language",
+      "audio_notes": "Record scratch sound effect, dramatic bass drop, cape ripping tension sound, sudden music stop",
+      "caption_text": "I OWN ALL THESE BUILDINGS. 🏢💰"
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_seconds": 7.0,
+      "location": "Same interior room, green screen showing massive property insurance bill with numbers multiplying rapidly",
+      "characters": [
+        {
+          "name": "Flying Hero",
+          "action": "Confident expression melting into terror, slowly backing away with hands up defensively",
+          "expression": "Transforming from confident to panicked, nervous smile, eyes wide, sweating",
+          "position": "Center-left, backing toward left edge of frame"
+        },
+        {
+          "name": "Muscle Monster",
+          "action": "Cracking knuckles menacingly, stepping forward intimidatingly",
+          "expression": "Cold anger, predatory smile, threatening",
+          "position": "Center-right, advancing slowly"
+        }
+      ],
+      "camera": "Wide shot pulling back to show power dynamic shift, hero retreating",
+      "action_description": "Hero's confident demeanor completely collapses, face transforms to panic, backs away with palms up in surrender gesture while muscle monster cracks knuckles one by one and advances with menacing smile",
+      "dialogue": "So... about that whole 'hero's discount' thing...?",
+      "required_image_prompt_summary": "Superhero backing away nervously with hands up defensively, panicked expression with nervous smile and sweat drops, muscular man cracking knuckles menacingly and advancing, property insurance bill with rapidly multiplying dollar amounts on green screen background, comic timing and dramatic irony",
+      "required_video_prompt_summary": "Hero's expression melts from confident to terrified, backs away slowly with defensive hand gestures, muscle monster cracks each knuckle deliberately, steps forward menacingly, insurance bill numbers multiply rapidly on green screen, comedic timing",
+      "audio_notes": "Nervous laugh, knuckle cracking sounds, Curb Your Enthusiasm theme music, cash register sounds as numbers multiply",
+      "caption_text": "So... hero's discount? 😅💸"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "What if Dave was made of plastic?",
+  "total_duration_seconds": 28.0,
+  "beats": [
+    {
+      "timestamp_seconds": 0.0,
+      "duration_seconds": 1.0,
+      "action": "Dave bites into a turkey sandwich at his desk. Fluorescent office lighting overhead.",
+      "dialogue": null,
+      "sound_cues": [
+        "office ambience",
+        "faint keyboard typing"
+      ],
+      "visual_notes": "Tight close-up on Dave's face mid-bite. Red baseball cap visible. Natural office setting. HOOK frame - viewer sees nothing unusual yet."
+    },
+    {
+      "timestamp_seconds": 1.0,
+      "duration_seconds": 2.0,
+      "action": "Dave's front teeth bend backward like rubber straws as he chews. He freezes, eyes widening.",
+      "dialogue": null,
+      "sound_cues": [
+        "plastic squeak",
+        "rubber bend"
+      ],
+      "visual_notes": "Hold on Dave's face. Teeth visibly flex. TRANSFORMATION TEASE - the plastic reality becomes clear."
+    },
+    {
+      "timestamp_seconds": 3.0,
+      "duration_seconds": 3.0,
+      "action": "Dave slowly lowers the sandwich. He touches his face with one hand - it squeaks audibly. He looks at his palm.",
+      "dialogue": "Well, that's new.",
+      "sound_cues": [
+        "plastic squeak",
+        "stretch sound"
+      ],
+      "visual_notes": "Medium shot. Dave's hand flexes unnaturally. Red cap stays rigid and normal-looking. Weary George voice delivery."
+    },
+    {
+      "timestamp_seconds": 6.0,
+      "duration_seconds": 4.0,
+      "action": "Dave stands up from his desk. Every movement produces squeaks. He walks toward the window - sunlight streams through.",
+      "dialogue": null,
+      "sound_cues": [
+        "multiple plastic squeaks",
+        "footsteps",
+        "chair scrape"
+      ],
+      "visual_notes": "Full body shot. Dave's body flexes slightly with each step. Co-workers in background don't react - typical Tuesday."
+    },
+    {
+      "timestamp_seconds": 10.0,
+      "duration_seconds": 4.0,
+      "action": "Sunlight hits Dave's left arm. It begins drooping like a melting action figure. Dave lifts it with his other hand.",
+      "dialogue": "That's not ideal.",
+      "sound_cues": [
+        "slow stretch sound",
+        "plastic creak"
+      ],
+      "visual_notes": "Close-up on drooping arm, then cut to Dave's unimpressed face. Red cap still perfectly rigid - visual contrast."
+    },
+    {
+      "timestamp_seconds": 14.0,
+      "duration_seconds": 4.0,
+      "action": "Dave walks past a hot radiator along the wall. He pauses, looks at it, then at his watch.",
+      "dialogue": null,
+      "sound_cues": [
+        "radiator hiss",
+        "footsteps stop"
+      ],
+      "visual_notes": "Medium shot. Steam visible rising from radiator. Dave's expression: resigned awareness of what's coming."
+    },
+    {
+      "timestamp_seconds": 18.0,
+      "duration_seconds": 6.0,
+      "action": "Dave accidentally brushes the radiator. His entire body instantly melts against it - arms spread wide, face pressed flat like a grocery bag stuck to metal.",
+      "dialogue": null,
+      "sound_cues": [
+        "rapid melting sound",
+        "plastic squelch",
+        "radiator clang"
+      ],
+      "visual_notes": "Wide shot showing Dave's full spread-eagle silhouette melted to radiator. Red cap still on his flattened head - only rigid thing left."
+    },
+    {
+      "timestamp_seconds": 24.0,
+      "duration_seconds": 4.0,
+      "action": "Dave's flattened face smooshes against the radiator. His eyes blink slowly. His muffled voice comes from the melted mass.",
+      "dialogue": "I'm gonna be late for lunch.",
+      "sound_cues": [
+        "muffled voice",
+        "radiator hiss continues"
+      ],
+      "visual_notes": "Close-up on Dave's squashed face against radiator. Red cap visible at top of frame. PAYOFF - complete absurd disaster. Hold for comedic timing."
+    }
+  ],
+  "hook_summary": "Dave bites a sandwich and his teeth bend like plastic straws - instant curiosity grab at 1 second.",
+  "payoff_summary": "Dave melts flat against a hot radiator like a grocery bag, stuck spread-eagle with only his rigid red cap intact."
+}

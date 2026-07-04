@@ -1,0 +1,95 @@
+{
+  "image_prompts": [
+    {
+      "shot_id": "shot_01",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, urban rooftop at golden hour sunset with city skyline silhouette in background, dramatic orange and purple sky, two characters in split composition: LEFT SIDE - large furry purple monster character with exaggerated angry expression, thick furrowed brow, sharp white teeth showing, green glowing eyes, wearing torn brown vest, one large clawed hand pointing aggressively forward, muscular build, facing right toward hero; RIGHT SIDE - athletic male superhero character with chiseled jaw, short dark hair with curl in front, bright blue skintight suit with gold emblem on chest, confused wide-eyed expression with raised eyebrows, mouth slightly open, standing in confident pose with hands on hips, vibrant red cape flowing dramatically LEFT while blue wind effect arrows overlay showing wind direction going RIGHT, white debris and leaves blowing right, clouds streaking right, comedic physics contradiction, three-point studio lighting, sharp focus, exaggerated cartoon-style facial expressions, clean details, professional color grading",
+      "negative_prompt": "text, watermarks, logos, UI elements, blurry, low quality, realistic human proportions, photorealistic, dark lighting, horizontal framing, multiple capes, torn cape, cape flowing right, indoor setting, night scene, rain, brand names, copyright characters, flat lighting, desaturated colors, normal facial expressions",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "bright_cinematic_3D",
+        "cartoon_exaggeration",
+        "split_screen_composition",
+        "golden_hour_lighting",
+        "comedic_physics",
+        "wind_effects"
+      ],
+      "character_reference_notes": "MONSTER: Large purple furry body, green glowing eyes, sharp white teeth, brown torn vest, muscular build, clawed hands. HERO: Athletic build, blue skintight superhero suit with gold chest emblem, short dark hair with signature curl, chiseled features, vibrant red flowing cape with gold clasp."
+    },
+    {
+      "shot_id": "shot_02",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, medium close-up shot, athletic male superhero character with chiseled jaw and short dark hair with curl in front, wearing bright blue skintight suit with gold emblem on chest, body turned three-quarters showing vibrant red cape with gold shoulder clasp flowing LEFT behind him, head craned looking back over shoulder at own cape with nervous embarrassed smile, visible cartoon sweat drops on forehead and temple, both hands raised in defensive gesture with palms forward, fingers spread, one eyebrow raised higher than other, teeth showing in awkward grimace, urban rooftop background slightly out of focus with sunset orange sky, slight Dutch angle tilt 15 degrees, three-point studio lighting with strong rim light, exaggerated facial expression readable at small size, clean sharp details, cape defying wind physics, professional color grading with warm tones",
+      "negative_prompt": "text, watermarks, logos, UI elements, blurry, low quality, cape flowing right, confident expression, serious face, no sweat drops, hands down, front-facing pose, realistic proportions, photorealistic, dark lighting, horizontal framing, indoor setting, multiple characters, monster visible, flat lighting, desaturated colors",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "bright_cinematic_3D",
+        "medium_closeup",
+        "dutch_angle",
+        "nervous_comedy",
+        "cartoon_sweat_drops",
+        "defensive_body_language"
+      ],
+      "character_reference_notes": "HERO (continued): Same athletic build, blue skintight suit with gold chest emblem, short dark hair with curl, chiseled features, vibrant red cape with gold clasp at shoulders. Added detail: nervous/embarrassed expression capability, cartoon sweat effect."
+    },
+    {
+      "shot_id": "shot_03",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, wide low-angle shot, urban rooftop at sunset with deep orange and purple sky, two characters: CENTER - athletic male superhero in bright blue skintight suit with gold chest emblem, short dark hair with curl, head tilted completely back looking straight up, eyes enormously wide with tiny pupils, mouth open in perfect O shape of horror, arms hanging at sides, vibrant red cape attached at gold shoulder clasps shooting perfectly STRAIGHT UP into sky like rigid flagpole defying gravity, cape standing vertical and completely stiff; LEFT SIDE - large purple furry monster with green glowing eyes, brown torn vest, muscular build, arms crossed over chest smugly, one eyebrow raised high, wide mischievous grin showing sharp white teeth, looking at hero's cape situation with triumphant satisfaction, city skyline silhouette in background, dramatic three-point lighting with strong backlight on vertical cape, exaggerated cartoon expressions, clean sharp focus, comedic physics impossibility, professional color grading",
+      "negative_prompt": "text, watermarks, logos, UI elements, blurry, low quality, cape flowing horizontally, cape bent, cape moving, normal cape physics, realistic expressions, photorealistic, dark lighting, horizontal framing, cape touching ground, multiple capes, indoor setting, flat lighting, desaturated colors, serious expressions",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "bright_cinematic_3D",
+        "wide_low_angle",
+        "impossible_physics",
+        "vertical_cape_gag",
+        "triumphant_monster",
+        "horror_expression"
+      ],
+      "character_reference_notes": "HERO (continued): Same blue suit, gold emblem, dark hair with curl, red cape with gold clasps. MONSTER (continued): Same purple fur, green eyes, brown vest, muscular build, sharp teeth. Both maintain wardrobe and proportions from previous shots."
+    },
+    {
+      "shot_id": "shot_04",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, medium shot with slight handheld motion blur effect, urban rooftop at dusk with purple-orange sky, athletic male superhero in bright blue skintight suit with gold chest emblem, short dark hair with curl barely visible, vibrant red cape completely wrapped around entire head and face like tight blindfold or constricting snake, no facial features visible under cape fabric, both arms flailing wildly above head with fingers spread in panic, body tilted off-balance to left side mid-stumble, one leg lifted off ground, dynamic action pose showing physical comedy, gold cape clasps visible at shoulders where cape originates before wrapping face, rooftop edge visible in background, three-point studio lighting with motion, exaggerated body language, clean details on suit and cape texture, professional color grading with warm dusk tones",
+      "negative_prompt": "text, watermarks, logos, UI elements, face visible, eyes visible, mouth visible, static pose, balanced stance, cape flowing normally, blurry, low quality, realistic proportions, photorealistic, bright daylight, horizontal framing, indoor setting, multiple characters in focus, flat lighting, desaturated colors, calm body language",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "bright_cinematic_3D",
+        "physical_comedy",
+        "motion_blur",
+        "panic_flailing",
+        "cape_attack",
+        "dynamic_imbalance"
+      ],
+      "character_reference_notes": "HERO (continued): Same blue skintight suit with gold chest emblem, athletic build, red cape with gold shoulder clasps, short dark hair (hidden under cape). Cape now acting as antagonist wrapped around face."
+    },
+    {
+      "shot_id": "shot_05",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, close-up shot focusing on shoulders and face, athletic male superhero with chiseled jaw and short dark hair with curl in front, bright blue skintight suit with gold emblem visible on upper chest, eyes ENORMOUSLY wide and circular taking up large portion of face, tiny dot pupils, mouth open in huge perfect O of shock, eyebrows raised to maximum height, face pale with cartoon shock expression, both hands frozen mid-gesture at shoulder level with fingers spread, EMPTY gold metal cape clasp clearly visible on both shoulders with NO CAPE ATTACHED, small wisps of white poof smoke effect behind shoulders where cape vanished, urban rooftop background slightly out of focus with purple dusk sky, dramatic three-point lighting with strong key light on shocked face, exaggerated cartoon expression extremely readable, sharp focus on empty clasp detail, professional color grading with cool tones",
+      "negative_prompt": "text, watermarks, logos, UI elements, cape visible, cape attached, normal expression, small eyes, closed mouth, blurry, low quality, realistic proportions, photorealistic, bright lighting, horizontal framing, full body shot, multiple characters, flat lighting, desaturated colors, calm expression, cape shadow",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "bright_cinematic_3D",
+        "extreme_closeup",
+        "shock_expression",
+        "empty_clasp_detail",
+        "poof_effect",
+        "cartoon_exaggeration"
+      ],
+      "character_reference_notes": "HERO (continued): Same blue suit, gold chest emblem, athletic build, chiseled jaw, short dark hair with curl. Gold cape clasps remain on shoulders but NO CAPE. Capable of extreme cartoon shock expression."
+    },
+    {
+      "shot_id": "shot_06",
+      "positive_prompt": "Bright cinematic 3D render, vertical 9:16 composition, wide two-shot with slight low angle, urban rooftop at dusk with purple sky and warm city lights beginning to glow in background skyline, LEFT SIDE - large purple furry monster with green glowing eyes, brown torn vest, muscular build, HUGE mischievous grin showing all sharp white teeth, one eyebrow raised triumphantly, holding enormous professional salon-style hairdryer (oversized prop, chrome and black, large barrel) pointed toward right, both hands gripping hairdryer, confident dominant stance; RIGHT SIDE - athletic male superhero in bright blue skintight suit with gold chest emblem, short dark hair with curl, shoulders completely slumped forward in defeat, head hanging slightly down, eyes closed in shame, mouth in grimacing frown, face bright red with embarrassment blush on cheeks, vibrant red cape NOW REAPPEARED and flowing naturally from LEFT to RIGHT with hairdryer wind effect, cape billowing correctly with wind lines, defeated body language, three-point studio lighting with warm backlight from city, exaggerated expressions, clean sharp details, comedic reveal moment, professional color grading",
+      "negative_prompt": "text, watermarks, logos, UI elements, small hairdryer, realistic hairdryer size, cape flowing wrong direction, confident hero, normal skin tone on hero, blurry, low quality, cape missing, photorealistic, bright daylight, horizontal framing, indoor setting, flat lighting, desaturated colors, serious expressions, no hairdryer, normal wind",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "bright_cinematic_3D",
+        "wide_two_shot",
+        "comedic_reveal",
+        "oversized_prop",
+        "defeat_posture",
+        "triumphant_villain",
+        "hairdryer_wind"
+      ],
+      "character_reference_notes": "MONSTER (final): Same purple fur, green glowing eyes, brown torn vest, muscular build, sharp white teeth, clawed hands - now holding oversized hairdryer prop. HERO (final): Same blue suit, gold emblem, athletic build, dark hair with curl, red cape with gold clasps - now with embarrassed red blush capability and defeated posture. Cape physics now normal due to hairdryer."
+    }
+  ]
+}

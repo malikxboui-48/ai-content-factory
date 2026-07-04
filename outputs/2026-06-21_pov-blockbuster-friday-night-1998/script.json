@@ -1,0 +1,209 @@
+{
+  "title": "POV: Toy store birthday trip, December 1997",
+  "total_duration_seconds": 28.0,
+  "beats": [
+    {
+      "timestamp_seconds": 0.0,
+      "duration_seconds": 0.6,
+      "action": "Automatic doors slide open. Wall of sound hits you.",
+      "dialogue": "POV: Toy store birthday trip, December 1997",
+      "sound_cues": [
+        "automatic door whoosh",
+        "kids screaming",
+        "mall chatter"
+      ],
+      "visual_notes": "Hook burst beat 1 of 5. Caption burn-in starts. Wide shot of entrance chaos."
+    },
+    {
+      "timestamp_seconds": 0.6,
+      "duration_seconds": 0.6,
+      "action": "Step onto tile floor. Red shopping carts everywhere. Parents negotiating with kids.",
+      "dialogue": null,
+      "sound_cues": [
+        "cart wheels rattling",
+        "kid whining",
+        "mom saying no"
+      ],
+      "visual_notes": "Hook burst beat 2. POV glance at carts and chaos."
+    },
+    {
+      "timestamp_seconds": 1.2,
+      "duration_seconds": 0.6,
+      "action": "That new plastic smell mixed with cinnamon from the mall pretzel stand outside.",
+      "dialogue": null,
+      "sound_cues": [
+        "mall ambient music faint",
+        "cash register ding"
+      ],
+      "visual_notes": "Hook burst beat 3. Quick sensory beat, nostril flare implied."
+    },
+    {
+      "timestamp_seconds": 1.8,
+      "duration_seconds": 0.6,
+      "action": "Grandma's hand on your shoulder. She leans down.",
+      "dialogue": null,
+      "sound_cues": [
+        "grandma voice murmur",
+        "keys jingling"
+      ],
+      "visual_notes": "Hook burst beat 4. POV down to grandma's hand, her purse visible."
+    },
+    {
+      "timestamp_seconds": 2.4,
+      "duration_seconds": 0.6,
+      "action": "She says anything under twenty dollars. You nod. You have been planning this for weeks.",
+      "dialogue": null,
+      "sound_cues": [
+        "grandma voice",
+        "your excited exhale"
+      ],
+      "visual_notes": "Hook burst beat 5. POV nod, cut to aisle ahead."
+    },
+    {
+      "timestamp_seconds": 3.0,
+      "duration_seconds": 2.8,
+      "action": "Walk past the action figure wall. Star Wars. Power Rangers. Batman. All in blister packs. You slow down.",
+      "dialogue": null,
+      "sound_cues": [
+        "footsteps on tile",
+        "kid nearby yelling I WANT THAT ONE",
+        "plastic rustling"
+      ],
+      "visual_notes": "Establishing beat 1. Slow POV pan across pegs of action figures. Bright packaging."
+    },
+    {
+      "timestamp_seconds": 5.8,
+      "duration_seconds": 2.5,
+      "action": "Video game display cases behind glass. N64 boxes. PlayStation boxes. A demo kiosk with someone playing Crash Bandicoot.",
+      "dialogue": null,
+      "sound_cues": [
+        "game demo audio",
+        "button mashing",
+        "kid saying MY TURN"
+      ],
+      "visual_notes": "Establishing beat 2. POV stops at glass case. Reflection of your face in glass."
+    },
+    {
+      "timestamp_seconds": 8.3,
+      "duration_seconds": 2.7,
+      "action": "Board game aisle. Boxes stacked to the ceiling. Monopoly. Sorry. Battleship. Guess Who. You reach for one then stop.",
+      "dialogue": null,
+      "sound_cues": [
+        "cardboard sliding",
+        "aisle echo",
+        "distant intercom"
+      ],
+      "visual_notes": "Establishing beat 3. POV hand reaches, hesitates, pulls back."
+    },
+    {
+      "timestamp_seconds": 11.0,
+      "duration_seconds": 2.6,
+      "action": "Remote control car display. One is doing a demo loop. It crashes into the wall. Keeps going.",
+      "dialogue": null,
+      "sound_cues": [
+        "RC car motor whine",
+        "plastic crash",
+        "motor revving"
+      ],
+      "visual_notes": "Establishing beat 4. POV watches car loop. Other kids crowding."
+    },
+    {
+      "timestamp_seconds": 13.6,
+      "duration_seconds": 2.9,
+      "action": "LEGO section. That smell. New plastic. Instruction booklets. Castle sets. Space sets. Pirate ships. Your hands are sweating.",
+      "dialogue": null,
+      "sound_cues": [
+        "plastic brick rattle in box",
+        "kid flipping instructions",
+        "your breathing heavier"
+      ],
+      "visual_notes": "Establishing beat 5. POV lingers. Hand touches a box. Price tag visible: $19.99."
+    },
+    {
+      "timestamp_seconds": 16.5,
+      "duration_seconds": 2.4,
+      "action": "You are holding three different toys now. Action figure. RC car. LEGO set. All under twenty dollars. Barely.",
+      "dialogue": null,
+      "sound_cues": [
+        "plastic crinkling",
+        "boxes clacking together",
+        "your uncertain hum"
+      ],
+      "visual_notes": "Establishing beat 6. POV down at your own hands juggling three boxes."
+    },
+    {
+      "timestamp_seconds": 18.9,
+      "duration_seconds": 3.1,
+      "action": "Grandma is at the register. She turns. Looks at you. Points at her watch. The cashier is waiting. You freeze.",
+      "dialogue": null,
+      "sound_cues": [
+        "register beep",
+        "cashier sigh",
+        "grandma voice saying honey"
+      ],
+      "visual_notes": "Establishing beat 7. POV across store to register. Grandma's patient but firm face."
+    },
+    {
+      "timestamp_seconds": 22.0,
+      "duration_seconds": 0.7,
+      "action": "You walk toward her. Still holding all three. Heart pounding. Decision paralysis maxed out.",
+      "dialogue": null,
+      "sound_cues": [
+        "fast footsteps",
+        "heartbeat thump",
+        "boxes rattling"
+      ],
+      "visual_notes": "Final acceleration beat 1. Quick POV walk, shaky."
+    },
+    {
+      "timestamp_seconds": 22.7,
+      "duration_seconds": 0.8,
+      "action": "You get to the counter. Set all three down. Look up at her. Mouth open. No words.",
+      "dialogue": null,
+      "sound_cues": [
+        "boxes thud on counter",
+        "cashier tapping pen",
+        "your gulp"
+      ],
+      "visual_notes": "Final acceleration beat 2. POV places boxes. Cut to grandma's face."
+    },
+    {
+      "timestamp_seconds": 23.5,
+      "duration_seconds": 0.6,
+      "action": "Grandma picks up the LEGO set. Hands it to the cashier. Puts the other two aside.",
+      "dialogue": null,
+      "sound_cues": [
+        "box slide",
+        "cashier scan beep",
+        "your quiet oh"
+      ],
+      "visual_notes": "Final acceleration beat 3. Her hand decisive. Other boxes pushed away."
+    },
+    {
+      "timestamp_seconds": 24.1,
+      "duration_seconds": 0.7,
+      "action": "She pats your head. Says good choice honey. You did not choose. She did.",
+      "dialogue": null,
+      "sound_cues": [
+        "grandma voice",
+        "register drawer open",
+        "plastic bag crinkle"
+      ],
+      "visual_notes": "Final acceleration beat 4. POV down at LEGO set being bagged."
+    },
+    {
+      "timestamp_seconds": 24.8,
+      "duration_seconds": 3.2,
+      "action": "Walking out with the bag. You look back at the action figure wall. The RC car display. You will think about this for years.",
+      "dialogue": null,
+      "sound_cues": [
+        "automatic doors open",
+        "mall ambiance returns",
+        "bag rustling"
+      ],
+      "visual_notes": "Final held beat. POV slow pan back into store. Freeze on the toys you did not get. Fade to black. Caption lingers."
+    }
+  ],
+  "hook_summary": "Walking into a 1997 toy store on your birthday with grandma's twenty-dollar promise.",
+  "payoff_summary": "Decision paralysis at the register. Grandma picks for you. You walk out wondering what if."
+}

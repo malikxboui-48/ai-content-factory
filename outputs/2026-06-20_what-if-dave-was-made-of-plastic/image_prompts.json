@@ -1,0 +1,96 @@
+{
+  "image_prompts": [
+    {
+      "shot_id": "shot_01",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, dramatic close-up, direct eye contact with camera, professional photography lighting, expressive face, red baseball cap front and center, at office desk with turkey sandwich mid-bite, teeth visibly bending backward like rubber, shocked wide eyes, frozen expression, fluorescent office lighting, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "character_focus",
+        "hook_shot",
+        "close_up"
+      ],
+      "character_reference_notes": "Dave only. Red baseball cap is his signature - must be visible in every frame. Hook shot with dramatic facial expression."
+    },
+    {
+      "shot_id": "shot_02",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, medium close-up from chest up, red baseball cap clearly visible, lowering turkey sandwich with one hand, other hand touching face with weary resigned expression, slight confusion, direct eye contact with camera, office desk background, fluorescent office lighting, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "character_focus",
+        "medium_shot"
+      ],
+      "character_reference_notes": "Dave only. Red baseball cap remains prominent. Weary comedic expression."
+    },
+    {
+      "shot_id": "shot_03",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, full body shot walking through office, red baseball cap visible from medium distance, resigned accepting expression, co-workers at desks in background working, sunlight streaming through window ahead, casual office environment with cubicles, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "full_body",
+        "office_environment"
+      ],
+      "character_reference_notes": "Dave only as main character. Red baseball cap visible in full body shot. Background co-workers are generic office workers."
+    },
+    {
+      "shot_id": "shot_04",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, medium shot slightly right of center, red baseball cap rigid and normal, standing by office window with bright sunlight streaming in, left arm drooping unnaturally downward like melting plastic, right hand lifting drooping arm, unimpressed deadpan facial expression, direct eye contact, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "character_focus",
+        "comedic_moment"
+      ],
+      "character_reference_notes": "Dave only. Red baseball cap stays rigid while body transforms. Deadpan comedy expression."
+    },
+    {
+      "shot_id": "shot_05",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, medium shot center frame in office hallway, red baseball cap prominent, standing near wall-mounted radiator with visible steam rising, looking at radiator then down at wristwatch, resigned aware expression with raised eyebrows, office hallway background, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "character_focus",
+        "setup_shot"
+      ],
+      "character_reference_notes": "Dave only. Red baseball cap clearly visible. Comedic timing moment before disaster."
+    },
+    {
+      "shot_id": "shot_06",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, wide shot full body melted flat against wall radiator, spread-eagle silhouette with arms spread wide, entire body flattened like melted plastic grocery bag, face squashed flat against metal, red baseball cap still rigid and three-dimensional on flattened head, office hallway background, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "wide_shot",
+        "comedic_payoff"
+      ],
+      "character_reference_notes": "Dave only, transformed state. Red baseball cap remains rigid and recognizable even when body is flattened."
+    },
+    {
+      "shot_id": "shot_07",
+      "positive_prompt": "a 45-year-old American suburban dad named Dave, average build with a slight gut, receding hairline with short brown hair on the sides, brown eyes, light stubble, wearing a plain solid red baseball cap with no logo and no text, grey crew-neck t-shirt, dark blue straight-leg jeans, white sneakers, friendly relatable face, extreme close-up of face completely flattened and squashed against metal radiator surface, features compressed but eyes visible and blinking, red baseball cap visible at top edge of frame still three-dimensional, resigned expression in flattened face, direct eye contact with camera, bright cinematic 3D animation, Pixar style, 9:16 vertical",
+      "negative_prompt": "blurry, distorted face, multiple Daves, multiple people, wrong hat color, no hat, missing hat, text overlay, watermark, signature, logo, brand name, real celebrity, photorealistic, photograph of real person, low quality, anime, manga, deformed hands, extra fingers",
+      "aspect_ratio": "9:16",
+      "style_tags": [
+        "3d_animation",
+        "pixar_style",
+        "extreme_close_up",
+        "comedic_punchline"
+      ],
+      "character_reference_notes": "Dave only, extreme transformation. Red baseball cap visible at frame edge maintains character recognition even in absurd state."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "voice_lines": [
+    {
+      "line_id": "line_01",
+      "shot_id": "shot_01",
+      "character": "narrator",
+      "text": "POV: Chain video rental store, Friday night 1998",
+      "tone_notes": "calm matter-of-fact, slight nostalgic warmth, no theatrics",
+      "estimated_duration_seconds": 2.8,
+      "voice_assignment": "narrator"
+    }
+  ],
+  "sound_cues": [
+    {
+      "cue_id": "sfx_01",
+      "shot_id": "shot_01",
+      "description": "heavy glass door whoosh open",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "sfx_02",
+      "shot_id": "shot_01",
+      "description": "fluorescent overhead hum begins",
+      "timing_seconds": 0.3
+    },
+    {
+      "cue_id": "sfx_03",
+      "shot_id": "shot_02",
+      "description": "microwave popcorn machine whir",
+      "timing_seconds": 0.6
+    },
+    {
+      "cue_id": "sfx_04",
+      "shot_id": "shot_02",
+      "description": "distant customer chatter",
+      "timing_seconds": 0.8
+    },
+    {
+      "cue_id": "sfx_05",
+      "shot_id": "shot_03",
+      "description": "kids laughing in distance",
+      "timing_seconds": 1.2
+    },
+    {
+      "cue_id": "sfx_06",
+      "shot_id": "shot_03",
+      "description": "register beep",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "sfx_07",
+      "shot_id": "shot_04",
+      "description": "cellophane candy wrapper rustle",
+      "timing_seconds": 1.8
+    },
+    {
+      "cue_id": "sfx_08",
+      "shot_id": "shot_06",
+      "description": "soft footsteps on carpet",
+      "timing_seconds": 3.0
+    },
+    {
+      "cue_id": "sfx_09",
+      "shot_id": "shot_06",
+      "description": "background muzak instrumental",
+      "timing_seconds": 3.5
+    },
+    {
+      "cue_id": "sfx_10",
+      "shot_id": "shot_07",
+      "description": "muffled teen debate voices",
+      "timing_seconds": 5.5
+    },
+    {
+      "cue_id": "sfx_11",
+      "shot_id": "shot_07",
+      "description": "VHS case clicking together",
+      "timing_seconds": 6.5
+    },
+    {
+      "cue_id": "sfx_12",
+      "shot_id": "shot_08",
+      "description": "frustrated mom voice in background",
+      "timing_seconds": 8.0
+    },
+    {
+      "cue_id": "sfx_13",
+      "shot_id": "shot_08",
+      "description": "keyboard typing at counter",
+      "timing_seconds": 9.0
+    },
+    {
+      "cue_id": "sfx_14",
+      "shot_id": "shot_09",
+      "description": "VHS cases clattering inside dropbox",
+      "timing_seconds": 11.0
+    },
+    {
+      "cue_id": "sfx_15",
+      "shot_id": "shot_10",
+      "description": "VHS case sliding out from shelf",
+      "timing_seconds": 13.5
+    },
+    {
+      "cue_id": "sfx_16",
+      "shot_id": "shot_10",
+      "description": "plastic case snap",
+      "timing_seconds": 14.5
+    },
+    {
+      "cue_id": "sfx_17",
+      "shot_id": "shot_11",
+      "description": "barcode scanner beep",
+      "timing_seconds": 16.5
+    },
+    {
+      "cue_id": "sfx_18",
+      "shot_id": "shot_11",
+      "description": "register drawer opening",
+      "timing_seconds": 17.5
+    },
+    {
+      "cue_id": "sfx_19",
+      "shot_id": "shot_12",
+      "description": "employee muffled question about card",
+      "timing_seconds": 19.0
+    },
+    {
+      "cue_id": "sfx_20",
+      "shot_id": "shot_12",
+      "description": "pocket fabric rustle",
+      "timing_seconds": 20.0
+    },
+    {
+      "cue_id": "sfx_21",
+      "shot_id": "shot_13",
+      "description": "frantic pocket patting",
+      "timing_seconds": 22.0
+    },
+    {
+      "cue_id": "sfx_22",
+      "shot_id": "shot_14",
+      "description": "subtle realization sting",
+      "timing_seconds": 22.7
+    },
+    {
+      "cue_id": "sfx_23",
+      "shot_id": "shot_15",
+      "description": "distant car engine fading away",
+      "timing_seconds": 23.3
+    },
+    {
+      "cue_id": "sfx_24",
+      "shot_id": "shot_16",
+      "description": "impatient customer sigh behind",
+      "timing_seconds": 24.0
+    },
+    {
+      "cue_id": "sfx_25",
+      "shot_id": "shot_17",
+      "description": "fluorescent hum sustain",
+      "timing_seconds": 24.8
+    },
+    {
+      "cue_id": "sfx_26",
+      "shot_id": "shot_17",
+      "description": "distant popcorn machine",
+      "timing_seconds": 25.5
+    },
+    {
+      "cue_id": "sfx_27",
+      "shot_id": "shot_17",
+      "description": "awkward silence ambience",
+      "timing_seconds": 26.0
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "title": "POV: Chain video rental store, Friday night 1998",
+  "total_duration_seconds": 28.0,
+  "beats": [
+    {
+      "timestamp_seconds": 0.0,
+      "duration_seconds": 0.6,
+      "action": "Heavy glass door swings open. Step onto blue carpet.",
+      "dialogue": "POV: Chain video rental store, Friday night 1998",
+      "sound_cues": [
+        "door whoosh",
+        "fluorescent buzz"
+      ],
+      "visual_notes": "Hook burst beat 1 of 5. Caption burn-in starts. First-person view."
+    },
+    {
+      "timestamp_seconds": 0.6,
+      "duration_seconds": 0.6,
+      "action": "Smell of plastic cases and microwave popcorn. Camera tilts up slightly.",
+      "dialogue": null,
+      "sound_cues": [
+        "popcorn machine whir",
+        "distant chatter"
+      ],
+      "visual_notes": "Hook burst beat 2 of 5. Sensory establishment."
+    },
+    {
+      "timestamp_seconds": 1.2,
+      "duration_seconds": 0.6,
+      "action": "Pass massive cardboard standee of Titanic. Rose and Jack tower over you.",
+      "dialogue": null,
+      "sound_cues": [
+        "kids laughing",
+        "register beep"
+      ],
+      "visual_notes": "Hook burst beat 3 of 5. Brand-safe standee reference."
+    },
+    {
+      "timestamp_seconds": 1.8,
+      "duration_seconds": 0.6,
+      "action": "Candy display by register. Sour Punch Straws, Airheads, Junior Mints.",
+      "dialogue": null,
+      "sound_cues": [
+        "cellophane rustle"
+      ],
+      "visual_notes": "Hook burst beat 4 of 5. Candy rack detail shot."
+    },
+    {
+      "timestamp_seconds": 2.4,
+      "duration_seconds": 0.6,
+      "action": "Turn toward New Releases wall. Every case is empty. Just plastic.",
+      "dialogue": null,
+      "sound_cues": [
+        "fluorescent hum continues"
+      ],
+      "visual_notes": "Hook burst beat 5 of 5. Empty cases = Friday night scarcity."
+    },
+    {
+      "timestamp_seconds": 3.0,
+      "duration_seconds": 2.5,
+      "action": "Walk past Comedy section. Rows of VHS spines. Austin Powers. There's Something About Mary. Dumb and Dumber.",
+      "dialogue": null,
+      "sound_cues": [
+        "footsteps on carpet",
+        "background muzak"
+      ],
+      "visual_notes": "Establishing vignette 1. Slower pace begins. Genre wall scan."
+    },
+    {
+      "timestamp_seconds": 5.5,
+      "duration_seconds": 2.5,
+      "action": "Three classmates cluster near Action. They're debating Armageddon vs Deep Impact.",
+      "dialogue": null,
+      "sound_cues": [
+        "muffled teen argument",
+        "case clicking"
+      ],
+      "visual_notes": "Establishing vignette 2. Social pressure building."
+    },
+    {
+      "timestamp_seconds": 8.0,
+      "duration_seconds": 3.0,
+      "action": "Pass Kids section. Disney clamshells stacked high. A mom argues with employee about late fees.",
+      "dialogue": null,
+      "sound_cues": [
+        "mom's frustrated voice",
+        "keyboard typing"
+      ],
+      "visual_notes": "Establishing vignette 3. Late fee drama in background."
+    },
+    {
+      "timestamp_seconds": 11.0,
+      "duration_seconds": 2.5,
+      "action": "Return dropbox slot overflowing. Be Kind Rewind sticker peeling off.",
+      "dialogue": null,
+      "sound_cues": [
+        "cases clattering inside box"
+      ],
+      "visual_notes": "Establishing vignette 4. Peak Friday chaos detail."
+    },
+    {
+      "timestamp_seconds": 13.5,
+      "duration_seconds": 2.5,
+      "action": "Back to Comedy wall. Spot The Waterboy. Everyone's been quoting it at lunch.",
+      "dialogue": null,
+      "sound_cues": [
+        "case sliding out",
+        "plastic snap"
+      ],
+      "visual_notes": "Establishing vignette 5. Decision moment. Cultural currency."
+    },
+    {
+      "timestamp_seconds": 16.0,
+      "duration_seconds": 3.0,
+      "action": "Carry case to counter. Employee scans barcode. Screen glows green.",
+      "dialogue": null,
+      "sound_cues": [
+        "barcode beep",
+        "register drawer"
+      ],
+      "visual_notes": "Establishing vignette 6. Transaction begins."
+    },
+    {
+      "timestamp_seconds": 19.0,
+      "duration_seconds": 3.0,
+      "action": "Employee asks for membership card. Your hand goes to pocket.",
+      "dialogue": null,
+      "sound_cues": [
+        "employee's muffled question",
+        "pocket rustle"
+      ],
+      "visual_notes": "Establishing vignette 7. Tension rising."
+    },
+    {
+      "timestamp_seconds": 22.0,
+      "duration_seconds": 0.7,
+      "action": "Check other pocket. Nothing. Panic sets in.",
+      "dialogue": null,
+      "sound_cues": [
+        "frantic pocket patting"
+      ],
+      "visual_notes": "Final acceleration 1 of 5. Cuts speed up."
+    },
+    {
+      "timestamp_seconds": 22.7,
+      "duration_seconds": 0.6,
+      "action": "Remember: it's in your dad's wallet. In the car.",
+      "dialogue": null,
+      "sound_cues": [
+        "realization sound effect"
+      ],
+      "visual_notes": "Final acceleration 2 of 5. Memory flash."
+    },
+    {
+      "timestamp_seconds": 23.3,
+      "duration_seconds": 0.7,
+      "action": "Look toward parking lot. Through glass door. Dad's Camry is gone.",
+      "dialogue": null,
+      "sound_cues": [
+        "distant car engine fading"
+      ],
+      "visual_notes": "Final acceleration 3 of 5. Despair view."
+    },
+    {
+      "timestamp_seconds": 24.0,
+      "duration_seconds": 0.8,
+      "action": "Employee holds The Waterboy case. Waiting. Line forming behind you.",
+      "dialogue": null,
+      "sound_cues": [
+        "impatient sigh from behind"
+      ],
+      "visual_notes": "Final acceleration 4 of 5. Social pressure peaks."
+    },
+    {
+      "timestamp_seconds": 24.8,
+      "duration_seconds": 3.2,
+      "action": "Freeze on your empty hands hovering over counter. Employee's patient smile fades.",
+      "dialogue": null,
+      "sound_cues": [
+        "fluorescent hum",
+        "distant popcorn machine",
+        "awkward silence"
+      ],
+      "visual_notes": "Final held shot. Comedic defeat. Fade to black at 28.0s."
+    }
+  ],
+  "hook_summary": "Walking into a packed Blockbuster on a 1998 Friday night.",
+  "payoff_summary": "You pick The Waterboy. Get to the counter. Your membership card is in your dad's car. He just left the parking lot."
+}

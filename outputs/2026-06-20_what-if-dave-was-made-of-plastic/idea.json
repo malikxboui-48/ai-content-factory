@@ -1,0 +1,65 @@
+{
+  "ideas": [
+    {
+      "title": "What if Dave was made of plastic?",
+      "hook": "Close-up: Dave bites into a turkey sandwich. His teeth bend backward like rubber straws. He blinks slowly. 'Well, that's new.'",
+      "characters": [
+        "Dave"
+      ],
+      "conflict": "Plastic Dave tries to survive a normal Tuesday at work during a heatwave.",
+      "visual_gimmick": "Dave's body flexes and squeaks with every movement. Sunlight through the window makes his arm start drooping. His red cap stays perfectly rigid.",
+      "punchline": "Dave leans against a hot radiator and melts flat against it like a grocery bag, stuck spread-eagle. His muffled voice: 'I'm gonna be late for lunch.'",
+      "estimated_duration": 28,
+      "retention_reason": "Instant curiosity hook with the teeth-bend moment at 2 seconds. Visual escalation from squeaky movements to visible melting. Strong payoff with Dave literally stuck to a radiator. Red cap stays visible throughout for brand recognition."
+    },
+    {
+      "title": "What if Dave was hollow plastic?",
+      "hook": "Dave taps his chest. THUNK THUNK. Hollow echo. He looks down, confused. Camera zooms into his hollow torso.",
+      "characters": [
+        "Dave"
+      ],
+      "conflict": "Dave discovers he's completely hollow and has to navigate a windy day.",
+      "visual_gimmick": "Every step makes a hollow BONK sound. A gust of wind lifts him three feet off the ground. He flails in slow-motion.",
+      "punchline": "Dave gets blown into a recycling bin. Lid slams shut. Muffled from inside: 'This is fine.'",
+      "estimated_duration": 26,
+      "retention_reason": "Immediate audio-visual hook with the hollow chest tap. Escalates to physical comedy with wind lifting him. Satisfying container-trapped ending plays on the plastic theme."
+    },
+    {
+      "title": "What if Dave was bendy plastic?",
+      "hook": "Dave reaches for his coffee mug. His arm bends 90 degrees at the forearm like a bendy straw. Coffee spills everywhere.",
+      "characters": [
+        "Dave"
+      ],
+      "conflict": "Dave tries to do basic tasks but every limb bends at random joints.",
+      "visual_gimmick": "His neck curves backward when he looks up. His leg folds in half when he sits. Red cap stays perfectly stiff on his wobbling head.",
+      "punchline": "Dave tries to walk through a doorway. Gets twisted into a pretzel shape and stuck. 'Guess I live here now.'",
+      "estimated_duration": 27,
+      "retention_reason": "Strong visual transformation in first 3 seconds with the bendy arm. Escalates through multiple bendy fails. Pretzel-stuck ending is visually memorable and absurd."
+    },
+    {
+      "title": "What if Dave was shrink-wrap plastic?",
+      "hook": "Dave sneezes. His entire body vacuum-seals tight around his skeleton. Eyes bug out. 'Well, that's new.'",
+      "characters": [
+        "Dave"
+      ],
+      "conflict": "Shrink-wrapped Dave tries to get through his morning routine.",
+      "visual_gimmick": "He's completely form-fitted and shiny. Every movement makes crinkling sounds. He can barely bend. Red cap is vacuum-sealed to his skull.",
+      "punchline": "Dave tries to sit in his car. Gets stuck standing in the doorframe like a cardboard cutout. Horn honks continuously.",
+      "estimated_duration": 28,
+      "retention_reason": "Instant transformation at 2 seconds with the sneeze-shrink. Strong visual signature (shiny, immobile). Escalates to car-stuck disaster with continuous horn for audio punch."
+    },
+    {
+      "title": "What if Dave was melting plastic?",
+      "hook": "Dave walks outside. Instant sunlight. His left ear starts drooping. He touches it. It stretches like warm mozzarella.",
+      "characters": [
+        "Dave"
+      ],
+      "conflict": "Dave is slowly melting in real-time and has 30 seconds to get back inside.",
+      "visual_gimmick": "His face sags. Fingers fuse together. Red cap starts sliding off his liquefying head. He's moving in slow-motion panic.",
+      "punchline": "Dave reaches for the door handle. His hand melts around it and hardens. He's permanently attached. 'Keys are inside.'",
+      "estimated_duration": 28,
+      "retention_reason": "Immediate visual transformation with drooping ear at 3 seconds. Race-against-time urgency. Escalating body horror (PG-13). Strong ironic ending with keys callback."
+    }
+  ],
+  "selected_idea_index": 0
+}

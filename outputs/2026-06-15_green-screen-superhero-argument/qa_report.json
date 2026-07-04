@@ -1,0 +1,112 @@
+{
+  "status": "pass",
+  "score": 88,
+  "checks": [
+    {
+      "check_name": "RETENTION - Hook Quality",
+      "result": "pass",
+      "notes": "Shot_01 delivers explosive visual spectacle in first 3 seconds with hero crashing through wall. Immediate action, clear stakes, and visual chaos grab attention instantly.",
+      "fix": null
+    },
+    {
+      "check_name": "RETENTION - Payoff Clarity",
+      "result": "pass",
+      "notes": "Strong payoff at 23s when hero realizes muscle monster owns all destroyed buildings. Reversal is clear, comedic, and satisfying. Curb Your Enthusiasm music cue reinforces the joke.",
+      "fix": null
+    },
+    {
+      "check_name": "CLARITY - Shot Descriptions",
+      "result": "pass",
+      "notes": "All 6 shots have detailed, unambiguous action descriptions. Character positions, expressions, and movements are crystal clear. Image and video prompts are highly specific.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Character Consistency",
+      "result": "pass",
+      "notes": "Flying Hero: Royal blue bodysuit with red accents, red cape, short dark hair, square jaw, athletic build maintained across all shots. Muscle Monster: Massive bald build, grey tank top, red angry face, prominent blue veins consistent from shot_03 onward. Character reference notes are detailed.",
+      "fix": null
+    },
+    {
+      "check_name": "CONTINUITY - Props/Wardrobe",
+      "result": "pass",
+      "notes": "Red cape stays attached throughout. Grey tank top consistent. Destroyed wall and debris present in all relevant shots. Green screen content evolves logically (pristine → damaged buildings → frozen panorama → insurance bill).",
+      "fix": null
+    },
+    {
+      "check_name": "IP SAFETY - Original Characters",
+      "result": "pass",
+      "notes": "Characters are generic archetypes: 'Flying Hero' (blue/red costume, cape) and 'Muscle Monster' (bald bodybuilder). No named franchise characters. No trademarked elements. All original designs.",
+      "fix": null
+    },
+    {
+      "check_name": "MISSING FILES - Artifact Completeness",
+      "result": "pass",
+      "notes": "All required JSON files present: idea.json, script.json, shots.json, image_prompts.json, video_prompts.json, voice_lines.json, metadata.json. All files contain valid, non-empty data.",
+      "fix": null
+    },
+    {
+      "check_name": "IMPOSSIBLE SHOTS - Technical Feasibility",
+      "result": "pass",
+      "notes": "All shots are achievable with AI generation. Shot_01 slow-motion crash, shot_05 cape grab with veins pulsing, shot_06 expression transformation are all within current AI video capabilities. No physics-defying requests.",
+      "fix": null
+    },
+    {
+      "check_name": "DIALOGUE LENGTH - Line Economy",
+      "result": "pass",
+      "notes": "Longest line is 'So... about that whole hero's discount thing...?' at ~9 words/3.5 seconds. All other lines under 10 words. No dead air beats. Pacing is tight with overlapping dialogue and sound cues.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Image Prompts",
+      "result": "pass",
+      "notes": "All 6 image prompts include: aspect ratio (9:16), style (cinematic 3D), character details (costume, expression, position), action/pose, negative prompts, and character reference notes. Prompts are 150-250 words with high specificity.",
+      "fix": null
+    },
+    {
+      "check_name": "PROMPT QUALITY - Video Prompts",
+      "result": "pass",
+      "notes": "All 5 video prompts (shot_01 has no video prompt as it's a freeze frame) include: subject action with timing, camera motion, emotion arc, physics notes, background behavior, and consistency notes. Full prompts synthesize all elements. Highly detailed with specific timing breakdowns.",
+      "fix": null
+    },
+    {
+      "check_name": "RENDER READINESS - Manifest Completeness",
+      "result": "pass",
+      "notes": "Metadata includes title, caption, 13 relevant hashtags, posting strategy (time/platform order), and alt titles. Voice lines mapped to shots with tone notes and voice assignments (hero/villain). Sound cues detailed with timing. All references valid.",
+      "fix": null
+    },
+    {
+      "check_name": "TIMING - Duration Accuracy",
+      "result": "warning",
+      "notes": "Script specifies 30s total. Shot durations sum to 30s (3+4+5+5+6+7=30). However, dialogue spans 16.6s across 8 lines, leaving 13.4s for non-dialogue action. Shot_01 (3s) has no dialogue but only action. Tight but achievable if sound cues overlap dialogue.",
+      "fix": "Consider reducing shot_06 from 7s to 6s if pacing feels rushed during editing. Alternatively, ensure sound cues (Curb theme, cash register) don't extend beyond allocated time."
+    },
+    {
+      "check_name": "GREEN SCREEN - Background Continuity",
+      "result": "warning",
+      "notes": "Green screen content evolves: pristine city → damaged buildings (cycling) → frozen panorama → insurance bill. Logic is sound, but rapid cycling in shot_03 (5 buildings in 5 seconds, 1 per second) may be visually overwhelming or distracting from character performance.",
+      "fix": "Consider slowing green screen cycle to 1 building every 1.5-2 seconds in shot_03, or use a montage effect with quick cuts rather than smooth transitions to make it feel intentional rather than chaotic."
+    },
+    {
+      "check_name": "VEIN PULSING - Animation Complexity",
+      "result": "warning",
+      "notes": "Muscle Monster's prominent blue veins are described as 'pulsing and expanding visibly' in shots 03, 04, 05. This is a subtle animation detail that may be difficult for AI video generators to execute consistently, especially synchronized with anger escalation.",
+      "fix": "If vein pulsing is inconsistent in generation, simplify to 'prominent visible veins' without pulsing animation. Alternatively, add vein pulsing as a post-production VFX overlay for consistency."
+    }
+  ],
+  "critical_issues": [],
+  "warnings": [
+    "Shot_03 green screen cycling (5 buildings in 5 seconds) may be too rapid and distract from character performance. Consider slowing to 1.5-2s per building or using montage cuts.",
+    "Muscle Monster's pulsing veins are a complex animation detail that may not generate consistently. Fallback: static prominent veins or post-production overlay.",
+    "Timing is tight with 16.6s dialogue in 30s total. Ensure sound cues overlap dialogue and don't extend shot durations. Consider trimming shot_06 from 7s to 6s if needed."
+  ],
+  "recommendations": [
+    "RETENTION BOOST: Add text overlay 'PROPERTY DAMAGE: $2.4M' appearing in shot_03 when Monster reveals the destruction count. Reinforces stakes visually.",
+    "SOUND DESIGN: Layer in subtle 'ka-ching' cash register sounds under Monster's lines in shot_05 to foreshadow the insurance bill payoff.",
+    "CAPTION OPTIMIZATION: Current caption is strong, but consider A/B testing with 'When you realize the angry guy owns EVERYTHING you just destroyed 💀' for higher curiosity gap.",
+    "THUMBNAIL: Use shot_05 (cape grab, faces inches apart) as thumbnail with text overlay 'YOU OWE ME $$$' for maximum click-through.",
+    "SEQUEL HOOK: Strong concept for follow-up videos: 'Hero's Insurance Policy', 'Villain Landlord Origin Story', 'Small Claims Court: Hero Edition'.",
+    "ACCESSIBILITY: Add closed captions for all dialogue lines. Current voice_lines.json has all text, easy to export to SRT format.",
+    "COLOR GRADING: Ensure Flying Hero's costume maintains vibrant saturation (royal blue, bright red) across all shots to pop against green screen backgrounds. Request color correction pass in post if AI generation desaturates.",
+    "EXPRESSION TIMING: In shot_06, hero's 'confident to panicked' transformation happens over 3 seconds. Consider faster transition (1.5s) to sharpen the comedic beat and leave more time for the knuckle-cracking intimidation."
+  ]
+}

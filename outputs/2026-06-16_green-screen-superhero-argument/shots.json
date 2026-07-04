@@ -1,0 +1,148 @@
+{
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "duration_seconds": 3.0,
+      "location": "Destroyed city street with rubble, cracked pavement, smoke, and damaged buildings in background",
+      "characters": [
+        {
+          "name": "Cape Hero",
+          "action": "Landing in superhero three-point pose (one knee down, fist on ground)",
+          "expression": "Confident smile, triumphant",
+          "position": "Center frame, low to ground in landing pose"
+        }
+      ],
+      "camera": "Low angle, quick zoom from wide to medium close-up on hero's face",
+      "action_description": "Superhero in blue and red cape lands dramatically with dust cloud and debris flying outward. Sun rays pierce through smoke behind him. Camera zooms to capture his confident smile.",
+      "dialogue": "Another day, another city saved!",
+      "required_image_prompt_summary": "Muscular superhero in blue suit and flowing red cape in three-point landing pose on cracked pavement, destroyed city buildings with smoke and rubble in background, dramatic sun rays breaking through clouds, dust particles in air, cinematic lighting, dynamic pose",
+      "required_video_prompt_summary": "Superhero landing with impact, dust and debris flying outward, cape billowing, camera zooming from low wide angle to medium close-up on confident smiling face, sun rays moving through smoke",
+      "audio_notes": "Heavy superhero landing thud, dramatic whoosh sound, confident male voice",
+      "caption_text": "Another day saved! 💪"
+    },
+    {
+      "shot_id": "shot_02",
+      "duration_seconds": 4.0,
+      "location": "Same destroyed city street, background transitions to show insurance paperwork overlay",
+      "characters": [
+        {
+          "name": "Cape Hero",
+          "action": "Standing in heroic pose, still confident",
+          "expression": "Proud, oblivious",
+          "position": "Center-right frame"
+        },
+        {
+          "name": "Green Muscle Monster",
+          "action": "Storming aggressively into frame from left holding clipboard",
+          "expression": "Furious, eyes wide, teeth gritted",
+          "position": "Entering from left side, moving toward center"
+        }
+      ],
+      "camera": "Medium wide shot, static then slight shake as monster enters",
+      "action_description": "Large green muscular monster with bulging muscles storms into frame holding a clipboard with papers. Background shifts to show floating insurance documents with red 'DENIED' stamps. Monster points accusingly at hero.",
+      "dialogue": "SAVED?! You destroyed 47 buildings!",
+      "required_image_prompt_summary": "Angry green hulking monster with massive muscles holding clipboard and papers, wearing torn purple pants, furious expression with gritted teeth, pointing finger accusingly, standing next to caped superhero in destroyed city, insurance paperwork floating in background with red DENIED stamps",
+      "required_video_prompt_summary": "Green muscle monster stomping forcefully into frame from left, clipboard shaking in hand, papers rustling, background transitioning from destroyed city to overlay of insurance documents with red stamps appearing, monster gesturing angrily",
+      "audio_notes": "Heavy angry stomp, paper rustling, deep aggressive male voice shouting",
+      "caption_text": "Wait... WHAT?! 😱"
+    },
+    {
+      "shot_id": "shot_03",
+      "duration_seconds": 5.0,
+      "location": "Destroyed city street with rapid background flashes",
+      "characters": [
+        {
+          "name": "Cape Hero",
+          "action": "Waving hand dismissively, backing away nervously",
+          "expression": "Uncomfortable smile, nervous eyes, sweating",
+          "position": "Center frame, slowly backing toward right edge"
+        },
+        {
+          "name": "Green Muscle Monster",
+          "action": "Standing firm, clipboard still in hand, looking stern",
+          "expression": "Unamused, arms crossed",
+          "position": "Left side of frame"
+        }
+      ],
+      "camera": "Medium two-shot, slight push-in on hero's nervous face",
+      "action_description": "Hero waves dismissively with one hand while nervously laughing and backing away. Background rapidly flashes between images of destroyed buildings and floating dollar signs. Sweat drops appear on hero's forehead.",
+      "dialogue": "Uh... saving lives is priceless, bro.",
+      "required_image_prompt_summary": "Nervous superhero in blue suit and red cape waving hand dismissively with uncomfortable smile and sweat drops, green monster with crossed arms looking stern in background, destroyed buildings and floating gold dollar signs alternating in background, comedic style",
+      "required_video_prompt_summary": "Hero nervously waving hand and backing away slowly, background rapidly flashing between destroyed skyscrapers and golden dollar signs, sweat drops appearing on hero's face, monster remaining still with stern expression, slight camera push toward hero",
+      "audio_notes": "Nervous laugh sound effect, whooshing transition sounds for background flashes",
+      "caption_text": "Umm... about that... 😅"
+    },
+    {
+      "shot_id": "shot_04",
+      "duration_seconds": 6.0,
+      "location": "Close-up focus on giant invoice with destroyed city blurred in background",
+      "characters": [
+        {
+          "name": "Green Muscle Monster",
+          "action": "Holding and shaking giant invoice paper aggressively",
+          "expression": "Extremely angry, veins popping, yelling",
+          "position": "Hands and face visible holding invoice toward camera"
+        },
+        {
+          "name": "Cape Hero",
+          "action": "Visible at edge of frame looking shocked",
+          "expression": "Eyes wide, mouth open in shock",
+          "position": "Small, right edge of frame"
+        }
+      ],
+      "camera": "Extreme close-up on invoice, then quick cut to monster's angry face",
+      "action_description": "Monster unfurls a comically oversized invoice and shakes it aggressively toward camera. Extreme close-up shows absurd line items: 'Building Destruction x47 - $3.2B, Cars Crushed x892 - $45M, Emotional Distress - $1.455B'. Cash register ding sound effect.",
+      "dialogue": "This invoice says $4.7 BILLION. Who's your insurance?!",
+      "required_image_prompt_summary": "Giant detailed invoice paper being held up showing line items 'Building x47, Cars x892, Emotional Distress', total $4.7 BILLION in large red numbers, green muscular hands gripping edges, angry monster face behind paper with bulging eyes and popping veins, shocked superhero small in background",
+      "required_video_prompt_summary": "Large invoice paper unfurling and being shaken aggressively, camera zooming in on absurd line items and total amount, quick cut to extreme close-up of furious green monster face with veins bulging and yelling, paper shaking in foreground",
+      "audio_notes": "Paper unfurling sound, cash register ding, deep angry voice shouting, paper rustling aggressively",
+      "caption_text": "$4.7 BILLION?! 💸💸💸"
+    },
+    {
+      "shot_id": "shot_05",
+      "duration_seconds": 5.0,
+      "location": "Destroyed city street, camera pans from ground level upward to sky",
+      "characters": [
+        {
+          "name": "Cape Hero",
+          "action": "Nervous laugh then suddenly blasting off into sky with energy trail",
+          "expression": "Forced smile turning to panic, then determined escape face",
+          "position": "Center frame, then shooting upward out of frame"
+        },
+        {
+          "name": "Green Muscle Monster",
+          "action": "Reaching out trying to grab hero, left behind",
+          "expression": "Shocked then furious",
+          "position": "Ground level, center frame, reaching upward"
+        }
+      ],
+      "camera": "Medium shot tilting up rapidly to follow hero's escape into sky",
+      "action_description": "Hero laughs nervously, then suddenly crouches and blasts off vertically into the sky with energy effects. Leaves behind a dust cloud outline in his shape. Monster reaches out but misses. Camera pans up following hero's trajectory.",
+      "dialogue": "Gotta go, crime waits for no one!",
+      "required_image_prompt_summary": "Superhero blasting off into sky with blue energy trail and motion blur, red cape streaming behind, dust cloud shaped like his body left on ground, angry green monster reaching upward from below, destroyed city background, speed lines and energy effects",
+      "required_video_prompt_summary": "Hero crouching then launching vertically into air with bright energy blast, cape whipping upward, dust cloud exploding outward in hero's shape, camera rapidly tilting up following flight path into blue sky, monster's reaching hand in foreground, Spongebob-style running dust effect",
+      "audio_notes": "Takeoff whoosh sound, Spongebob running/escape sound effect, rushing wind, disappointed grunt from monster",
+      "caption_text": "GOTTA GO! ✈️💨"
+    },
+    {
+      "shot_id": "shot_06",
+      "duration_seconds": 7.0,
+      "location": "Destroyed city street, low angle ground perspective",
+      "characters": [
+        {
+          "name": "Green Muscle Monster",
+          "action": "Running forward, jumping, waving invoice overhead with both hands",
+          "expression": "Furious, mouth wide open yelling, determined chase face",
+          "position": "Center frame, running toward camera, mid-jump pose for freeze frame"
+        }
+      ],
+      "camera": "Low angle looking up, monster running toward and past camera, freeze frame on final angry pointing pose",
+      "action_description": "Monster chases after escaped hero, running heavily on ground with each footstep creating small cracks. Jumps up waving giant invoice overhead. Invoice flaps in wind. Camera captures from low angle as he runs. Freeze frame on monster mid-jump, pointing up angrily with one hand, invoice in other hand.",
+      "dialogue": "GET BACK HERE! I KNOW WHERE YOU LIVE!",
+      "required_image_prompt_summary": "Angry green muscular monster frozen mid-jump with one arm pointing upward and other hand holding flapping invoice paper, mouth open yelling, viewed from low angle looking up, destroyed city buildings in background, dramatic action pose, comedic style, motion lines",
+      "required_video_prompt_summary": "Green monster running heavily toward camera with ground cracking under footsteps, jumping up while waving large invoice paper overhead that flaps in wind, low angle shot looking upward, ending in freeze frame on angry face pointing up with determined expression, comedic chase energy",
+      "audio_notes": "Heavy running footsteps with ground impacts, comedic chase music sting, paper flapping in wind, deep voice shouting threat, Looney Tunes style running sound",
+      "caption_text": "YOU CAN'T ESCAPE! 🏃‍♂️💢"
+    }
+  ]
+}

@@ -1,11 +1,44 @@
-.venv/
-__pycache__/
-*.pyc
-*.pyo
+﻿# Secrets (NEVER commit)
 .env
-outputs/*/
-!outputs/.gitkeep
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 .pytest_cache/
 *.egg-info/
-dist/
-build/
+.venv/
+venv/
+env/
+
+# Generated outputs (large media, not needed in repo)
+production_output/
+broll_v2_output/
+broll_smoke_output/
+hedra_smoke_output/
+affiliate_smoke_output/
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.ass
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# One-off patch/repair scripts from iteration
+patch_*.py
+repair_*.py
+burn_*.py
+stitch_*.py
+fix_*.py
+probe_qa_model.py
+retry_beat3*.py

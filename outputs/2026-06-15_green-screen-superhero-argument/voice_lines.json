@@ -1,0 +1,168 @@
+{
+  "voice_lines": [
+    {
+      "line_id": "line_01",
+      "shot_id": "shot_02",
+      "character": "Flying Hero",
+      "text": "Another day, another life saved!",
+      "tone_notes": "proud, confident, self-satisfied, upbeat",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_02",
+      "shot_id": "shot_03",
+      "character": "Muscle Monster",
+      "text": "BRO.",
+      "tone_notes": "furious, shouting, aggressive, disbelief",
+      "estimated_duration_seconds": 0.8,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_03",
+      "shot_id": "shot_03",
+      "character": "Muscle Monster",
+      "text": "That's the THIRD building this week!",
+      "tone_notes": "furious, shouting, exasperated, angry",
+      "estimated_duration_seconds": 2.5,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_04",
+      "shot_id": "shot_04",
+      "character": "Flying Hero",
+      "text": "Not my problem, dude.",
+      "tone_notes": "dismissive, casual, arrogant, unconcerned",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_05",
+      "shot_id": "shot_04",
+      "character": "Flying Hero",
+      "text": "I'm saving lives here!",
+      "tone_notes": "defensive, self-righteous, proud",
+      "estimated_duration_seconds": 1.8,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_06",
+      "shot_id": "shot_05",
+      "character": "Muscle Monster",
+      "text": "IT IS YOUR PROBLEM.",
+      "tone_notes": "furious, shouting, intense, threatening",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_07",
+      "shot_id": "shot_05",
+      "character": "Muscle Monster",
+      "text": "I OWN ALL THESE BUILDINGS.",
+      "tone_notes": "furious, shouting, menacing, emphasis on 'own'",
+      "estimated_duration_seconds": 2.5,
+      "voice_assignment": "villain"
+    },
+    {
+      "line_id": "line_08",
+      "shot_id": "shot_06",
+      "character": "Flying Hero",
+      "text": "So... about that whole 'hero's discount' thing...?",
+      "tone_notes": "nervous, awkward, panicked, nervous laugh, trailing off",
+      "estimated_duration_seconds": 3.5,
+      "voice_assignment": "hero"
+    }
+  ],
+  "sound_cues": [
+    {
+      "cue_id": "cue_01",
+      "shot_id": "shot_01",
+      "description": "Massive crash sound with glass shattering",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_02",
+      "shot_id": "shot_01",
+      "description": "Dramatic whoosh and impact bass",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_03",
+      "shot_id": "shot_02",
+      "description": "Heroic orchestral music sting",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_04",
+      "shot_id": "shot_02",
+      "description": "Cape flap sound",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_05",
+      "shot_id": "shot_03",
+      "description": "Angry grunt and aggressive footsteps",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_06",
+      "shot_id": "shot_03",
+      "description": "Tension music rising with rapid building destruction sounds",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_07",
+      "shot_id": "shot_04",
+      "description": "Cape flap and whoosh of preparation for flight",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_08",
+      "shot_id": "shot_04",
+      "description": "Explosion sound in background",
+      "timing_seconds": 3.0
+    },
+    {
+      "cue_id": "cue_09",
+      "shot_id": "shot_05",
+      "description": "Record scratch sound effect",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_10",
+      "shot_id": "shot_05",
+      "description": "Dramatic bass drop and cape ripping tension",
+      "timing_seconds": 0.3
+    },
+    {
+      "cue_id": "cue_11",
+      "shot_id": "shot_05",
+      "description": "Sudden music stop for dramatic effect",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_12",
+      "shot_id": "shot_06",
+      "description": "Nervous laugh from hero",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_13",
+      "shot_id": "shot_06",
+      "description": "Knuckle cracking sounds - deliberate and menacing",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_14",
+      "shot_id": "shot_06",
+      "description": "Curb Your Enthusiasm theme music",
+      "timing_seconds": 3.0
+    },
+    {
+      "cue_id": "cue_15",
+      "shot_id": "shot_06",
+      "description": "Cash register sounds as numbers multiply on screen",
+      "timing_seconds": 4.0
+    }
+  ]
+}

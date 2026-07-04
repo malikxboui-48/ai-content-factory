@@ -1,0 +1,73 @@
+{
+  "title": "Cape Guy vs Muscle Dude: Who Pays for Damage?",
+  "total_duration_seconds": 30.0,
+  "beats": [
+    {
+      "timestamp_seconds": 0.0,
+      "duration_seconds": 3.0,
+      "action": "Hero lands dramatically in destroyed cityscape, striking heroic pose",
+      "dialogue": "Another day, another city saved!",
+      "sound_cues": [
+        "superhero landing thud",
+        "dramatic whoosh"
+      ],
+      "visual_notes": "Rubble and smoke behind hero, sun rays breaking through. Quick zoom on confident smile"
+    },
+    {
+      "timestamp_seconds": 3.0,
+      "duration_seconds": 4.0,
+      "action": "Green muscle monster storms into frame holding clipboard",
+      "dialogue": "SAVED?! You destroyed 47 buildings!",
+      "sound_cues": [
+        "angry stomp",
+        "paper rustling"
+      ],
+      "visual_notes": "Background switches to insurance paperwork with red 'DENIED' stamps"
+    },
+    {
+      "timestamp_seconds": 7.0,
+      "duration_seconds": 5.0,
+      "action": "Hero waves dismissively, looking uncomfortable",
+      "dialogue": "Uh... saving lives is priceless, bro.",
+      "sound_cues": [
+        "nervous laugh"
+      ],
+      "visual_notes": "Background rapidly flashes between destroyed buildings and dollar signs. Hero starts backing away"
+    },
+    {
+      "timestamp_seconds": 12.0,
+      "duration_seconds": 6.0,
+      "action": "Monster pulls out comically giant invoice, shaking it aggressively",
+      "dialogue": "This invoice says $4.7 BILLION. Who's your insurance?!",
+      "sound_cues": [
+        "paper unfurling",
+        "cash register ding"
+      ],
+      "visual_notes": "Extreme close-up of invoice with absurd line items: 'Building x47, Cars x892, Emotional Distress'"
+    },
+    {
+      "timestamp_seconds": 18.0,
+      "duration_seconds": 5.0,
+      "action": "Hero nervously laughs, then suddenly blasts off into the sky",
+      "dialogue": "Gotta go, crime waits for no one!",
+      "sound_cues": [
+        "takeoff whoosh",
+        "Spongebob running sound effect"
+      ],
+      "visual_notes": "Hero leaves dust cloud outline. Quick pan up following his escape"
+    },
+    {
+      "timestamp_seconds": 23.0,
+      "duration_seconds": 7.0,
+      "action": "Monster chases after him on ground, jumping and waving invoice overhead",
+      "dialogue": "GET BACK HERE! I KNOW WHERE YOU LIVE!",
+      "sound_cues": [
+        "heavy running footsteps",
+        "comedic chase music sting"
+      ],
+      "visual_notes": "Low angle shot of monster running, invoice flapping in wind. Freeze frame on his angry face pointing up"
+    }
+  ],
+  "hook_summary": "Hero's triumphant landing immediately confronted by angry monster with property damage receipts",
+  "payoff_summary": "Hero literally flies away from financial responsibility while monster chases with giant invoice - loop-able chase moment"
+}

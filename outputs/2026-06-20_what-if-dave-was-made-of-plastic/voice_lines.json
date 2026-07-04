@@ -1,0 +1,135 @@
+{
+  "voice_lines": [
+    {
+      "line_id": "line_01",
+      "shot_id": "shot_02",
+      "character": "Dave",
+      "text": "Well, that's new.",
+      "tone_notes": "weary, resigned, George Costanza-style dry delivery, slight confusion",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_02",
+      "shot_id": "shot_04",
+      "character": "Dave",
+      "text": "That's not ideal.",
+      "tone_notes": "deadpan, unimpressed, dry, matter-of-fact",
+      "estimated_duration_seconds": 1.5,
+      "voice_assignment": "hero"
+    },
+    {
+      "line_id": "line_03",
+      "shot_id": "shot_07",
+      "character": "Dave",
+      "text": "I'm gonna be late for lunch.",
+      "tone_notes": "muffled, squashed voice quality, resigned acceptance, comedic timing",
+      "estimated_duration_seconds": 2.0,
+      "voice_assignment": "hero"
+    }
+  ],
+  "sound_cues": [
+    {
+      "cue_id": "cue_01",
+      "shot_id": "shot_01",
+      "description": "Office ambience with faint keyboard typing in background",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_02",
+      "shot_id": "shot_01",
+      "description": "Plastic squeak sound as teeth bend",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_03",
+      "shot_id": "shot_01",
+      "description": "Rubber bend sound effect",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_04",
+      "shot_id": "shot_02",
+      "description": "Plastic squeak when Dave touches his face",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_05",
+      "shot_id": "shot_02",
+      "description": "Plastic stretch sound as skin flexes",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_06",
+      "shot_id": "shot_03",
+      "description": "Chair scrape as Dave stands",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_07",
+      "shot_id": "shot_03",
+      "description": "Multiple plastic squeaks with each movement",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_08",
+      "shot_id": "shot_03",
+      "description": "Footsteps with plastic quality",
+      "timing_seconds": 1.0
+    },
+    {
+      "cue_id": "cue_09",
+      "shot_id": "shot_04",
+      "description": "Slow plastic stretch sound as arm droops",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_10",
+      "shot_id": "shot_04",
+      "description": "Plastic creak sound",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_11",
+      "shot_id": "shot_05",
+      "description": "Radiator hiss - steam rising",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_12",
+      "shot_id": "shot_05",
+      "description": "Footsteps stop abruptly",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_13",
+      "shot_id": "shot_06",
+      "description": "Rapid melting sound - plastic liquefying",
+      "timing_seconds": 0.5
+    },
+    {
+      "cue_id": "cue_14",
+      "shot_id": "shot_06",
+      "description": "Plastic squelch as body spreads",
+      "timing_seconds": 1.5
+    },
+    {
+      "cue_id": "cue_15",
+      "shot_id": "shot_06",
+      "description": "Radiator clang - body hitting metal",
+      "timing_seconds": 2.0
+    },
+    {
+      "cue_id": "cue_16",
+      "shot_id": "shot_06",
+      "description": "Radiator hiss continues throughout",
+      "timing_seconds": 0.0
+    },
+    {
+      "cue_id": "cue_17",
+      "shot_id": "shot_07",
+      "description": "Radiator hiss continues - background ambience",
+      "timing_seconds": 0.0
+    }
+  ]
+}
